@@ -1,0 +1,583 @@
+{
+  "scope": "MEB kapsamı: 10. sınıf Türk Dili ve Edebiyatı kitabında basılı 154. sayfadan kitabın sonuna kadar. Dünden Bugüne ve Nesillerin Mirası temaları.",
+  "book": "http://aokul.gov.tr/Kitaplar/Kitaplar/2/35/90/turk_dili_ve_edebiyati_10_2025.pdf",
+  "method": [
+    "Altı ana metni ilgili kitap sayfasından oku ya da dinle. Her biri için tür, dönem, yapı ve iletiyi bir cümleyle yaz.",
+    "Önce doğal ve yapma destanı, sonra mesnevi, fabl ve Dede Korkut anlatısını tabloda karşılaştır. Her farka bir metin kanıtı ekle.",
+    "Her gün bir paragraf ve bir tür sorusu çöz. Hangi sözcük ya da ayrıntının doğru seçeneğe götürdüğünü bul."
+  ],
+  "units": [
+    {
+      "title": "Dünden Bugüne",
+      "page": 155,
+      "summary": "Oğuz Kağan Destanı, Şeyhî’nin Harnâme’si ve Aslan ve Av Hayvanları üzerinden sözlü kültür, biçim, yergi ve öğretici anlatım.",
+      "sections": [
+        {
+          "title": "Doğal ve yapma destan",
+          "text": "Doğal destan, savaş veya göç gibi ortak hafızayı etkileyen bir olay çevresinde yayılır. Sözlü aktarım sırasında değişebilir ve sonradan derlenebilir. Belirli bir şairin bilinçli biçimde yazdığı yapma destanda zaman, yer ve tarihî kişi çoğu kez daha belirgindir. Oğuz Kağan Destanı doğal destandır. Ceyhun Atuf Kansu’nun Atatürk Kurtuluş Savaşında adlı eseri yapma destana örnektir."
+        },
+        {
+          "title": "Oğuz Kağan ve motif",
+          "text": "Oğuz’un çok hızlı gelişmesi destan kahramanına olağanüstülük katar. Gök tüylü kurt yol göstericidir. Toy, şölen veya kurultay niteliğindeki toplantıdır. Yay ve okların oğullarla anılması soy, yönetim ve birliği düşündürür. Fetihler ve seferler dünya hâkimiyeti düşüncesini taşır. Motif tekrarlanabilir bir öğedir; tema metnin genel duygusu ya da düşüncesidir."
+        },
+        {
+          "title": "Mesnevi ve Harnâme",
+          "text": "Mesnevi beyitlerden oluşur ve her beyit kendi içinde uyaklıdır: aa, bb, cc… Uzun olayları anlatmaya elverişlidir. Şeyhî’nin Harnâme’sinde boynuzlu öküzlere özenen eşeğin istediğini elde etmek bir yana ceza görmesi, hayvan üzerinden insan davranışını hicveder. Şair insanlara özgü düşünme ve konuşmayı hayvan kahramana taşır."
+        },
+        {
+          "title": "Halk hikâyesi",
+          "text": "Kerem ile Aslı gibi halk hikâyelerinde sevgi ve kavuşmanın önündeki toplumsal engeller önemlidir. Düzyazı olayları geliştirir, şiir duyguları dile getirir. Destanlarda toplumu etkileyen mücadele daha belirgindir. Her iki türde sözlü aktarım ve olağanüstü öğe görülebilir."
+        },
+        {
+          "title": "Fabl ve didaktik üslup",
+          "text": "Fablda kısa bir olay, insan özellikleri verilen hayvan kahramanlar ve sonuçtan çıkarılabilen bir ders bulunur. Aslan ve Av Hayvanları metninde kişilerin çıkarlarını ve güç farkını izle. Serim durumu tanıtır; düğüm çatışmayı geliştirir; çözüm ne olduğunu açıklar. Öğüt, kişilerin başına gelenlerden çıkarılan genel sonuçtur ve açık ya da örtük olabilir."
+        },
+        {
+          "title": "Metni inceleme ve atölye",
+          "text": "Konu somut olay, tema genel düşünce, ileti ise metnin okura ulaştırdığı yargıdır. Öyküleme eylemin akışını, betimleme görünüşü, açıklama bilgiyi, tartışma bir görüşü kanıtlamayı öne çıkarır. Destan sunumu için olay, kültürel motif ve yorum sırasını kur. Fabl yazmak için önce öğüdü belirle; bu öğüdü olayın sonucuyla görünür kılan bir çatışma tasarla."
+        }
+      ],
+      "cards": [
+        {
+          "front": "Doğal destanın oluşumu nasıldır?",
+          "back": "Toplumda iz bırakan olay sözlü gelenekte gelişir ve sonra yazıya geçirilebilir."
+        },
+        {
+          "front": "Yapma destanın yazarı belli midir?",
+          "back": "Evet. Tanınan bir yazar veya şair, tarihî/toplumsal olayı destan biçiminde yeniden işler."
+        },
+        {
+          "front": "Oğuz Kağan’a akınlarda ne yol gösterir?",
+          "back": "Gök tüylü kurt."
+        },
+        {
+          "front": "Toy ne demektir?",
+          "back": "Şölen veya görüşme için düzenlenen büyük toplantı."
+        },
+        {
+          "front": "Mesnevinin nazım birimi ve uyak düzeni?",
+          "back": "Beyit, aa bb cc…"
+        },
+        {
+          "front": "Harnâme kimin eseridir ve türü nedir?",
+          "back": "Şeyhî’nin yergi niteliğindeki mesnevisidir."
+        },
+        {
+          "front": "Halk hikâyesinde olay ve duygu nasıl aktarılır?",
+          "back": "Genellikle olay düzyazı, yoğun duygu şiirle aktarılır."
+        },
+        {
+          "front": "Fablda çözüm ve öğüt arasındaki fark?",
+          "back": "Çözüm olay sonucudur. Öğüt o sonuçtan çıkarılan genel derstir."
+        },
+        {
+          "front": "Konu ve tema arasındaki fark?",
+          "back": "Konu somut olay; tema bu olayın arkasındaki genel kavramdır."
+        },
+        {
+          "front": "Dört anlatım biçimi?",
+          "back": "Öyküleme, betimleme, açıklama ve tartışma."
+        }
+      ],
+      "questions": [
+        {
+          "type": "Tür",
+          "prompt": "Bir göçün ardından doğan, yüzyıllarca sözlü anlatılan ve farklı biçimleri kaydedilen ürün hangi türe girer?",
+          "options": [
+            "Doğal destan",
+            "Yapma destan",
+            "Fabl",
+            "Mesnevi"
+          ],
+          "explain": "Toplumu etkileyen olay, sözlü yayılma ve farklı anlatımlar doğal destana işaret eder."
+        },
+        {
+          "type": "Tür",
+          "prompt": "Bir şair tarihî kaynaklardan yararlanarak Kurtuluş Savaşı’nı destansı uzun bir şiirle anlatır. Tür hangisidir?",
+          "options": [
+            "Yapma destan",
+            "Doğal destan",
+            "Halk hikâyesi",
+            "Biyografi"
+          ],
+          "explain": "Yazarı belli olan ve bilinçli bir edebî tasarımla kurulan destan yapmadır."
+        },
+        {
+          "type": "Motif",
+          "prompt": "Oğuz’un çocukluktan yetişkin gücüne çok kısa sürede ulaşması neyin ipucudur?",
+          "options": [
+            "Destan kahramanındaki olağanüstülüğün",
+            "Nesnel anlatımın",
+            "Menzillerin tarihî sırasının",
+            "Sonradan yazıya geçirmenin"
+          ],
+          "explain": "Gerçek yaşam sınırlarını aşan gelişim kişiyi sıra dışı kılar."
+        },
+        {
+          "type": "Motif",
+          "prompt": "Yolculukta kahramanın önüne geçerek ona yön gösteren hayvan hangi unsurdur?",
+          "options": [
+            "Yol gösterici motif",
+            "Anlatıcı",
+            "Ana tema",
+            "Çatışmanın karşı tarafı"
+          ],
+          "explain": "Farklı anlatılarda tekrarlanabilen kılavuz hayvan bir motiftir."
+        },
+        {
+          "type": "Çıkarım",
+          "prompt": "Oğuz Kağan’ın seferlere çıkması ve boyların yönetimini üstlenmesi en çok hangi düşünceyle ilgilidir?",
+          "options": [
+            "Birlik ve dünya hâkimiyeti",
+            "Bireysel yalnızlık",
+            "Burjuva yaşamının eleştirisi",
+            "Sade dil programı"
+          ],
+          "explain": "Seferler ve merkezi yönetim, birlik ve egemenliğin yayılması düşüncesini destekler."
+        },
+        {
+          "type": "Eser ve yazar",
+          "prompt": "Aşağıdakilerden hangisi doğru eşleştirilmiştir?",
+          "options": [
+            "Harnâme – Şeyhî",
+            "Hürriyet Kasîdesi – Şeyhî",
+            "Kaç Yerinden – Namık Kemal",
+            "Oğuz Kağan Destanı – Dede Korkut"
+          ],
+          "explain": "Şeyhî, eşeğin başına gelenler üzerinden yergi içeren Harnâme’yi yazmıştır."
+        },
+        {
+          "type": "Biçim",
+          "prompt": "Uzun bir olay, aa bb cc şeklinde uyaklanan beyitlerle anlatılır. Nazım biçimi hangisidir?",
+          "options": [
+            "Mesnevi",
+            "Gazel",
+            "Kaside",
+            "Koşma"
+          ],
+          "explain": "Mesnevinin her beyitte değişebilen uyağı uzun anlatıya elverişlidir."
+        },
+        {
+          "type": "Karşılaştırma",
+          "prompt": "Harnâme’de ve bir fablda kahraman hayvanlar kendi çıkarlarını gözeterek konuşur. Ortak özellik nedir?",
+          "options": [
+            "İnsan davranışının hayvanlardan hareketle anlatılması",
+            "İkisinin de her zaman aynı vezinle yazılması",
+            "İkisinin de tarih belgesi olması",
+            "Her hayvanın aynı kişilik özelliğini temsil etmesi"
+          ],
+          "explain": "İnsana ait davranışlar hayvan kişilere aktarılmıştır."
+        },
+        {
+          "type": "Tür",
+          "prompt": "Olaylar düzyazıyla ilerler. Birbirinden ayrılan iki sevgili duygularını saz eşliğinde şiirle dile getirir. Tür hangisidir?",
+          "options": [
+            "Halk hikâyesi",
+            "Biyografi",
+            "Fabl",
+            "Tutanak"
+          ],
+          "explain": "Âşıkların olaylarını anlatan nesir ile duyguyu taşıyan nazım halk hikâyesinde birleşir."
+        },
+        {
+          "type": "Metin yapısı",
+          "prompt": "“Kışlık yiyecek kalmamıştı. Kuşlar günlerce tartıştı. Sonunda yiyecek aramak için iş bölümü yaptılar.” Son cümlenin işlevi nedir?",
+          "options": [
+            "Çözümü anlatmak",
+            "İlk çatışmayı başlatmak",
+            "Kişileri tanıtmak",
+            "Öğüdü doğrudan söylemek"
+          ],
+          "explain": "İş bölümü yiyecek sorunu karşısında ulaşılan çözümdür. Öğüt bu sonuçtan çıkarılır."
+        },
+        {
+          "type": "Tür ayrımı",
+          "prompt": "Kısa bir hayvan anlatısının fabl olduğunu en güçlü düşündüren özellik nedir?",
+          "options": [
+            "Olayın bir davranış hakkında genel ders vermesi",
+            "Mekânın tam adının bulunmaması",
+            "Zamanın belirsiz olması",
+            "Bazı kahramanların konuşması"
+          ],
+          "explain": "Konuşan hayvanlar ve belirsizlik masalda da olabilir; ders veren kısa çatışma fablın güçlü işaretidir."
+        },
+        {
+          "type": "Tema",
+          "prompt": "Selden sonra serçe haber taşır, kunduz köprü kurar. Birlikte mahsur kalanları kurtarırlar. Tema hangisidir?",
+          "options": [
+            "Dayanışma",
+            "Serçenin ötüşü",
+            "Selin başlaması",
+            "Köprünün uzunluğu"
+          ],
+          "explain": "Farklı yeteneklerin ortak amaç için birleşmesi dayanışmayı örnekler."
+        },
+        {
+          "type": "Örtük ileti",
+          "prompt": "Tilki “Payınız gelecek.” diyerek arkadaşlarını bekletti. Sonra avı tek başına yedi. Hangi örtük ileti çıkar?",
+          "options": [
+            "Boş vaatler çıkar paylaşımındaki haksızlığı örtebilir.",
+            "Tilki arkadaşlarını hızlıca doyurdu.",
+            "Her av gece yapılmalıdır.",
+            "Hayvanlar arasında hiç iş birliği olmaz."
+          ],
+          "explain": "Bekleme vaadi tilkinin kazancı kendine ayırmasını gizler."
+        },
+        {
+          "type": "Anlatım",
+          "prompt": "“Kurt patikaya çıktı, izleri takip etti ve gün batmadan sürüyü buldu.” Hangi anlatım biçimi ağır basar?",
+          "options": [
+            "Öyküleme",
+            "Betimleme",
+            "Açıklama",
+            "Tartışma"
+          ],
+          "explain": "Art arda gerçekleşen eylemler olay akışını kurar."
+        },
+        {
+          "type": "Anlatım",
+          "prompt": "“Taş köprünün karanlık yosunları ıslaktı. Mavi bir sis suyun üzerinde ağır ağır dağılıyordu.” Hangi anlatım biçimi baskındır?",
+          "options": [
+            "Betimleme",
+            "Açıklama",
+            "Tartışma",
+            "Öyküleme"
+          ],
+          "explain": "Renk ve doku ayrıntıları mekânı zihinde canlandırır."
+        },
+        {
+          "type": "Bağlam",
+          "prompt": "“Kurt karanlık yolda yiğidin önüne düştü.” cümlesindeki “önüne düşmek” ne anlama gelir?",
+          "options": [
+            "Önden gidip yol göstermek",
+            "Yere yuvarlanmak",
+            "Yanlış zamanı seçmek",
+            "Birinden haber almak"
+          ],
+          "explain": "Akında kurdun kılavuzluk işlevi sözün anlamını belirler."
+        },
+        {
+          "type": "Yazma",
+          "prompt": "Sabırsızlığın zararını gösterecek bir fabl nasıl bitirilebilir?",
+          "options": [
+            "Tohumu sürekli çıkarıp büyüyüp büyümediğine bakan kuş ürün alamaz.",
+            "Bütün kuşlar bir gölde yüzer.",
+            "Ormandaki renkler betimlenir.",
+            "Serçenin ötüşünün uzunluğu ölçülür."
+          ],
+          "explain": "Sabırsız eylemin sonucu kahramanın elde etmek istediği şeyi kaybetmesidir."
+        },
+        {
+          "type": "Konuşma",
+          "prompt": "“Destan birlik fikrini yansıtır.” iddiasını sunumda hangi yöntem güçlendirir?",
+          "options": [
+            "Toy veya boyların birleşmesini örnek verip bağını açıklamak",
+            "Aynı cümleyi üç kez yinelemek",
+            "Metnin adını gizlemek",
+            "Yazarın yazım tercihini hiç tartışmamak"
+          ],
+          "explain": "Somut bir öğe ile yorum arasında bağ kurulur."
+        },
+        {
+          "type": "Metin karşılaştırması",
+          "prompt": "İki metin aynı olayı anlatır. İlkinde imgeler ve çağrışımlar, ikincisinde olayın tarihi ve yerini belgeleyen bilgiler baskındır. Ne söylenebilir?",
+          "options": [
+            "İlki estetik etkiye, ikincisi bilgiye ağırlık verir.",
+            "İlkinde gerçek olay geçemez.",
+            "İkincisinde metin türü önemli değildir.",
+            "İkisi aynı anlatma amacını taşır."
+          ],
+          "explain": "Bir olay hem edebî hem öğretici dille, farklı amaçlarla anlatılabilir."
+        }
+      ]
+    },
+    {
+      "title": "Nesillerin Mirası",
+      "page": 235,
+      "summary": "Dede Korkut Hikâyeleri, Tanzimat şiiri ve Millî Edebiyat hikâyesi üzerinden geçmişten bugüne değişen tür, dil ve toplumsal değerler.",
+      "sections": [
+        {
+          "title": "Dede Korkut anlatıları",
+          "text": "Oğuzların yiğitlik, aile, dayanışma ve töre anlayışı; toy, dua ve ad verme motifleriyle görünür. Boy, bir hikâye bölümüdür. Nazım ve nesir bir arada bulunabilir. Dede Korkut çoğunlukla anlatan, öğüt veren, ad koyan ve dua eden bilge kişidir. Salur Kazan’ın Yedi Başlı Ejderhayı Öldürdüğü Boy, kahramanın olağanüstü bir düşmanla mücadelesidir. Günbed yazmasıyla tanınan bu boyu Dresden ve Vatikan nüshalarına ilişkin bilgilerle birlikte incele."
+        },
+        {
+          "title": "Kültür, kurmaca ve türlerin ilişkisi",
+          "text": "Metindeki göçebe yaşam, av, doğa ve meclis sahneleri kültürel bilgi verir. Konuşan ya da olağanüstü varlıklar kurmaca düzleme aittir. Dede Korkut anlatıları destandan halk hikâyesine geçişi yansıtır. Roman, mesnevi ve hikâye biçimce farklı olsalar da olay, kişi, zaman ve mekân üzerinden anlatı kurabilir."
+        },
+        {
+          "title": "Tanzimat şiiri ve Hürriyet Kasîdesi",
+          "text": "Birinci kuşakta hak, adalet, vatan ve hürriyet gibi toplumsal konular belirgindir. Şinasi, Namık Kemal ve Ziya Paşa öne çıkar. İkinci kuşakta Recaizade Mahmut Ekrem ve Abdülhak Hâmid Tarhan gibi isimlerde bireysel temalarla estetik kaygı daha ağırlıklıdır. Namık Kemal, Hürriyet Kasîdesi’nde kaside, beyit ve aruz gibi eski biçim unsurlarıyla yeni siyasal-toplumsal düşünceleri birleştirir."
+        },
+        {
+          "title": "Şiirde karşılaştırma",
+          "text": "Kaside gelenekte çoğunlukla övgüye elverişli bir nazım biçimidir. Hürriyet Kasîdesi’nde düşüncenin merkezinde topluma karşı sorumluluk ve özgürlük vardır. Ahmet Haşim’in Bir Günün Sonunda Arzû’sunda bireysel duyarlık ve çağrışımlı manzara ön plandadır. Şiirde tema, söyleyici, ton, nazım birimi ve imgeye ayrı ayrı bak."
+        },
+        {
+          "title": "Kaç Yerinden ve Millî Edebiyat",
+          "text": "Genç Kalemler çevresindeki Yeni Lisan, konuşma Türkçesine yaklaşmayı savunur. Ömer Seyfettin, Ali Canip Yöntem ve Ziya Gökalp dönemin önemli isimleridir. Ömer Seyfettin’in Kaç Yerinden hikâyesinde I. Dünya Savaşı’nın farklı cephelerinde görev yapan Ferhat Ali Bey’in fedakârlığı anlatılır. Gerçek tarihî ortam kurmaca metnin zemini olabilir. Zaman ve anlatıcı seçimlerinin kahramanın nasıl göründüğüne etkisini incele."
+        },
+        {
+          "title": "İleti, yazım ve atölye",
+          "text": "Açık ileti doğrudan yazılır, örtük ileti davranışlardan ve sonuçlardan sezilir. Bağlaç olan de ve ki ayrı, ek olan -de ve -ki bitişik yazılır. Özel yer adına gelen çekim eki kesmeyle ayrılır. Kurum ve kuruluş adlarına gelen çekim ekleri kural olarak ayrılmaz. Bir boyu canlandırırken beden dili ve vurguyu kişinin amacına göre seç. Bir hikâyeyi şiirleştirirken olayın bütün ayrıntısını taşımak yerine ana çatışmayı imge ve dizelerle yoğunlaştır."
+        }
+      ],
+      "cards": [
+        {
+          "front": "Dede Korkut anlatıları hangi türler arasında geçişi yansıtır?",
+          "back": "Destan ile halk hikâyesi."
+        },
+        {
+          "front": "Dede Korkut’un başlıca işlevi nedir?",
+          "back": "Bilgelik, anlatıyı aktarma, ad verme, öğüt ve dua."
+        },
+        {
+          "front": "Boy ne anlama gelir?",
+          "back": "Bir anlatı veya hikâye bölümü."
+        },
+        {
+          "front": "Yedi başlı ejderha hangi özelliği gösterir?",
+          "back": "Olağanüstülük ve kahramanın yiğitliğinin sınanması."
+        },
+        {
+          "front": "Hürriyet Kasîdesi’nin yazarı ve dönemi?",
+          "back": "Namık Kemal; Tanzimat birinci kuşak."
+        },
+        {
+          "front": "Hürriyet Kasîdesi’nde hangi yenilik görülür?",
+          "back": "Eski nazım biçimiyle hürriyet, hak ve toplumsal sorumluluk gibi konuların işlenmesi."
+        },
+        {
+          "front": "Yeni Lisan’ın yayın çevresi nedir?",
+          "back": "Genç Kalemler; konuşma diline yaklaşmayı savunur."
+        },
+        {
+          "front": "Kaç Yerinden kimin eseridir?",
+          "back": "Ömer Seyfettin."
+        },
+        {
+          "front": "Kaç Yerinden’deki merkez kişi kimdir?",
+          "back": "I. Dünya Savaşı’nda çeşitli cephelerde görev alan Ferhat Ali Bey."
+        },
+        {
+          "front": "Açık ve örtük ileti nasıl ayrılır?",
+          "back": "Açık ileti doğrudan yazılır. Örtük ileti kanıtlardan çıkarılır."
+        },
+        {
+          "front": "Hikâyeyi şiire dönüştürürken ne korunabilir?",
+          "back": "Tema veya ana çatışma, yeni bir ritim ve imge düzeniyle korunabilir."
+        }
+      ],
+      "questions": [
+        {
+          "type": "Tür",
+          "prompt": "Oğuz beyleri toya katılır. Kahraman şiirle seslenir, yaşlı bilge sonunda dua eder. En olası tür hangisidir?",
+          "options": [
+            "Dede Korkut boyu",
+            "Tanzimat kasidesi",
+            "Biyografi",
+            "Küçürek hikâye"
+          ],
+          "explain": "Oğuz kültürü, toy, bilge ve nazım-nesir birlikteliği Dede Korkut’u işaret eder."
+        },
+        {
+          "type": "İşlev",
+          "prompt": "Bilgenin kahramana ad vermesi öncelikle hangi işlevi taşır?",
+          "options": [
+            "Kahramanın toplum içindeki yerini pekiştirmek",
+            "Olay yerini değiştirmek",
+            "Çatışmanın karşı tarafına katılmak",
+            "Anlatımın türünü roman yapmak"
+          ],
+          "explain": "Ad, kahramanın elde ettiği tanınmayı ve toplumsal kimliğini pekiştirir."
+        },
+        {
+          "type": "Kültür",
+          "prompt": "Bir anlatıda gün kuş sesleriyle, yazın gelişi otlaklarla belirlenir. Hangi çıkarım yapılabilir?",
+          "options": [
+            "Doğa zamanın anlaşılmasında ölçüt olarak kullanılır.",
+            "Kuşlar her zaman felaket habercisidir.",
+            "Otlak insan yaşamını etkilemez.",
+            "Hayvanlar her durumda mitolojik semboldür."
+          ],
+          "explain": "Verilen iki ayrıntı da zaman değişimini haber verir."
+        },
+        {
+          "type": "Tür karşılaştırması",
+          "prompt": "Dede Korkut, mesnevi ve roman hangi ortak özelliği taşıyabilir?",
+          "options": [
+            "Kurmaca olay ve kişilerle anlatı kurmak",
+            "Tamamının sözlü anonim gelenekten gelmesi",
+            "Aynı nazım biçimiyle yazılması",
+            "Yalnızca tarihî gerçekleri aktarması"
+          ],
+          "explain": "Tümünde olay anlatılabilir. Yapı, anlatım tekniği ve nazım/nesir tercihi değişir."
+        },
+        {
+          "type": "Biçim ve içerik",
+          "prompt": "Eski bir şiir biçimi ve aruz kullanılırken millet, hürriyet ve toplumsal hizmet işlenir. Hangi metin buna örnektir?",
+          "options": [
+            "Hürriyet Kasîdesi",
+            "Kaç Yerinden",
+            "Aslan ve Av Hayvanları",
+            "Oğuz Kağan Destanı"
+          ],
+          "explain": "Namık Kemal yeni düşünceleri geleneksel kaside biçimiyle dile getirir."
+        },
+        {
+          "type": "Dönem",
+          "prompt": "Şiir halkı hak ve özgürlüğe çağırıyorsa Tanzimat’ın hangi eğilimine daha yakındır?",
+          "options": [
+            "Birinci kuşağın toplumsal eğilimine",
+            "İkinci kuşağın bireysel estetiğine",
+            "Saf şiirin müzikalitesine",
+            "Yeni Lisan’ın dil programına"
+          ],
+          "explain": "Hak ve hürriyet vurgusu, birinci kuşağın toplumsal sanat anlayışıyla uyumludur."
+        },
+        {
+          "type": "Eser",
+          "prompt": "Hürriyet Kasîdesi hangi sanatçıya aittir?",
+          "options": [
+            "Namık Kemal",
+            "Ahmet Haşim",
+            "Şeyhî",
+            "Ömer Seyfettin"
+          ],
+          "explain": "Eser Tanzimat’ın ilk kuşak temsilcisi Namık Kemal’e aittir."
+        },
+        {
+          "type": "Şiir tahlili",
+          "prompt": "Bir şiir akşam manzarasıyla bireysel ruh hâlini sezdirir. Bir başkası vatan ve toplum sorumluluğunu öne çıkarır. En doğru karşılaştırma hangisidir?",
+          "options": [
+            "Farklı konu ve söyleyiş tercihleri vardır.",
+            "İkisinin siyasal mesajı aynıdır.",
+            "İlki doğadan söz etmez.",
+            "İkincisi kesinlikle bir tarih belgesidir."
+          ],
+          "explain": "Bireysel izlenim ile toplumsal çağrı metinlerin amaç ve söyleyişini farklılaştırır."
+        },
+        {
+          "type": "Dönem",
+          "prompt": "Genç Kalemler’de canlı konuşma diline yaklaşmayı ve sade Türkçeyi savunan hareket hangisidir?",
+          "options": [
+            "Yeni Lisan",
+            "Garip",
+            "İkinci Yeni",
+            "Encümen-i Şuarâ"
+          ],
+          "explain": "Yeni Lisan, Millî Edebiyat çevresinin dil programıdır."
+        },
+        {
+          "type": "Eşleştirme",
+          "prompt": "Kaç Yerinden adlı hikâyeyle ilgili hangi eşleştirme doğrudur?",
+          "options": [
+            "Ömer Seyfettin – Ferhat Ali Bey",
+            "Şeyhî – Salur Kazan",
+            "Namık Kemal – Ferhat Ali Bey",
+            "Ahmet Haşim – Oğuz Kağan"
+          ],
+          "explain": "Ömer Seyfettin, Ferhat Ali Bey’i fedakârlık temasının merkezine alır."
+        },
+        {
+          "type": "Tema",
+          "prompt": "Ferhat Ali Bey’in farklı cephelerde üstlendiği görevler hangi temayı en çok pekiştirir?",
+          "options": [
+            "Vatan için fedakârlık",
+            "Kentte yalnızlık",
+            "Estetikten uzaklaşma",
+            "Doğal çevrenin tahribi"
+          ],
+          "explain": "Görevlerin sürmesi kahramanın zorluklar karşısında gösterdiği fedakârlığı öne çıkarır."
+        },
+        {
+          "type": "Kurmaca",
+          "prompt": "Hikâyedeki savaş ve şehir gerçek, ailenin başına gelenler yazarın kurduğu olaylardır. Hangi yargı doğrudur?",
+          "options": [
+            "Tarihî gerçeklik kurmaca olaylara zemin olabilir.",
+            "Şehir gerçekse olaylar belgedir.",
+            "Kişiler kurmacaysa savaş da gerçek olamaz.",
+            "Hikâyeye zaman ve yer eklemek roman olmak için yeterlidir."
+          ],
+          "explain": "Bir edebî anlatı gerçek dönem ve yer öğelerini kurmaca kişilerle birleştirebilir."
+        },
+        {
+          "type": "Bakış açısı",
+          "prompt": "“Kapının eşiğinde kaldım. Adamın ne hissettiğini bilmiyordum, yalnız ellerinin titrediğini gördüm.” Hangi bakış açısı ağır basar?",
+          "options": [
+            "Kahraman anlatıcının sınırlı bakışı",
+            "Hâkim anlatıcının sınırsız bilgisi",
+            "Üçüncü kişili gözlemci",
+            "Dönüşümlü çoklu anlatıcı"
+          ],
+          "explain": "Birinci kişi olay içindedir. Karşısındakinin zihnini okumaz, gördüğü ayrıntıyı aktarır."
+        },
+        {
+          "type": "İleti",
+          "prompt": "“Birlik olmak, güçsüzlerin yükünü hafifletir.” diyen anlatıcı ne kullanmıştır?",
+          "options": [
+            "Açık ileti",
+            "Örtük ileti",
+            "Zaman atlaması",
+            "Betimleme"
+          ],
+          "explain": "Yargı doğrudan cümleye dönüştürülmüştür."
+        },
+        {
+          "type": "Yazım",
+          "prompt": "Hangi cümlede kesme işareti kurala uygun kullanılmıştır?",
+          "options": [
+            "Bu hikâyeler Anadolu’ya kadar ulaştı.",
+            "Türk Dil Kurumu’na bir yazı geldi.",
+            "Ankara’lı bir öğrenci yazıyı okudu.",
+            "Erzurum’da’ki sahne dikkat çekti."
+          ],
+          "explain": "Yer adına gelen çekim eki ayrılır. Kurum adında ve özel ada gelen yapım ekinde kesme kullanılmaz."
+        },
+        {
+          "type": "Yazım",
+          "prompt": "Bağlaç olan “de” hangi cümlede doğru yazılmıştır?",
+          "options": [
+            "Salur Kazan da beylerle ava çıktı.",
+            "Salur Kazan toyun da konuştu.",
+            "Kitap ta kahramanın adı geçiyor.",
+            "Bu boyu Ali’de dinledi."
+          ],
+          "explain": "İlk cümlede ekleme anlamı vardır. Toyunda ve kitapta bulunma eki, ‘Ali de’ ise bağlaçtır."
+        },
+        {
+          "type": "Noktalama",
+          "prompt": "“Yiğit bir an durdu ( ) sonra seslendi ( ) ‘Hey, beyler ( )’ ” Boşluklara sırasıyla ne gelir?",
+          "options": [
+            "Virgül, iki nokta, ünlem",
+            "İki nokta, virgül, nokta",
+            "Noktalı virgül, virgül, soru işareti",
+            "Nokta, ünlem, iki nokta"
+          ],
+          "explain": "Virgül sıralı yargıları ayırır, iki nokta doğrudan sözü tanıtır, ünlem seslenmeyi belirtir."
+        },
+        {
+          "type": "Veri yorumu",
+          "prompt": "Bir tabloda X’in ilk kaydı 1901, ikinci kaydı 1934; Y’nin tek kaydı 1922’dir. Hangi bilgiye ulaşılır?",
+          "options": [
+            "X’in ilk bilinen kaydı Y’nin kaydından eskidir.",
+            "X kesinlikle 1901’de oluşmuştur.",
+            "Y’nin 1922’den önce hiç anlatılmadığı bellidir.",
+            "X’in iki kaydı kelimesi kelimesine aynıdır."
+          ],
+          "explain": "Tablo kayıt sırasını gösterir. Ürünün oluşum tarihi ve içerik hakkında bilgi vermez."
+        },
+        {
+          "type": "Atölye",
+          "prompt": "Kaç Yerinden şiire uyarlanırken tema nasıl daha iyi korunur?",
+          "options": [
+            "Ana fedakârlık sahnesini imge ve dizelerle yeniden kurarak",
+            "Kişinin fedakârlığını tamamen çıkararak",
+            "Her cümleyi hiç değiştirmeden çoğaltarak",
+            "Tüm olayları yeni bir tema için bırakarak"
+          ],
+          "explain": "Şiire uyarlama, hikâyenin tema ve olayını şiirin olanaklarına göre yoğunlaştırır."
+        }
+      ]
+    }
+  ]
+}

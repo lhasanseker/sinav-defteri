@@ -1,0 +1,629 @@
+{
+  "scope": "MEB kataloğundaki Din Kültürü ve Ahlak Bilgisi 7 kitabının üç ünitesi. Anadolu’da İslam için 65–67. sayfalardaki ders metni Nisâ 69’u işler. İçindekiler sayfasında ayet numarası 136 yazıyor.",
+  "book": "http://aokul.gov.tr/Kitaplar/Kitaplar/2/8/29/din_kulturu_7%20d%C3%B6nem%202022.pdf",
+  "method": [
+    "İslam ve Bilim için kurum–işlev ve kişi–alan–eser olmak üzere iki tabloyu boş bir kâğıda hatırdan çiz.",
+    "Anadolu’da İslam’da Talas’tan Ahiliğe uzanan gelişimi kendi cümlelerinle kur. İtikadî, fıkhî ve tasavvufi yorumları ayrı sütunlarda tekrar et.",
+    "Tasavvuf bölümünde benzer terimleri çiftler hâlinde ayır ve üç ayetin mesajını birer kısa örnekle anlat."
+  ],
+  "units": [
+    {
+      "title": "İslam ve bilim",
+      "page": 10,
+      "summary": "Vahyin düşünme ve öğrenmeye verdiği önem, İslam medeniyetinde ilmin gelişmesi, eğitim kurumlarının ayrımı ve bilim insanlarının çalışma alanları bu ünitenin çekirdeğidir.",
+      "sections": [
+        {
+          "title": "Din, bilim ve araştırma",
+          "text": "Bilim gözlem, deney ve akıl yürütmeyle olgular üzerine sistemli bilgi üretir. Din insanın yaratılış, değer, amaç ve sorumluluk sorularına da yönelir. Kur’an’ın okumaya, akletmeye ve doğayı gözlemlemeye çağrısı öğrenme ve araştırmayı teşvik eder. Fâtır 27–28, varlıkların ve renklerin çeşitliliğine dikkat çeker ve bilginin Allah’a karşı bilinçli saygıyı derinleştirmesiyle bağ kurar."
+        },
+        {
+          "title": "Medeniyetin bilim birikimi",
+          "text": "İlk mescitlerde başlayan öğretim farklı kurumlara yayıldı. Abbasiler döneminde Bağdat’taki çeviri çalışmaları ve Beytü’l-hikme önceki bilgi birikiminin Arapçaya aktarılmasına ve özgün çalışmaların gelişmesine yardım etti. Bilgi sadece çevrilmedi, gözlem ve araştırmayla yeniden işlendi. Bilim insanlarının desteklenmesi, kitap birikimi, farklı toplumlarla temas ve eğitim kurumları gelişimi hızlandırdı."
+        },
+        {
+          "title": "Kurumlar ve işlevler",
+          "text": "Mescit ibadetin yanında ilk eğitim faaliyetlerine ev sahipliği yaptı. Mescid-i Nebevî yanındaki Suffe öğrenim ve barınma yeriydi. Mektep başlangıç düzeyindeki eğitimle, medrese daha düzenli ve ileri öğretimle anılır. Darü’l-kurra Kur’an okuyuşu, darü’l-hadis hadis öğretimi içindir. Beytü’l-hikme çeviri ve araştırma, kütüphane kitapların korunması ve kullanımı, rasathane astronomi gözlemi, darüşşifa sağlık hizmeti ve kimi yerlerde tıp eğitimi demektir."
+        },
+        {
+          "title": "İlim dalları ve başlıca isimler",
+          "text": "Fıkıh uygulamaya dönük dinî hükümleri, kelam inanç esaslarının gerekçelendirilmesini, tefsir Kur’an’ın anlamını, hadis Hz. Peygamber’den aktarılan rivayetleri inceler. Hârizmî cebir, Bîrûnî ve Uluğ Bey astronomi, İbnü’l-Heysem optik, Cezerî mekanik düzenekler, İbn Sînâ ve Ebû Bekir er-Râzî tıp, Câbir bin Hayyân kimya ile öne çıkar. Bîrûnî’nin astronomi eseri Kanûn-i Mesûdî, İbnü’l-Heysem’in optik eseri Kitâbü’l-Menâzır, Râzî’nin tıp eseri el-Hâvî’dir. Bu kişilerin pek çoğu birden fazla alanla ilgilenmiştir."
+        },
+        {
+          "title": "Sık karışan kişi, kurum ve eserler",
+          "text": "Mekke’de Dârü’l-Erkam, Medine’de Suffe ilk eğitim mekânları arasında karşılaştırılır. Nizamiye Medreseleri yüksek öğretim geleneğiyle, Abbasi halifesi Me’mun Bağdat’taki Beytü’l-hikme ile anılır. Piri Reis’in haritası ve Kitâb-ı Bahriye coğrafya ve denizcilik, Ali Kuşçu ve Uluğ Bey astronomi, Akşemseddin’in Maddetü’l-Hayât’ı tıp, Kindî ve Fârâbî felsefe, Aziz Sancar’ın DNA onarımı çalışmaları biyokimya alanına örnektir."
+        }
+      ],
+      "cards": [
+        {
+          "front": "Suffe hangi yapıyla bağlantılıdır?",
+          "back": "Mescid-i Nebevî yanında barınma ve öğretim için ayrılan yer."
+        },
+        {
+          "front": "Daru’l-kurra ile daru’l-hadis nasıl ayrılır?",
+          "back": "İlki Kur’an kıraati, ikincisi hadis öğretimiyle ilgilidir."
+        },
+        {
+          "front": "Beytü’l-hikme neyle öne çıkar?",
+          "back": "Bağdat’ta tercüme, araştırma, kitap ve ilim faaliyetleri."
+        },
+        {
+          "front": "Rasathane ve darüşşifa hangi ihtiyaçlara cevap verir?",
+          "back": "Rasathane gök gözlemi, darüşşifa sağlık ve kimi zaman tıp eğitimine."
+        },
+        {
+          "front": "Kitâbü’l-Menâzır’ın yazarı ve alanı?",
+          "back": "İbnü’l-Heysem, optik."
+        },
+        {
+          "front": "Cezerî’nin ayırt edici alanı hangisi?",
+          "back": "Otomatik düzenekler ve mekanik."
+        },
+        {
+          "front": "Fâtır 27–28’de hangi bağ öne çıkar?",
+          "back": "Doğadaki çeşitliliği görme ve bilgi yoluyla Allah’a saygının derinleşmesi."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Bir öğrenci Kur’an’ın farklı okuma usulleri ve doğru telaffuz üzerine özel eğitim alacak. Hangi kurum ona uygundur?",
+          "options": [
+            "Daru’l-kurra",
+            "Daru’l-hadis",
+            "Darüşşifa",
+            "Rasathane"
+          ],
+          "explain": "Kıraat ve Kur’an okuyuşu daru’l-kurranın uzmanlık alanıdır.",
+          "type": "Senaryo"
+        },
+        {
+          "prompt": "Tarihî bir merkezde farklı dillerdeki felsefe, tıp ve astronomi eserleri Arapçaya aktarılıyor. Hangi kurum bu çalışmanın tipik örneğidir?",
+          "options": [
+            "Beytü’l-hikme",
+            "Daru’l-kurra",
+            "Şifahane",
+            "Ahilik teşkilatı"
+          ],
+          "explain": "Bağdat’taki Beytü’l-hikme çeviri ve ilmî araştırma merkezi olarak öne çıkar.",
+          "type": "Senaryo"
+        },
+        {
+          "prompt": "Mescid-i Nebevî’ye bağlı ilk öğrenim ve barınma yeri hangisidir?",
+          "options": [
+            "Suffe",
+            "Rasathane",
+            "Beytü’l-hikme",
+            "Kütüphane"
+          ],
+          "explain": "Mescid-i Nebevî ile birlikte anılan eğitim ve barınma alanı Suffe’dir.",
+          "type": "Eşleştirme"
+        },
+        {
+          "prompt": "Bir âlim namaz vakitlerinin hesaplanmasına katkı için yıldızların konumlarını sistemli olarak ölçmek istiyor. Hangi kurumun olanakları en uygundur?",
+          "options": [
+            "Rasathane",
+            "Darüşşifa",
+            "Suffe",
+            "Daru’l-hadis"
+          ],
+          "explain": "Sistemli gök gözlemleri rasathanenin çalışma alanıdır.",
+          "type": "Senaryo"
+        },
+        {
+          "prompt": "Kişi ve çalışma alanı eşleştirmelerinden hangisi doğrudur?",
+          "options": [
+            "Cezerî–mekanik",
+            "İbnü’l-Heysem–fıkıh",
+            "Hârizmî–optik",
+            "İbn Sînâ–hadis"
+          ],
+          "explain": "Cezerî otomatik düzenekleriyle, İbnü’l-Heysem optikle öne çıkar.",
+          "type": "Eşleştirme"
+        },
+        {
+          "prompt": "Kitâbü’l-Menâzır adlı eser hangi bilimsel alanla ilişkilidir?",
+          "options": [
+            "Optik",
+            "Cebir",
+            "Tıp",
+            "Coğrafya"
+          ],
+          "explain": "İbnü’l-Heysem’in eseri ışık ve görme araştırmalarıyla bağlantılıdır.",
+          "type": "Eşleştirme"
+        },
+        {
+          "prompt": "Tıp alanındaki el-Hâvî eseri aşağıdakilerden kime aittir?",
+          "options": [
+            "Ebû Bekir er-Râzî",
+            "Hârizmî",
+            "Uluğ Bey",
+            "Bîrûnî"
+          ],
+          "explain": "Râzî’nin ayırt edici eseri el-Hâvî, Bîrûnî’nin bu ünitedeki astronomi eseri Kanûn-i Mesûdî’dir.",
+          "type": "Eşleştirme"
+        },
+        {
+          "prompt": "Bir araştırmacı imanın esaslarını aklî ve naklî delillerle temellendiriyor. Çalışması en doğrudan hangi alana girer?",
+          "options": [
+            "Kelam",
+            "Tefsir",
+            "Kıraat",
+            "Fıkıh"
+          ],
+          "explain": "Kelam, inanç esaslarını açıklama ve gerekçelendirme alanıdır.",
+          "type": "Kavram"
+        },
+        {
+          "prompt": "Bir çalışmada Kur’an ayetlerinin bağlamı ve taşıdığı anlamların açıklanması merkezdedir. Bu hangi ilim dalıdır?",
+          "options": [
+            "Tefsir",
+            "Kelam",
+            "Hadis",
+            "Fıkıh"
+          ],
+          "explain": "Tefsir Kur’an’ı anlamlandırır. Fıkıh uygulamaya dönük hükümlerle ilgilenir.",
+          "type": "Kavram"
+        },
+        {
+          "prompt": "Fâtır 27–28, doğadaki çeşitliliğe dikkat çektikten sonra ilim sahiplerinden söz eder. Bu anlatımın vurgusu hangisidir?",
+          "options": [
+            "Gözlem ve bilgi insanın ilahî düzene ilişkin farkındalığını derinleştirebilir.",
+            "Dinî duyarlılık doğadaki olguları araştırmayı gereksiz kılar.",
+            "Doğadaki tüm canlıların aynı görünüşte olması beklenir.",
+            "İnsanın bütün bilgileri yalnızca tek bir yöntemle edinilir."
+          ],
+          "explain": "Ayetin doğa örnekleri, okuyucuyu çeşitliliği düşünmeye ve bilginin değerini görmeye çağırır.",
+          "type": "Yorum"
+        },
+        {
+          "prompt": "Çevirilerin yanı sıra matematik, tıp ve astronomide yeni eserler verilmesi hangi sonucu destekler?",
+          "options": [
+            "Alınan bilgi yeniden işlenmiş ve özgün çalışmalarla geliştirilmiştir.",
+            "İlmî çalışma eski eserlerin aktarımıyla sınırlı kalmıştır.",
+            "Medeniyetler arasında bilgi alışverişi olmamıştır.",
+            "Kurumların çalışması sadece temel okuryazarlıkla sınırlıdır."
+          ],
+          "explain": "Çeviri var olan birikime ulaşmayı, özgün eserler ise o birikimin geliştirilmesini gösterir.",
+          "type": "Yorum"
+        },
+        {
+          "prompt": "Uluğ Bey adıyla anılan Semerkant’taki bilimsel faaliyetler hangi alana örnektir?",
+          "options": [
+            "Astronomik gözlem",
+            "Hadis usulü",
+            "Tıp eğitimi",
+            "Optik araç üretimi"
+          ],
+          "explain": "Uluğ Bey rasathane, gözlem ve astronomi tablolarıyla anılır.",
+          "type": "Eşleştirme"
+        },
+        {
+          "type": "Eşleştirme",
+          "prompt": "Mekke döneminde Müslümanların toplandığı ve eğitim gördüğü sahabi evi hangi adla anılır?",
+          "options": [
+            "Dârü’l-Erkam",
+            "Suffe",
+            "Nizamiye Medresesi",
+            "Beytü’l-hikme"
+          ],
+          "explain": "Dârü’l-Erkam Mekke’de, Suffe ise hicret sonrasında Medine’deki Mescid-i Nebevî ile ilişkilidir."
+        },
+        {
+          "type": "Eşleştirme",
+          "prompt": "Akşemseddin’in Maddetü’l-Hayât adlı eserinin konusu hangi alana girer?",
+          "options": [
+            "Tıp",
+            "Cebir",
+            "Kartografya",
+            "Hadis"
+          ],
+          "explain": "Eserin hastalıkların yayılmasına ilişkin açıklamaları tıp alanındadır."
+        },
+        {
+          "type": "Eşleştirme",
+          "prompt": "Piri Reis’in dünya haritası ile Kitâb-ı Bahriye hangi alana doğrudan örnektir?",
+          "options": [
+            "Coğrafya ve denizcilik",
+            "Fizik ve optik",
+            "Tıp ve eczacılık",
+            "Fıkıh ve kelam"
+          ],
+          "explain": "Harita ve seyir rehberi coğrafi bilgiler ile denizcilik deneyimini bir araya getirir."
+        },
+        {
+          "type": "Eşleştirme",
+          "prompt": "Ali Kuşçu, Bîrûnî ve Uluğ Bey’in ortak çalışma alanı olarak öne çıkan dal hangisidir?",
+          "options": [
+            "Astronomi",
+            "Hadis",
+            "Dilbilim",
+            "Tıp"
+          ],
+          "explain": "Üç isim de gök cisimleri, hesaplama ve gözlem alanlarında anılır."
+        }
+      ]
+    },
+    {
+      "title": "Anadolu’da İslam",
+      "page": 50,
+      "summary": "Türklerin İslamlaşması uzun bir süreçtir. Kurumların ve şahsiyetlerin farklı katkılarını tanı. Ayet bölümünde Nisâ 69’un örnek kişilerle beraberlik mesajını öğren.",
+      "sections": [
+        {
+          "title": "Tarih ve yayılma",
+          "text": "İlk karşılaşmalar askerî ve siyasi gerilimler de içerdi. Emeviler döneminde Arap olmayan Müslümanların karşılaştığı mevali ayrımı yakınlaşmayı yavaşlatabildi. 751 Talas Savaşı’nda Türk topluluklarının Abbasiler yanında yer alması ilişkilerin güçlenmesinde bir dönemeç oldu. Ticaret, seyahat, alperenler, dervişler, eğitim ve siyasi gelişmeler zaman içinde etkili oldu. Karahanlılarda Satuk Buğra Han ve devletin İslamlaşması önemli bir halkadır."
+        },
+        {
+          "title": "Ribat, fütüvvet ve ahilik",
+          "text": "Ribat kaleleri sınır güvenliği yanında yolcu barındırma ve öğrenim gibi görevler üstlenebildi. Fütüvvet yiğitlik, cömertlik ve özgecilik gibi ahlaki değerlerin birlikteliğidir. Ahi Evran’la anılan ahilik bu değerlerin Anadolu esnaf ve zanaatkârları arasında mesleki eğitim, dürüst üretim ve dayanışmayla uygulanmasıdır."
+        },
+        {
+          "title": "Fıkıh ve itikadın öncüleri",
+          "text": "Ebû Hanîfe ve İmam Şâfiî fıkıh ekolleriyle, Cafer es-Sâdık Caferî yorum geleneğiyle ilişkilidir. Mâtürîdî ve Eş’arî inanç esaslarının açıklanmasıyla tanınan kelam âlimleridir. Sorularda esnaf ahlakı veya şiir vurgusu bu kategoriden bir şahsiyeti işaret etmez."
+        },
+        {
+          "title": "Kültür ve tasavvuf şahsiyetleri",
+          "text": "Ahmet Yesevî Türkçe hikmetleri ve Dîvân-ı Hikmet’iyle, Mevlânâ Mesnevî’siyle, Ahi Evran ahilik teşkilatıyla, Hacı Bektaş-ı Veli Makâlât’la, Yunus Emre sade Türkçe ile ilahi sevgi ve insan sevgisini birleştiren şiirleriyle tanınır. Sarı Saltuk Balkanlar’daki İslamlaşma anlatılarına, Hacı Bayram-ı Veli Ankara ve Bayramiyye geleneğine bağlanır."
+        },
+        {
+          "title": "Nisâ 69",
+          "text": "Kitabın ders sayfalarında Allah’a ve peygambere itaat edenlerin peygamberler, sıddıklar, şehitler ve salihlerle beraberliği vurgulanır. Sıddık doğruluğu içselleştiren, salih iyi ve yararlı davranışta bulunan kişiyi ifade eder. Ayeti bir davranışın kimin örnek çizgisine yaklaştırdığını hatırlamak için kullan."
+        }
+      ],
+      "cards": [
+        {
+          "front": "Talas Savaşı neden önemlidir?",
+          "back": "751’de Türklerle Abbasiler arasındaki ilişkinin güçlenmesinde dönemeçtir."
+        },
+        {
+          "front": "Satuk Buğra Han hangi devletle ilişkilidir?",
+          "back": "Karahanlılar."
+        },
+        {
+          "front": "Fütüvvet ve ahilik nasıl ilişkilidir?",
+          "back": "Fütüvvet ahlaki bir ülkü, ahilik bu ülküyü meslek ve dayanışma düzenine taşıyan teşkilattır."
+        },
+        {
+          "front": "Mâtürîdî ve Eş’arî hangi alanla anılır?",
+          "back": "Kelam ve itikadî yorum."
+        },
+        {
+          "front": "Dîvân-ı Hikmet ve Makâlât kimle ilişkilidir?",
+          "back": "Dîvân-ı Hikmet Ahmet Yesevî, Makâlât Hacı Bektaş-ı Veli."
+        },
+        {
+          "front": "Sarı Saltuk hangi coğrafyayla özellikle ilişkilidir?",
+          "back": "Balkanlar ve Rumeli."
+        },
+        {
+          "front": "Nisâ 69’da kimlerle beraber olma vurgulanır?",
+          "back": "Peygamberler, sıddıklar, şehitler ve salihlerle."
+        },
+        {
+          "front": "Ebû Hanîfe ve Mâtürîdî’ye bağlanan eserler hangileridir?",
+          "back": "El-Fıkhü’l-Ekber Ebû Hanîfe’ye, Kitâbü’t-Tevhîd ve Te’vîlâtü’l-Kur’ân Mâtürîdî’ye bağlanır."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Türklerin İslamlaşmasıyla ilgili hangi yorum ders kapsamına uygundur?",
+          "options": [
+            "Siyasi ilişkiler, ticaret ve gönüllü kültürel etkileşim farklı dönemlerde katkı sağlamıştır.",
+            "751’de bütün Türk toplulukları aynı anda İslam’ı kabul etmiştir.",
+            "Tarihsel süreç yalnızca bir elçinin konuşmasıyla başlamış ve bitmiştir.",
+            "Anadolu’ya gelmeden önce Türkler ve Müslümanlar hiçbir biçimde karşılaşmamıştır."
+          ],
+          "explain": "Dönemeçler süreci hızlandırır. İslamlaşmanın tamamını tek olaya bağlamak doğru olmaz.",
+          "type": "Yorum"
+        },
+        {
+          "prompt": "751’de Türklerle Abbasilerin yakınlaşmasına katkı veren olay hangisidir?",
+          "options": [
+            "Talas Savaşı",
+            "Malazgirt Savaşı",
+            "Dandanakan Savaşı",
+            "Kösedağ Savaşı"
+          ],
+          "explain": "Talas, Orta Asya’daki Arap-Türk ilişkileri açısından dersin özellikle andığı savaştır.",
+          "type": "Eşleştirme"
+        },
+        {
+          "prompt": "Bir sınır yerleşimindeki yapı görevlilere savunma olanağı sağlıyor, yolculara da konaklama sunuyor. Hangi kavramı örnekler?",
+          "options": [
+            "Ribat",
+            "Cemevi",
+            "Rasathane",
+            "Daru’l-kurra"
+          ],
+          "explain": "Sınır, savunma ve yolcu barındırma işlevlerinin bileşimi ribatı gösterir.",
+          "type": "Senaryo"
+        },
+        {
+          "prompt": "Bir ustalar birliği çırak yetiştiriyor, hileli üretime karşı denetim yapıyor ve zor durumda kalan üyelerine destek oluyor. Hangi teşkilat örneklenmiştir?",
+          "options": [
+            "Ahilik",
+            "Kadirilik",
+            "Bayramiyye",
+            "Beytü’l-hikme"
+          ],
+          "explain": "Esnafın ahlaki ve mesleki eğitimiyle dayanışması ahiliğin belirleyici özellikleridir.",
+          "type": "Senaryo"
+        },
+        {
+          "prompt": "İnanç esaslarını açıklayan itikadî yaklaşım ile öne çıkan iki isim hangisidir?",
+          "options": [
+            "Mâtürîdî ve Eş’arî",
+            "Ebû Hanîfe ve İmam Şâfiî",
+            "Yunus Emre ve Sarı Saltuk",
+            "Ahi Evran ve Hacı Bayram-ı Veli"
+          ],
+          "explain": "Mâtürîdî ve Eş’arî kelam ekolleriyle anılır. Fıkıh ekolleri farklı bir alandır.",
+          "type": "Eşleştirme"
+        },
+        {
+          "prompt": "Halka Türkçe hikmetlerle ulaşıp Dîvân-ı Hikmet’le anılan isim kimdir?",
+          "options": [
+            "Ahmet Yesevî",
+            "Hacı Bayram-ı Veli",
+            "Sarı Saltuk",
+            "Hacı Bektaş-ı Veli"
+          ],
+          "explain": "Eserin adındaki hikmet ifadesi Ahmet Yesevî’nin şiir geleneğini çağrıştırır.",
+          "type": "Eşleştirme"
+        },
+        {
+          "prompt": "Hacı Bektaş-ı Veli ile ilişkilendirilen eser hangisidir?",
+          "options": [
+            "Makâlât",
+            "Mesnevî",
+            "Dîvân-ı Hikmet",
+            "Kitâbü’t-Tevhîd"
+          ],
+          "explain": "Makâlât’ta dört kapı kırk makam öğretisi yer alır.",
+          "type": "Eşleştirme"
+        },
+        {
+          "prompt": "Balkanlar’daki İslamlaşma anlatılarında öne çıkan gönül eri kimdir?",
+          "options": [
+            "Sarı Saltuk",
+            "İmam Şâfiî",
+            "Hacı Bayram-ı Veli",
+            "Cafer es-Sâdık"
+          ],
+          "explain": "Sarı Saltuk’un faaliyetleri Rumeli ve Balkanlar’la birlikte anlatılır.",
+          "type": "Eşleştirme"
+        },
+        {
+          "prompt": "Nisâ 69’un örnek şahsiyetlerle ilgili mesajı hangisidir?",
+          "options": [
+            "Allah’a ve peygambere itaat edenler peygamberler, sıddıklar, şehitler ve salihlerle beraber olur.",
+            "Kişinin değeri yalnızca zenginliğiyle ölçülür.",
+            "Çalışmak yerine soy bağına güvenmek gerekir.",
+            "Farklı mesleklerde bulunan kişiler aynı ahlaki değerleri paylaşamaz."
+          ],
+          "explain": "Ayet örnek kişilerin niteliğini ve itaatin insanı bu çizgiye yöneltmesini anlatır.",
+          "type": "Yorum"
+        },
+        {
+          "prompt": "Ankara’da yaşamış, Bayramiyye geleneğine adını veren şahsiyet kimdir?",
+          "options": [
+            "Hacı Bayram-ı Veli",
+            "Mevlânâ Celâleddîn-i Rûmî",
+            "Hacı Bektaş-ı Veli",
+            "Sarı Saltuk"
+          ],
+          "explain": "Ankara ve Bayramiyye birlikte Hacı Bayram-ı Veli’ye işaret eder.",
+          "type": "Eşleştirme"
+        }
+      ]
+    },
+    {
+      "title": "İslam düşüncesinde tasavvufi yorumlar",
+      "page": 76,
+      "summary": "Tasavvufun gayesi kalbi ve davranışı olgunlaştırmaktır. Tarihsel dönemleri, kültürümüzdeki yorumları, Alevilik-Bektaşilikteki erkânı ve Hucurât 10’u ayır.",
+      "sections": [
+        {
+          "title": "Oluşum: züht, düşünce, tarikat",
+          "text": "Tasavvuf İslam’ın manevi ve ahlaki yönünü, Allah’a yakınlık bilinciyle yaşamayı öne çıkarır. İlk züht döneminde dünyaya aşırı bağlanmamak, sonraki tasavvuf döneminde kavram ve düşüncenin gelişmesi, tarikat döneminde ise eğitim yollarının kurumlaşması belirgindir. İhsan Allah’ı görür gibi kulluk etme, ihlas davranışta içtenlik ve Allah’ın rızasını gözetme, zikir Allah’ı anma, halvet manevi amaçla bir süre yalnız kalma anlamına gelir."
+        },
+        {
+          "title": "Edep ve manevi eğitim",
+          "text": "İnsan-ı kâmil ahlaki ve manevi olgunluğu ifade eder. Edep ölçülü ve saygılı davranış, mürşid yön gösteren eğitici, mürid bu yolda eğitim alan kişidir. Seyrüsülûk manevi eğitim yolculuğu, riyazet ise nefsin eğitimi için uygulanan disiplinleri anlatır. Olgunluk ibadetin yanında merhamet, doğruluk, yardımlaşma ve kul hakkına özenle görünür."
+        },
+        {
+          "title": "Tasavvufi yorumlar",
+          "text": "Yesevilik Ahmet Yesevî ve Türkçe hikmetlerle, Kadirilik Abdülkâdir Geylânî’yle, Rifailik Ahmed er-Rifâî’yle, Mevlevilik Hz. Mevlânâ’nın düşünceleri ve Sultan Veled’in sistemleştirmesiyle, Nakşibendilik Bahâeddin Nakşibend ve hafî zikirle ilişkilidir. Mevlevi semâı ile Alevi-Bektaşi cemindeki semahı kendi bağlamlarıyla öğren."
+        },
+        {
+          "title": "Alevilik-Bektaşilikte kavramlar ve erkân",
+          "text": "Cem toplu erkân, cemevi bunun gerçekleştiği mekândır. Cem içinde on iki hizmet bulunur. Musahiplik iki aile veya kişinin yol kardeşliği, razılık birbirine karşı hak ve gönül birliğini gözetme, gülbank dua, semah erkân içindeki manevi uygulamadır. Kerbelâ ve Muharrem, Hz. Hüseyin ve yakınlarının yaşadığı olayın anılmasıyla bağlantılıdır. Hacı Bektaş-ı Veli’nin dört kapısı şeriat, tarikat, marifet, hakikattir."
+        },
+        {
+          "title": "Hucurât 10",
+          "text": "İnananların kardeşliği ilkesinden, araları bozulanları barıştırma sorumluluğu çıkar. Ayet yalnız bireysel takvayı değil, toplumsal anlaşmazlığın onarılmasını da gündeme getirir."
+        },
+        {
+          "title": "Cem erkânında görevler ve terimler",
+          "text": "Cem erkânında dede yönetir, rehber yola girecek kişiye yol gösterir, gözcü düzeni gözetir. Zakir sazla ve sözle yürütülen bölümlerde görev alır, çerağcı aydınlatmayı üstlenir. Ocak, Alevi geleneğinde dedenin mensup olduğu soy ve manevi bağlılık çevresini ifade eder. Farklı cemlerin ortak amacı birlik, razılık ve kul hakkına özen olduğu gibi bazıları ikrar ve musahiplik gibi belirli bir amaca da yönelir."
+        }
+      ],
+      "cards": [
+        {
+          "front": "İhsan ve ihlas arasındaki ayrım nedir?",
+          "back": "İhsan Allah’ı görüyormuş gibi kulluk, ihlas niyetin içtenliği ve Allah’ın rızasına yönelmesidir."
+        },
+        {
+          "front": "Tasavvuf tarihindeki üç dönem nasıl sıralanır?",
+          "back": "Züht, tasavvufun düşünce olarak gelişmesi, tarikatların kurumlaşması."
+        },
+        {
+          "front": "Mevleviliği sistemleştiren isim kimdir?",
+          "back": "Mevlânâ’nın oğlu Sultan Veled."
+        },
+        {
+          "front": "Rifailik ve Kadiriliğin öncüleri kimdir?",
+          "back": "Ahmed er-Rifâî ve Abdülkâdir Geylânî."
+        },
+        {
+          "front": "Hafî zikir hangi yorumla özellikle anılır?",
+          "back": "Nakşibendilik."
+        },
+        {
+          "front": "Cem, musahiplik ve gülbank neyi anlatır?",
+          "back": "Toplu erkân, yol kardeşliği ve dua."
+        },
+        {
+          "front": "Dört kapıyı sırala.",
+          "back": "Şeriat, tarikat, marifet, hakikat."
+        },
+        {
+          "front": "Hucurât 10’un uygulama mesajı nedir?",
+          "back": "Kardeşlik gereği anlaşmazlığa düşenleri barıştırmak."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Tasavvufta Allah’ı görüyormuş gibi ibadet etme bilincine ne denir?",
+          "options": [
+            "İhsan",
+            "İhlas",
+            "Halvet",
+            "Fakr"
+          ],
+          "explain": "İhsan kulluk bilincini, ihlas niyetin samimiyetini vurgular.",
+          "type": "Eşleştirme"
+        },
+        {
+          "prompt": "Bir öğrenci bir iyiliği övülmek için değil, yalnızca Allah’ın rızasını gözeterek yapıyor. Burada hangi kavram belirleyicidir?",
+          "options": [
+            "İhlas",
+            "Halvet",
+            "Zikir",
+            "Riyazet"
+          ],
+          "explain": "Davranışın niyeti ve samimiyet vurgusu ihlastır.",
+          "type": "Senaryo"
+        },
+        {
+          "prompt": "Tasavvufi düşüncenin gelişimindeki doğru dönem sırası hangisidir?",
+          "options": [
+            "Züht, tasavvuf, tarikat",
+            "Tarikat, züht, tasavvuf",
+            "Tasavvuf, tarikat, züht",
+            "Tarikat, tasavvuf, züht"
+          ],
+          "explain": "Dünyaya bağlılığı azaltan tutum önce, kavramsal gelişim ve örgütlü yollar daha sonradır.",
+          "type": "Eşleştirme"
+        },
+        {
+          "prompt": "Manevi eğitimde rehberlik eden kişiye ne ad verilir?",
+          "options": [
+            "Mürşid",
+            "Mürid",
+            "Müfessir",
+            "Müctehid"
+          ],
+          "explain": "Mürşid yön gösterir, mürid manevi eğitim alan kişidir.",
+          "type": "Kavram"
+        },
+        {
+          "prompt": "Kadirilik hangi öncüyle anılır?",
+          "options": [
+            "Abdülkâdir Geylânî",
+            "Ahmed er-Rifâî",
+            "Bahâeddin Nakşibend",
+            "Sultan Veled"
+          ],
+          "explain": "Her isim farklı bir tasavvufi geleneği temsil eder. Abdülkâdir Geylânî Kadiriliğin piridir.",
+          "type": "Eşleştirme"
+        },
+        {
+          "prompt": "Sultan Veled’in sistemleştirdiği, semâ geleneğiyle bilinen yol hangisidir?",
+          "options": [
+            "Mevlevilik",
+            "Rifailik",
+            "Nakşibendilik",
+            "Yesevilik"
+          ],
+          "explain": "Mevlânâ ve Sultan Veled isimleri, semâ ile birlikte Mevleviliğe götürür.",
+          "type": "Eşleştirme"
+        },
+        {
+          "prompt": "Günlük hayatın akışı içinde sessiz zikir vurgusu ve Bahâeddin Nakşibend hangi yorumla ilişkilidir?",
+          "options": [
+            "Nakşibendilik",
+            "Kadirilik",
+            "Mevlevilik",
+            "Rifailik"
+          ],
+          "explain": "Öncünün adı ve hafî zikir birlikte Nakşibendiliğin belirleyici işaretleridir.",
+          "type": "Eşleştirme"
+        },
+        {
+          "prompt": "Cemde iki aile karşılıklı sorumluluk üstlenmek için yol kardeşliği kuruyor. Bu ilişkiye ne ad verilir?",
+          "options": [
+            "Musahiplik",
+            "Gülbank",
+            "Semah",
+            "Halvet"
+          ],
+          "explain": "Musahiplik manevi kardeşlik ve karşılıklı sorumluluk bağıdır.",
+          "type": "Senaryo"
+        },
+        {
+          "prompt": "Cem erkânında belirli biçimlerde okunan duaya ne ad verilir?",
+          "options": [
+            "Gülbank",
+            "Semah",
+            "Musahiplik",
+            "Fütüvvet"
+          ],
+          "explain": "Gülbank dua, semah erkân içindeki ayrı bir manevi uygulamadır.",
+          "type": "Kavram"
+        },
+        {
+          "prompt": "Makâlât’taki dört kapının doğru sıralaması hangisidir?",
+          "options": [
+            "Şeriat, tarikat, marifet, hakikat",
+            "Şeriat, hakikat, tarikat, marifet",
+            "Tarikat, şeriat, hakikat, marifet",
+            "Marifet, şeriat, tarikat, hakikat"
+          ],
+          "explain": "Dört kapı, dinî ölçülerden yol ve bilgeliğe, oradan hakikate doğru sıralanır.",
+          "type": "Eşleştirme"
+        },
+        {
+          "prompt": "Bir grup öğrenci arası açılan iki arkadaşını dinleyip uzlaştırmaya çalışıyor. Bu örnek hangi ayetin ünitedeki mesajını yansıtır?",
+          "options": [
+            "Hucurât 10",
+            "Fâtır 27",
+            "Nisâ 69",
+            "En’âm 152"
+          ],
+          "explain": "Hucurât 10 kardeşlikten doğan barıştırma sorumluluğunu açıkça vurgular.",
+          "type": "Yorum"
+        },
+        {
+          "type": "Eşleştirme",
+          "prompt": "Cem erkânında sazıyla ve sözüyle deyişleri, mersiyeleri ve semah bölümünü icra eden hizmet sahibi kimdir?",
+          "options": [
+            "Zakir",
+            "Gözcü",
+            "Çerağcı",
+            "Peyikçi"
+          ],
+          "explain": "Zakir saz ve sözle, çerağcı aydınlatmayla, gözcü düzenle ilişkilidir."
+        },
+        {
+          "type": "Kavram",
+          "prompt": "Alevi-Bektaşi geleneğinde dedenin ait olduğu soy ve manevi bağlılık çevresine hangi ad verilir?",
+          "options": [
+            "Ocak",
+            "Gülbank",
+            "Semah",
+            "Çerağ"
+          ],
+          "explain": "Ocak dedelikle bağlantılı soy ve manevi çevreyi anlatır."
+        }
+      ]
+    }
+  ]
+}

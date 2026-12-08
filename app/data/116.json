@@ -1,0 +1,610 @@
+{
+  "scope": "MEB kataloğu: 11. sınıf ders kitabı, basılı s. 95’ten sonuna. 3. ünitede 3.3 ve 3.4 ile başla. 4. ve 5. ünitelerin tamamı kapsamda.",
+  "book": "http://aokul.gov.tr/Kitaplar/Kitaplar/2/8/28/din_kulturu_6%20d%C3%B6nem%202022.pdf",
+  "method": [
+    "İlk turda her ünitenin ayrım çiftlerini yaz: YTB–YEE, deizm–teizm, agnostisizm–ateizm, Fısıh–Paskalya.",
+    "İkinci turda her görüşün ana iddiasını adını görmeden bir cümleyle söyle. Dinler bölümünde tarih, kitap, ritüel ve mekân başlıklarıyla mini tablo yap.",
+    "Son turda önce kısa bilgi, sonra yorum sorularını çöz. Yanlışında metindeki belirleyici sözcüğü bul ve ilgili kartı aynı gün ve ertesi gün tekrar et."
+  ],
+  "units": [
+    {
+      "title": "İslam medeniyetinin bugünü ve geleceği",
+      "page": 96,
+      "summary": "Basılı s. 95–111. Tarihî ve kültürel bağların günümüzde hangi kurumlarla canlı tutulduğunu kavra. Rûm suresi 9. ayeti geçmiş toplumların sonuçlarından ders alma bağlamında oku.",
+      "sections": [
+        {
+          "title": "Dayanışmanın kurumlaşması",
+          "text": "Gönül coğrafyası, ortak tarih, kültür ve değerlerle bağ kurulan geniş çevreyi anlatır. Kurumlar bu birikimi eğitim, sosyal yardım, kültür ve iş birliği projeleriyle geleceğe taşır. Kitap bu faaliyetleri medeniyetin iyilik ve dayanışma anlayışının bugünkü örnekleri olarak ele alır."
+        },
+        {
+          "title": "Beş kurumun ayırt edici faaliyetleri",
+          "text": "TİKA kalkınma odaklı yerel projelere, örneğin içme suyu veya tarım desteğine katkı verir. YTB yurt dışındaki Türkler ve akraba topluluklarla bağ kurar ve Türkiye Bursları programını yürütür. Yunus Emre Enstitüsü Türkçe öğretimi, Türkoloji ve kültür sanatla öne çıkar. Türkiye Maarif Vakfı yurt dışında okul ve örgün eğitim faaliyetleri yürütür. Türkiye Diyanet Vakfı dinî eğitim, yayın ve insani yardım çalışmalarını destekler."
+        },
+        {
+          "title": "Rûm 9 ve ayetleri anlamlandırma",
+          "text": "Rûm 9 önceki toplumların akıbetini incelemeye çağırır. Maddi imkân ve güçlü yapı, adaletli davranmanın yerini tutmaz. Ayetleri incelerken konu bütünlüğünü, ayetin indiriliş bağlamını ve maksadını, dilini, Kur’an’ın genel ilkelerini, Hz. Peygamber ve ilk muhatapların açıklamalarını, gerektiğinde ilgili bilimlerin sunduğu bilgileri birlikte değerlendir."
+        }
+      ],
+      "cards": [
+        {
+          "front": "Türkiye Bursları programını yürüten kurum hangisidir?",
+          "back": "Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı (YTB)."
+        },
+        {
+          "front": "Yurt dışında Türkçe kursu ve Türkoloji desteği denince hangi kurum akla gelir?",
+          "back": "Yunus Emre Enstitüsü (YEE)."
+        },
+        {
+          "front": "Yurt dışında örgün eğitim ve okul ağıyla öne çıkan vakıf hangisidir?",
+          "back": "Türkiye Maarif Vakfı (TMV)."
+        },
+        {
+          "front": "Su kuyusu, tarım desteği ve yerel kalkınma neyi düşündürür?",
+          "back": "Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı (TİKA)."
+        },
+        {
+          "front": "Dinî yayın, kurban yardımı ve din hizmetini birlikte hangi vakıf örnekler?",
+          "back": "Türkiye Diyanet Vakfı (TDV)."
+        },
+        {
+          "front": "Rûm 9 için anahtar düşünce nedir?",
+          "back": "Geçmiş toplumların akıbetini gözlemlemek ve davranışlarının sonuçlarından ders almak."
+        },
+        {
+          "front": "Esbabınüzul neyi araştırır?",
+          "back": "Ayetin inişiyle bağlantılı şartları, soru veya olayları araştırır."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Bir kurum, kurak bir bölgede köylere temiz su altyapısı kuruyor ve çiftçilere üretim eğitimi veriyor. Bu proje hangi kurumun ayırt edici çalışma alanına daha yakındır?",
+          "options": [
+            "TİKA",
+            "Yunus Emre Enstitüsü",
+            "YTB",
+            "Türkiye Maarif Vakfı"
+          ],
+          "explain": "İçme suyu ve yerel üretim birlikte bir kalkınma iş birliği projesini gösterir.",
+          "type": "Senaryo"
+        },
+        {
+          "prompt": "YTB’yi diğer kurumlardan ayıran program hangisidir?",
+          "options": [
+            "Türkiye Bursları",
+            "Türkçe Yaz Okulu",
+            "Yurt dışında örgün eğitim okulları açma",
+            "Türkoloji bölümlerini destekleme"
+          ],
+          "explain": "YTB Türkiye Bursları’nı yürütür. Türkçe ve Türkoloji ipuçları YEE’ye götürür.",
+          "type": "Eşleştirme"
+        },
+        {
+          "prompt": "Yurt dışındaki bir kültür merkezi, yetişkinlere Türkçe kursu açıp Türk filmleri haftası düzenliyor. Çalışma en çok hangi kurumla eşleşir?",
+          "options": [
+            "Yunus Emre Enstitüsü",
+            "Türkiye Diyanet Vakfı",
+            "Türkiye Maarif Vakfı",
+            "TİKA"
+          ],
+          "explain": "Dil kursu ve kültür sanat etkinliğinin birlikteliği YEE için belirleyicidir.",
+          "type": "Senaryo"
+        },
+        {
+          "prompt": "Bir proje okul öncesinden başlayarak farklı kademelerde yurt dışında okul açıyor ve ders materyalleri sağlıyor. Başlıca kurum hangisidir?",
+          "options": [
+            "Türkiye Maarif Vakfı",
+            "YTB",
+            "Yunus Emre Enstitüsü",
+            "Türkiye Diyanet Vakfı"
+          ],
+          "explain": "Örgün eğitim kurumları ve eğitim kademeleri TMV’nin işaretidir.",
+          "type": "Senaryo"
+        },
+        {
+          "prompt": "Diyanet İşleri Başkanlığıyla iş birliği içinde dinî yayın, din hizmeti ve gönüllü yardım yürüten kurum hangisidir?",
+          "options": [
+            "Türkiye Diyanet Vakfı",
+            "Türkiye Maarif Vakfı",
+            "YTB",
+            "Yunus Emre Enstitüsü"
+          ],
+          "explain": "Din hizmeti ve insani yardım bir arada TDV’nin faaliyet profilini gösterir.",
+          "type": "Eşleştirme"
+        },
+        {
+          "prompt": "TİKA’nın su projesi ile Türkiye Maarif Vakfının okul çalışmalarının ortak niteliği hangisidir?",
+          "options": [
+            "Dayanışmayı sürdürülebilir kurumsal çalışmaya dönüştürmeleri",
+            "Yalnızca bir ayin düzenlemeleri",
+            "Aynı uluslararası burs programını yürütmeleri",
+            "Yalnızca dil öğretimiyle ilgilenmeleri"
+          ],
+          "explain": "İki kurum farklı araçlarla ihtiyaca yanıt verir ve ülkeler arası bağ kurar.",
+          "type": "Yorum"
+        },
+        {
+          "prompt": "Rûm suresi 9. ayetin geçmiş toplumları konu edinmesi insandan ne beklediğini gösterir?",
+          "options": [
+            "Geçmişin sonuçlarını inceleyerek kendi davranışını değerlendirmesini",
+            "Eski toplumları sadece sayıca karşılaştırmasını",
+            "Bütün toplumsal sonuçları ekonomik güce bağlamasını",
+            "Tarihi yalnızca mimari eserler üzerinden okumasını"
+          ],
+          "explain": "Ayet geçmişin gözlemlenmesini ve sonuçlardan ibret alınmasını öne çıkarır.",
+          "type": "Yorum"
+        },
+        {
+          "prompt": "Bir ayeti açıklamadan önce, hangi olay veya soru üzerine geldiğini araştırmak hangi kavrama karşılık gelir?",
+          "options": [
+            "Esbabınüzul",
+            "Fütüvvet",
+            "İcma",
+            "Havra"
+          ],
+          "explain": "Esbabınüzul ayetlerin iniş sebepleri ve bağlamıyla ilgilenir.",
+          "type": "Kavram"
+        },
+        {
+          "prompt": "Bir araştırmacı ayetin önünü ve arkasını okuyup ilk muhatapların yorumlarına ve aynı konudaki diğer ayetlere bakıyor. Bu yaklaşım hangi amaca hizmet eder?",
+          "options": [
+            "Bağlamı ve Kur’an bütünlüğünü gözetmeye",
+            "Tek bir kelimeden evrensel sonuç çıkarmaya",
+            "İlk muhatapların deneyimini değerlendirme dışı bırakmaya",
+            "Yorumu yalnızca modern kullanıma dayandırmaya"
+          ],
+          "explain": "Yakın bağlam, Kur’an bütünü ve ilk açıklamalar anlamın kontrol edilmesini sağlar.",
+          "type": "Yorum"
+        }
+      ]
+    },
+    {
+      "title": "İnançla ilgili meseleler",
+      "page": 113,
+      "summary": "Basılı s. 112–149. İnanç yaklaşımlarını iddia türlerine göre ayır, ahlaki ve doğal kötülük örneklerini sınıflandır, din istismarına karşı doğrulamayı ve Hadîd 1–5’in ana mesajını öğren.",
+      "sections": [
+        {
+          "title": "Tanrı’nın varlığı ve evrenle ilişkisi",
+          "text": "Teizm ilahî bir varlığın mevcudiyetini kabul eder. Dinî ve klasik teizm Tanrı’nın yaratıcı olmasıyla birlikte evrenle ilişkisini de vurgular. Deizm yaratıcı kabul eder ancak vahyi ve Tanrı’nın sonradan müdahalesini reddeder. Ateizm Tanrı inancını reddeder. Agnostisizm ise Tanrı’nın varlığı ya da yokluğu hakkında kesin bilginin mümkün olmadığını savunur. Bir soru bilgi sınırını vurguluyorsa agnostisizmi, reddi vurguluyorsa ateizmi kontrol et."
+        },
+        {
+          "title": "Madde, bilim, dünya ve anlam",
+          "text": "Materyalizm temel gerçekliği maddede görür. Pozitivizm geçerli bilginin dayanağı olarak gözlem ve deneyle incelenebilen olguları öne çıkarır. Sekülarizm dünyevi hayat alanlarının dinî otoriteden bağımsız ele alınmasını ifade eder. Nihilizm bağlama göre yerleşik değerlerin, nesnel anlamın ya da amacın temelsizliğini ileri sürer. Transhümanizm bilim ve teknolojiyle insanın biyolojik ya da zihinsel sınırlarını aşmayı amaçlar. Kitap bu hedefi fıtrat, insan onuru ve sorumluluk açısından tartışır."
+        },
+        {
+          "title": "Kötülük problemi ve İslam düşüncesi",
+          "text": "Problem, kötülüğün varlığını mutlak iyi, bilgili ve güçlü Tanrı anlayışıyla birlikte düşünmektir. Hile ve zulüm gibi iradeli eylemler ahlaki kötülüğe, deprem gibi insandan bağımsız olaylar doğal kötülüğe örnektir. Bir olayın önlenebilir zararında ihmal varsa o kısım ayrıca insanın sorumluluğudur. Kitap, insanın iradesi, dünyanın sınav alanı olması, sınırlı insan bilgisi ve ilahî hikmet kavramlarını tartışır. Bu açıklamaların her birini dayandığı kavramla eşleştir."
+        },
+        {
+          "title": "Yeni dinî hareketler ve din istismarı",
+          "text": "Dinî hareketler toplumsal değişim, aidiyet arayışı ve mevcut kurumlara güvensizlik gibi etkenlerle yayılabilir. Kitap Adventist akımlar ve Mormonları Hristiyan kökenli, Transandantal Meditasyonu Uzak Doğu–Hint kökenli örnekler arasında inceler. Din istismarı, dinî duygu ve güveni çıkar, nüfuz ya da denetim için kullanmaktır. Kişiye koşulsuz itaat talebi, sorgulamanın engellenmesi ve para karşılığında kesin manevi sonuç vaatleri risk göstergeleridir. Bilgiyi kaynaklardan doğrulamak ve ehil kişilere danışmak önemlidir. İslamofobi Müslümanlara veya İslam’a yönelik korku, önyargı ve ayrımcılıkla ilişkilidir."
+        },
+        {
+          "title": "Hadîd 1–5",
+          "text": "Bu ayetlerde evrendeki varlıkların Allah’ı tesbih ettiği, hükümranlığın O’na ait olduğu ve Allah’ın insanın yaptıklarını bildiği vurgulanır. El-Evvel ve El-Âhir adları ilk ve son oluşa, Ez-Zâhir ve El-Bâtın adları açık ve gizli olanı kuşatan ilahî varlığa işaret eder. Varlık açısından yaratma ve hükümranlık, bilgi açısından ilahî bilginin kuşatıcılığı, ahlak açısından davranışların bilincinde olma bağını kur."
+        }
+      ],
+      "cards": [
+        {
+          "front": "Deizm ile teizm arasındaki kilit fark ne?",
+          "back": "Her ikisi yaratıcıyı kabul eder. Deizm vahyi ve Tanrı’nın evrene sonradan müdahalesini reddeder."
+        },
+        {
+          "front": "Agnostisizm ile ateizmi ayıran ifade ne?",
+          "back": "Agnostisizm kesin bilginin mümkün olmadığını, ateizm Tanrı inancının reddini ifade eder."
+        },
+        {
+          "front": "Materyalizm ile pozitivizmin konusu nasıl ayrılır?",
+          "back": "Materyalizm temel gerçekliğin ne olduğunu, pozitivizm hangi bilgiyi geçerli sayacağımızı vurgular."
+        },
+        {
+          "front": "Sekülarizm hangi alanla ilgilidir?",
+          "back": "Dünyevi ve toplumsal hayatın dinî otoriteden bağımsız düzenlenmesiyle."
+        },
+        {
+          "front": "Transhümanizmin ana hedefi nedir?",
+          "back": "Teknolojiyle insanın bedensel ve zihinsel sınırlarını geliştirmek veya aşmak."
+        },
+        {
+          "front": "Bir davranışı ahlaki kötülük yapan unsur nedir?",
+          "back": "Zararlı eylemin insan iradesi ve sorumluluğuyla bağlantılı olması."
+        },
+        {
+          "front": "Din istismarı nedir?",
+          "back": "Dinî duyguların ve güvenin kişisel ya da örgütsel çıkar için kötüye kullanılması."
+        },
+        {
+          "front": "Hadîd 1–5’in ana mesajlarından ikisi nedir?",
+          "back": "Mülk ve hükümranlık Allah’a aittir. İlahî bilgi insanın davranışlarını da kapsar."
+        },
+        {
+          "front": "Fıtrat ve gayb neyi ifade eder?",
+          "back": "Fıtrat insanın yaratılış özellikleri ve eğilimleri, gayb duyularla doğrudan erişilemeyen alandır."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Seda bir yaratıcının evrene ilk düzenini verdiğini, sonra evreni kendi yasalarıyla bıraktığını ve peygamberler yoluyla mesaj göndermediğini söylüyor. Bu görüş hangisidir?",
+          "options": [
+            "Deizm",
+            "Teizm",
+            "Agnostisizm",
+            "Sekülarizm"
+          ],
+          "explain": "Yaratıcı kabulü ile vahiy ve müdahale reddi birleşince deizm ortaya çıkar.",
+          "type": "Senaryo"
+        },
+        {
+          "prompt": "“Tanrı’nın varlığını da yokluğunu da kesin olarak bilemeyiz.” diyen kişinin yaklaşımı nedir?",
+          "options": [
+            "Agnostisizm",
+            "Ateizm",
+            "Materyalizm",
+            "Deizm"
+          ],
+          "explain": "Cümle varlık hakkında kesin kabul veya inkârdan önce bilginin sınırını vurgular.",
+          "type": "Senaryo"
+        },
+        {
+          "prompt": "“Gözlemle ve deneyle sınanabilen olgular geçerli bilginin ölçüsüdür.” önermesi en çok hangi anlayışa uygundur?",
+          "options": [
+            "Pozitivizm",
+            "Nihilizm",
+            "Materyalizm",
+            "Transhümanizm"
+          ],
+          "explain": "Ölçüt, neyin gerçek olduğu yerine bilginin nasıl sınandığıdır.",
+          "type": "Kavram"
+        },
+        {
+          "prompt": "Bilinç dâhil her olguyu temelde maddi süreçlerle açıklamaya çalışan yaklaşım hangisidir?",
+          "options": [
+            "Materyalizm",
+            "Agnostisizm",
+            "Pozitivizm",
+            "Sekülarizm"
+          ],
+          "explain": "Maddenin ontolojik önceliği materyalizmin temel iddiasıdır.",
+          "type": "Kavram"
+        },
+        {
+          "prompt": "“Kamu düzeni ve toplumsal kurumlar dinî otoritenin dışında ele alınmalıdır.” düşüncesi aşağıdaki hangi kavramla ilgilidir?",
+          "options": [
+            "Sekülarizm",
+            "Teizm",
+            "Agnostisizm",
+            "Nihilizm"
+          ],
+          "explain": "Ölçüt toplumsal kurumların dinî otoriteyle kurduğu ilişkidir.",
+          "type": "Yorum"
+        },
+        {
+          "prompt": "Evrende verili bir amaç ve nesnel değer bulunmadığını öne süren görüş hangi kavramla eşleşir?",
+          "options": [
+            "Nihilizm",
+            "Transhümanizm",
+            "Deizm",
+            "Pozitivizm"
+          ],
+          "explain": "Nihilizmi tanımada değer ve anlamın temelsizliği vurgusu ayırt edicidir.",
+          "type": "Kavram"
+        },
+        {
+          "prompt": "Bir düşünce grubu gelişmiş aygıtların insanın biyolojik sınırlarını aşmak için kullanılmasını temel hedef sayıyor. Kitaptaki hangi akım tartışılır?",
+          "options": [
+            "Transhümanizm",
+            "Nihilizm",
+            "Ateizm",
+            "Sekülarizm"
+          ],
+          "explain": "Teknolojiyi insanın sınırlarını dönüştürmenin aracı sayması transhümanizmi gösterir.",
+          "type": "Senaryo"
+        },
+        {
+          "prompt": "Bir deprem doğal olarak oluşuyor, ancak denetimsiz yapılaşma kayıpları artırıyor. Bu durumda hangi sınıflandırma doğrudur?",
+          "options": [
+            "Afet doğal, ihmal ahlaki kötülük açısından ele alınabilir.",
+            "Afet ahlaki, ihmal doğal kötülük açısından ele alınabilir.",
+            "Afet ve ihmal aynı nedenle doğal kötülüktür.",
+            "Afet ve ihmal yalnızca sonuçları öngörüldüğünde ahlaki kötülüktür."
+          ],
+          "explain": "Depremin oluşumu ile insanların seçtiği önlemsizlik farklı türde nedenlerdir.",
+          "type": "Senaryo"
+        },
+        {
+          "prompt": "Kötülük probleminin merkezindeki felsefi soru hangisidir?",
+          "options": [
+            "Kötülüğün varlığı mutlak iyi ve kudretli Tanrı anlayışıyla nasıl bağdaştırılır?",
+            "İnsanlar aynı davranışı kaç farklı sözcükle anlatır?",
+            "Tarihî bir afetin yeri nasıl saptanır?",
+            "Hukuk devleti hangi seçim sistemiyle yönetilir?"
+          ],
+          "explain": "Klasik problem ilahî sıfatlarla kötülük olgusunun birlikte açıklanmasıdır.",
+          "type": "Yorum"
+        },
+        {
+          "prompt": "Yardım edebileceği hâlde birine zarar vermeyi seçen kişinin davranışını açıklamada hangi kavram önceliklidir?",
+          "options": [
+            "İnsan iradesi ve sorumluluğu",
+            "Kozmik düzenin kendiliğinden işlemesi",
+            "İlahî bilginin sınırlandırılması",
+            "Doğal afetlerin oluşumu"
+          ],
+          "explain": "Örnek bir insanın alternatifler arasından seçtiği eylemle ilgilidir.",
+          "type": "Yorum"
+        },
+        {
+          "prompt": "İnternette bir kişi, kendisine para gönderene kesin manevi şifa vaat ediyor ve takipçilerinden sorgusuz itaat istiyor. Hangi ilk tepki en uygundur?",
+          "options": [
+            "İddiayı güvenilir kaynak ve uzmanla doğrulayarak para ve kişisel bilgi vermekten kaçınmak",
+            "Çok takipçisi olduğu için iddiayı doğru saymak",
+            "Ödemeyi küçük tutup gruba koşulsuz katılmak",
+            "Eleştirel sorular sormayı saygısızlık kabul etmek"
+          ],
+          "explain": "Para karşılığında kesin vaat ve sorgulamanın engellenmesi istismar göstergeleridir.",
+          "type": "Senaryo"
+        },
+        {
+          "prompt": "Bir kişinin Müslüman olduğu varsayıldığı için iş başvurusunda önyargıyla dışlanması neye örnektir?",
+          "options": [
+            "İslamofobi kaynaklı ayrımcılığa",
+            "Dinî özgürlüğün kullanılmasına",
+            "Agnostik bir bilgi iddiasına",
+            "Doğal kötülüğe"
+          ],
+          "explain": "Müslüman kimliğine yönelik önyargı fırsat eşitliğini zedelemiştir.",
+          "type": "Kavram"
+        },
+        {
+          "prompt": "Hadîd suresinin ilk beş ayetinin ana mesajlarından biri hangisidir?",
+          "options": [
+            "Göklerin ve yerin hükümranlığı Allah’a aittir.",
+            "İnsan eylemleri ilahî bilginin dışında kalır.",
+            "Evrenin işleyişi hükümranlıktan bağımsızdır.",
+            "Ahlaki sorumluluk yalnız geçmiş toplumlarla ilgilidir."
+          ],
+          "explain": "Hadîd 1–5 ilahî kudret, hükümranlık ve kuşatıcı bilgiyi bir arada vurgular.",
+          "type": "Kavram"
+        }
+      ]
+    },
+    {
+      "title": "Yahudilik ve Hristiyanlık",
+      "page": 151,
+      "summary": "Basılı s. 150–178. Yahudilik ve Hristiyanlığın ayrı tarih çizgilerini, kutsal metinlerini, ibadetlerini ve mezheplerini karşılaştır. Terimleri kendi din ve bağlamıyla öğren.",
+      "sections": [
+        {
+          "title": "Yahudiliğin tarih çizgisi ve inanç esasları",
+          "text": "Yahudi geleneği Hz. İbrahim’le bağlantılı ahdi ve Hz. Musa’nın önderliğindeki Mısır’dan Çıkış’ı kimliğinin merkezine alır. Sina’da On Emir anlatısı, Hz. Davud ve Hz. Süleyman’la krallık ve Kudüs’te mabet, sürgün ve diaspora sonraki halkalardır. Yehova ve Elohim Tanrı için kullanılan adlardır. Mesih beklentisi Yahudi geleneklerinde önemli bir inanç başlığıdır. Siyonizm, kitapta ele alınan modern siyasi hareket olarak Yahudiliğin bütün dinî içeriğinden ayrı düşünülür."
+        },
+        {
+          "title": "Yahudi kitapları, ritüelleri ve mezhepleri",
+          "text": "Tanah, Tora (Tevrat), Neviim (Peygamberler) ve Ketuvim’den (Yazılar) oluşur. Talmud, Mişna ve Gemara’yı içeren hahamlık geleneği metnidir. Havra ve sinagog aynı ibadet mekânına verilen adlardır. Şabat haftalık dinlenme ve ibadettir. Roş Haşana yılbaşı, Yom Kipur kefaret ve arınma günü, Fısıh Mısır’dan Çıkış’ın anılmasıdır. Menora yedi kollu şamdan, Davud Yıldızı altı köşeli sembol, kipa baş örtüsüdür. Ortodoks, Muhafazakâr, Reformist ve Yeniden Yapılanmacı Yahudilik, geleneği yorumlama biçimleri bakımından farklılaşır."
+        },
+        {
+          "title": "Hristiyanlığın tarihi ve metinleri",
+          "text": "İsa’nın hayatı ve tebliği Hristiyanlığın başlangıç noktasıdır. Havari anlatıları ve Pavlus’un faaliyetleri ilk yayılma döneminde önemlidir. Roma dünyasında Hristiyanlığın kabulü, konsiller, 1054’te Doğu–Batı ayrılığı, ardından 16. yüzyılda Reform ayırıcı dönemeçlerdir. Kitab-ı Mukaddes Eski Ahit ve Yeni Ahit’ten oluşur. Matta, Markos, Luka ve Yuhanna Yeni Ahit’in dört İncil’idir."
+        },
+        {
+          "title": "Hristiyan inancı, ritüelleri ve mezhepleri",
+          "text": "Teslis Baba, Oğul ve Kutsal Ruh olmak üzere üç şahısta tek Tanrı inancını anlatır. Enkarnasyon Oğul’un İsa’da bedenlenmesi, kefaret İsa’nın insanların günahlarından kurtuluşuyla ilişkilendirilen fedakârlığıdır. Vaftiz Hristiyan cemaatine girişle, Evharistiya Hz. İsa’nın son akşam yemeğiyle bağlantılıdır. Noel doğum, Paskalya diriliş anmasıdır. Kilise, şapel ve katedral ibadet mekânı türleridir. Katoliklikte papa otoritesi öne çıkar, Ortodoksluk Doğu kiliseleri geleneğine, Protestanlık Reform’a ve kutsal metin vurgusuna bağlanır."
+        },
+        {
+          "title": "Yakın kitapçıklarda çıkan temel ayrıntılar",
+          "text": "Yahudi geleneğinde Malaki son peygamber kabul edilir. Musa bin Meymun’un derlediği ilkelerde, hayatın sonunda diriliş ve mesih beklentisi bulunur. Yahudilikte haham, Hristiyan geleneklerinde rahip ve papaz gibi görev adları kullanılır. İlk günah öğretisi Hz. Âdem ve Havva anlatısıyla, Hristiyan kefaret öğretisi İsa’nın fedakârlığıyla ilişkilidir. Kitaptaki Protestanlık sunumunda iki temel ayin vaftiz ve Evharistiya’dır."
+        }
+      ],
+      "cards": [
+        {
+          "front": "Tanah’ın üç ana bölümü nedir?",
+          "back": "Tora (Tevrat), Neviim (Peygamberler), Ketuvim (Yazılar)."
+        },
+        {
+          "front": "Şabat, Roş Haşana, Yom Kipur ve Fısıh neyi belirtir?",
+          "back": "Haftalık dinlenme, yılbaşı, kefaret ve arınma, Mısır’dan Çıkış anması."
+        },
+        {
+          "front": "Menora ile Davud Yıldızı nasıl tanınır?",
+          "back": "Menora yedi kollu şamdan, Davud Yıldızı altı köşeli semboldür."
+        },
+        {
+          "front": "Kitab-ı Mukaddes’in iki ana kısmı nedir?",
+          "back": "Eski Ahit (Ahd-i Atik) ve Yeni Ahit (Ahd-i Cedit)."
+        },
+        {
+          "front": "Dört kanonik İncil’i say.",
+          "back": "Matta, Markos, Luka ve Yuhanna."
+        },
+        {
+          "front": "Teslis ve enkarnasyon arasındaki fark nedir?",
+          "back": "Teslis üç şahısta tek Tanrı inancını, enkarnasyon Oğul’un İsa’da bedenlenmesini ifade eder."
+        },
+        {
+          "front": "Vaftiz ile Evharistiya’nın ana ipuçları nedir?",
+          "back": "Vaftiz cemaate giriş, Evharistiya son akşam yemeğinin anılmasıyla bağlantılıdır."
+        },
+        {
+          "front": "Noel ve Paskalya hangi olayları anar?",
+          "back": "Noel İsa’nın doğumunu, Paskalya dirilişini anar."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Yahudi geleneğinde ibadet ve dinî eğitim için kullanılan mekân hangisidir?",
+          "options": [
+            "Sinagog",
+            "Şapel",
+            "Katedral",
+            "Konsil"
+          ],
+          "explain": "Sinagog, havra olarak da adlandırılan Yahudi ibadet yeridir.",
+          "type": "Kavram"
+        },
+        {
+          "prompt": "Yahudi geleneğinde Mısır’dan Çıkış’ın anıldığı bayram hangisidir?",
+          "options": [
+            "Fısıh",
+            "Yom Kipur",
+            "Roş Haşana",
+            "Şabat"
+          ],
+          "explain": "Fısıh veya Pesah Çıkış’la, Yom Kipur kefaretle bağlantılıdır.",
+          "type": "Eşleştirme"
+        },
+        {
+          "prompt": "Cumartesi günü dinlenme ve haftalık ibadet vurgulanıyorsa hangi kavram sorulmaktadır?",
+          "options": [
+            "Şabat",
+            "Roş Haşana",
+            "Yom Kipur",
+            "Fısıh"
+          ],
+          "explain": "Şabat haftalık uygulamadır. Diğer seçenekler yıllık gün ve bayramlardır.",
+          "type": "Kavram"
+        },
+        {
+          "prompt": "Tanah’ın bölümlerini doğru veren seçenek hangisidir?",
+          "options": [
+            "Tora, Neviim, Ketuvim",
+            "Mişna, Gemara, Tora",
+            "Matta, Markos, Luka",
+            "Tora, Yuhanna, Ketuvim"
+          ],
+          "explain": "Mişna ve Gemara Talmud’un, sayılan İnciller Yeni Ahit’in metinleridir.",
+          "type": "Eşleştirme"
+        },
+        {
+          "prompt": "Hahamlık geleneğinde Mişna ve Gemara’nın birleşmesiyle oluşan metin bütünü hangisidir?",
+          "options": [
+            "Talmud",
+            "Tanah",
+            "Yeni Ahit",
+            "Tora"
+          ],
+          "explain": "Mişna ve onu açıklayan Gemara, Talmud’un parçalarıdır.",
+          "type": "Eşleştirme"
+        },
+        {
+          "prompt": "Yahudi geleneğinde yedi kollu şamdanın adı nedir?",
+          "options": [
+            "Menora",
+            "Kipa",
+            "Teslis",
+            "Havra"
+          ],
+          "explain": "Menora sembol, kipa başlık, havra ibadet mekânıdır.",
+          "type": "Kavram"
+        },
+        {
+          "prompt": "Yahudi tarihinde Sina’da On Emir’in verilmesi hangi kişinin önderlik ettiği dönemle bağlantılıdır?",
+          "options": [
+            "Hz. Musa",
+            "Hz. Süleyman",
+            "Hz. Davud",
+            "Hz. Yusuf"
+          ],
+          "explain": "Mısır’dan Çıkış ve Sina anlatısının merkezindeki kişi Musa’dır.",
+          "type": "Yorum"
+        },
+        {
+          "prompt": "Ana akım Hristiyanlıkta Baba, Oğul ve Kutsal Ruh’la ifade edilen inanç hangisidir?",
+          "options": [
+            "Teslis",
+            "Kefaret",
+            "Enkarnasyon",
+            "Aforoz"
+          ],
+          "explain": "Teslis üç şahısta tek Tanrı anlayışıdır. Enkarnasyon bedenlenmeye ilişkin ayrı bir öğretidir.",
+          "type": "Kavram"
+        },
+        {
+          "prompt": "İsa’nın havarileriyle yediği son akşam yemeğini anan ayin hangisidir?",
+          "options": [
+            "Evharistiya",
+            "Vaftiz",
+            "Aforoz",
+            "Şabat"
+          ],
+          "explain": "Ekmek ve şarapla ilişkilendirilen Evharistiya son akşam yemeğini anar.",
+          "type": "Kavram"
+        },
+        {
+          "prompt": "Paskalya ile Noel arasındaki doğru eşleştirme hangisidir?",
+          "options": [
+            "Paskalya–diriliş, Noel–doğum",
+            "Paskalya–doğum, Noel–diriliş",
+            "Paskalya–Mısır’dan Çıkış, Noel–diriliş",
+            "Paskalya–yılbaşı, Noel–kefaret"
+          ],
+          "explain": "Paskalya dirilişi, Noel doğumu anma geleneğidir.",
+          "type": "Eşleştirme"
+        },
+        {
+          "prompt": "Matta, Markos, Luka ve Yuhanna hangi bütünün parçasıdır?",
+          "options": [
+            "Yeni Ahit",
+            "Tanah",
+            "Talmud",
+            "Eski Ahit"
+          ],
+          "explain": "Dört İncil Hristiyan kutsal metinlerinin Yeni Ahit bölümündedir.",
+          "type": "Eşleştirme"
+        },
+        {
+          "prompt": "Bir mezhep anlatımında Martin Luther, 16. yüzyıldaki Reform ve Kitab-ı Mukaddes’in otoritesi vurgulanıyor. Hangi mezhep ailesinden söz ediliyor?",
+          "options": [
+            "Protestanlık",
+            "Katoliklik",
+            "Ortodoksluk",
+            "Muhafazakâr Yahudilik"
+          ],
+          "explain": "Luther ve Reform, Protestan mezheplerinin ortaya çıkışını gösteren işaretlerdir.",
+          "type": "Yorum"
+        },
+        {
+          "prompt": "Hristiyanlığın Katolik geleneğini ayırt eden kurumsal özellik hangisidir?",
+          "options": [
+            "Papanın otoritesinin kabulü",
+            "Pesah’ın merkezî bayram olması",
+            "Havra etrafında teşkilatlanması",
+            "Kitab-ı Mukaddes’in yalnız Eski Ahit’ten oluşması"
+          ],
+          "explain": "Papalık Katolik kilise örgütlenmesinin ayırt edici özelliğidir.",
+          "type": "Eşleştirme"
+        },
+        {
+          "type": "Eşleştirme",
+          "prompt": "Yahudi inanç ilkelerini sistemleştiren Musa bin Meymun’un ahiretle ilgili ilkesi hangi düşünceyi içerir?",
+          "options": [
+            "Ölümden sonra diriliş beklentisini",
+            "İlk günahın vaftizle ortadan kalkmasını",
+            "Paskalya gecesi İsa’nın dirilmesini",
+            "Ekmek ve şarap ayininin gerekliliğini"
+          ],
+          "explain": "Musa bin Meymun’un derlediği Yahudi inanç ilkelerinde ahiretle ilgili diriliş beklentisi vardır."
+        },
+        {
+          "type": "Eşleştirme",
+          "prompt": "Yahudilikte ibadetlerin yönetiminde ve dinî öğretimde görev alan kişi hangi adla anılır?",
+          "options": [
+            "Haham",
+            "Kardinal",
+            "Papa",
+            "Papaz"
+          ],
+          "explain": "Yahudi din görevlisi hahamdır. Diğer unvanlar belirli Hristiyan gelenekleriyle ilişkilidir."
+        },
+        {
+          "type": "Yorum",
+          "prompt": "Hristiyan ilahiyatında insanlığın Hz. Âdem ve Havva’nın davranışıyla başlayan ortak günah durumundan kurtarılması en çok hangi öğretiyle ilişkilidir?",
+          "options": [
+            "Kefaret",
+            "Konsil",
+            "Şabat",
+            "Aforoz"
+          ],
+          "explain": "Kefaret, ilk günah ve İsa’nın fedakârlığı arasındaki bağlantıyı açıklayan öğretidir."
+        }
+      ]
+    }
+  ]
+}

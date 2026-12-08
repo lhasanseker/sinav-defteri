@@ -1,0 +1,653 @@
+{
+  "scope": "11. sınıf Tarih kitabı, basılı 219. sayfadan sonuna kadar. PDF’de başlangıç 220. sayfadır. 2. ünitenin sonu ve 3. ünitenin tamamı.",
+  "book": "http://aokul.gov.tr/Kitaplar/Kitaplar/2/33/84/tarih_5_6.pdf",
+  "method": [
+    "Sanat kurumlarını ve sanayi girişimlerini iki sütuna yaz. Örneklerin yanına her birinin amacını ekle.",
+    "II. Meşrutiyet, 31 Mart, Uşi, Balkan Savaşları, Babıâli Baskını ve Mondros’u kapalı kitaptan sırala.",
+    "Cepheyi, tarafı ve sonucu birlikte hatırla. Göç sorularında kısa ve uzun vadeli etkileri iki ayrı satıra yaz."
+  ],
+  "units": [
+    {
+      "title": "XIX. yüzyılda Osmanlı sanatı",
+      "page": 220,
+      "summary": "XIX. yüzyılda müzecilik, mimari, müzik ve gösteri sanatları yeni kurumlara ve biçimlere kavuştu.",
+      "sections": [
+        {
+          "title": "Müzecilik ve sanat eğitimi",
+          "text": "Müze-i Hümayun tarihî eserleri toplama ve koruma işlevi üstlendi. Osman Hamdi Bey müzenin gelişmesine ve Sanayi-i Nefîse Mektebine katkı verdi. Mektepte resim, heykel ve mimarlık gibi alanlarda sanatçı yetiştirildi."
+        },
+        {
+          "title": "Kent ve saray",
+          "text": "Abdülaziz’in Avrupa gezisinden sonra heykelini yaptırması Batı heykel sanatıyla etkileşimin örneğidir. II. Abdülhamid döneminde saat kuleleri Anadolu kentlerine yayıldı. Kuleler kamusal zamanı gösteriyor ve devletin kentteki varlığını simgeliyordu. Dolmabahçe Sarayı farklı mimari geleneklerin birlikte görünmesine örnektir. II. Abdülhamid yönetime ilişkin işlerini Yıldız Sarayı’ndan yürüttü."
+        },
+        {
+          "title": "Müzik ve tiyatro",
+          "text": "II. Mahmud’un Muzıka-yı Hümayunu Batı tarzı bando geleneğini kurumsallaştırdı. III. Selim İlhamî mahlasıyla şiirler yazıp besteler yaptı. Şehirde geleneksel orta oyunu ve Karagöz sürerken Batılı tarzda tiyatro da sahnelendi."
+        }
+      ],
+      "cards": [
+        {
+          "front": "Osman Hamdi Bey hangi iki kurumla ilişkilidir?",
+          "back": "Müze-i Hümayun ve Sanayi-i Nefîse Mektebi."
+        },
+        {
+          "front": "Muzıka-yı Hümayun hangi padişah döneminde kuruldu?",
+          "back": "II. Mahmud."
+        },
+        {
+          "front": "XIX. yüzyıl Osmanlı mimarisinde eklektik üslup nedir?",
+          "back": "Farklı mimari gelenekleri aynı yapı içinde birleştirmek."
+        },
+        {
+          "front": "Anadolu şehirlerindeki saat kuleleri neden önemliydi?",
+          "back": "Hem kamusal zamanı görünür kıldı hem devletin kentteki varlığını simgeledi."
+        },
+        {
+          "front": "Yıldız Sarayı hangi padişah döneminde yönetim merkeziydi?",
+          "back": "II. Abdülhamid."
+        }
+      ],
+      "questions": [
+        {
+          "type": "Kurum",
+          "prompt": "Bir kazıda bulunan eserlerin ülke içinde kayda geçirilip korunması hangi kurumun görevidir?",
+          "options": [
+            "Müze-i Hümayun",
+            "Şirket-i Hayriye",
+            "Muzıka-yı Hümayun",
+            "Düyûn-ı Umûmiyye"
+          ],
+          "explain": "Müze-i Hümayun arkeolojik ve tarihî eserlerin korunmasını sağladı."
+        },
+        {
+          "type": "Çıkarım",
+          "prompt": "Bir sarayda Osmanlı bezemeleri ile ampir ve barok unsurlar aynı tasarım içinde kullanılmıştır. Bu tasarımı hangi kavram açıklar?",
+          "options": [
+            "Eklektik mimari",
+            "Tarihî eser envanteri",
+            "Endüstriyel üretim",
+            "Musiki eğitimi"
+          ],
+          "explain": "Eklektik üslup bir eserde farklı sanat geleneklerinin birlikte yorumlanmasıdır."
+        },
+        {
+          "type": "Eşleştirme",
+          "prompt": "II. Mahmud döneminde Batı tarzı saray bandosunun kurulmasını anlatan bir belge hangi kurumla ilgilidir?",
+          "options": [
+            "Muzıka-yı Hümayun",
+            "Müze-i Hümayun",
+            "Sanayi-i Nefîse Mektebi",
+            "Islah-ı Sanayi Komisyonu"
+          ],
+          "explain": "Muzıka-yı Hümayun, Batı tarzı bando ve orkestranın öncü kurumudur."
+        },
+        {
+          "type": "Yorum",
+          "prompt": "Saat kulelerinin kent meydanlarında, kamu binalarına yakın ve merkezden gelen kararlarla inşa edilmesi neyi gösterir?",
+          "options": [
+            "Merkezî otoritenin kentte görünürlük kazandığını",
+            "Mali denetimin tamamen belediyelere devredildiğini",
+            "Vapur ulaşımının meydanlara taşındığını",
+            "Meydanların yalnızca sanayi için kullanıldığını"
+          ],
+          "explain": "Bu yapılar kent yaşamında ortak zaman öğesi ve devletin görünür simgeleriydi."
+        },
+        {
+          "type": "Kişi ve kurum",
+          "prompt": "Modern müzecilik ve yüksek sanat eğitimiyle birlikte anılan kişi kimdir?",
+          "options": [
+            "Osman Hamdi Bey",
+            "Fuat Paşa",
+            "Mithat Paşa",
+            "Niyazi Bey"
+          ],
+          "explain": "Osman Hamdi Bey Müze-i Hümayunda ve Sanayi-i Nefîse Mektebinde yöneticilik yaptı."
+        },
+        {
+          "type": "Kişi ve kurum",
+          "prompt": "Batı tarzı opera topluluklarının saray çevresinde görülmeye başladığı dönemde şiir ve bestelerinde İlhamî adını kullanan padişah kimdi?",
+          "options": [
+            "III. Selim",
+            "II. Abdülhamid",
+            "Sultan Abdülaziz",
+            "IV. Mustafa"
+          ],
+          "explain": "III. Selim şair ve bestekârdı. İlhamî onun mahlasıydı."
+        }
+      ]
+    },
+    {
+      "title": "Osmanlı’da sanayileşme çabaları",
+      "page": 227,
+      "summary": "Fabrikalar, sanayi mektepleri, şirketler ve ulaşım yatırımları üretimi geliştirdi. Sermaye, teknik kapasite ve altyapı eksikleri ile ithalat rekabeti sanayi atılımının hızını sınırladı.",
+      "sections": [
+        {
+          "title": "Tarım, nüfus ve ulaşım",
+          "text": "Osmanlı tarımı çoğunlukla küçük üreticilere dayanıyordu. Ürün miktarı artarken bunda yeni toprakların tarıma açılması etkili oldu. Demir saban ve benzeri araçlar yaygınlaşsa da verim artışı bölgeler arasında dengesizdi. Demir yolu ve limanlar ürün taşımayı kolaylaştırdı. Merkez de taşraya ve sınırlara asker ve malzeme ulaştırabildi."
+        },
+        {
+          "title": "Ticaret ve dış borç",
+          "text": "1838 Baltalimanı Ticaret Antlaşması İngiliz tüccarın pazara erişimini kolaylaştırdı. İthal mamul mallar özellikle yerli dokumacılar üzerinde rekabet baskısı oluşturdu. Tarım ürünü ve ham madde ihraç edilirken sanayi malları ithal edildi. 1854’te başlayan dış borçlanmanın ardından 1881’de Düyûn-ı Umûmiyye bazı gelirleri alacaklılar adına denetlemeye başladı."
+        },
+        {
+          "title": "Osmanlı girişimleri",
+          "text": "Feshane, Hereke ve İzmit Çuha fabrika üretiminin örnekleridir. Avrupa’dan getirilen makineler üretime hız katsa da yedek parça ve uzman ihtiyacı sürdü. Islah-ı Sanayi Komisyonu esnaf ve zanaatkârların şirketleşerek daha büyük ölçekte üretim yapmasını teşvik etti. Sanayi mektepleri iş gücü yetiştirdi, Şirket-i Hayriye ise Boğaziçi’nde düzenli vapur seferleri yürüttü. Yabancı sermayenin demir yolu ve liman yatırımları, ithal malların iç pazarlara ulaşmasını da kolaylaştırdı."
+        },
+        {
+          "title": "Üç ülkeyi karşılaştır",
+          "text": "Rusya, Witte döneminde devlet desteği ve yabancı kaynakla ağır sanayi ve demir yoluna yatırım yaptı. Japonya’nın Meiji reformları zorunlu eğitim ve teknoloji aktarımını destekledi. Büyük Japon aile şirketlerine zaibatsu denir. Osmanlı’da dışa bağımlılık, makine üretiminin sınırlılığı ve sermaye kısıtları daha belirgindi."
+        }
+      ],
+      "cards": [
+        {
+          "front": "Baltalimanı hangi ülkeyle ve ne zaman imzalandı?",
+          "back": "İngiltere ile 1838’de."
+        },
+        {
+          "front": "Düyûn-ı Umûmiyye hangi sorunun ardından kuruldu?",
+          "back": "Dış borçların ödenmesindeki güçlükler."
+        },
+        {
+          "front": "Islah-ı Sanayi Komisyonu neyi hedefledi?",
+          "back": "Dağınık zanaatkârların ortak şirketlerde birleşip daha rekabetçi üretim yapmasını."
+        },
+        {
+          "front": "Şirket-i Hayriyenin işi neydi?",
+          "back": "Boğaziçi’nde düzenli vapur seferleri yürütmek."
+        },
+        {
+          "front": "Sanayi mektepleri neden açıldı?",
+          "back": "Sanayide ihtiyaç duyulan nitelikli iş gücünü yetiştirmek."
+        },
+        {
+          "front": "Meiji ve zaibatsu hangi ülkeyle ilişkilidir?",
+          "back": "Japonya."
+        }
+      ],
+      "questions": [
+        {
+          "type": "Neden-sonuç",
+          "prompt": "İngiliz dokuma ürünlerinin Osmanlı pazarına daha kolay girmesini sağlayan 1838 düzenlemesi hangisidir?",
+          "options": [
+            "Baltalimanı Ticaret Antlaşması",
+            "Paris Antlaşması",
+            "Uşi Antlaşması",
+            "Şirket-i Hayriyenin kuruluşu"
+          ],
+          "explain": "Baltalimanı İngiliz tüccarların ticaretini kolaylaştırdı ve ithal sanayi malı rekabetini artırdı."
+        },
+        {
+          "type": "Yorum",
+          "prompt": "Bir fabrika kumaş üretiyor fakat makine onarımı için Avrupa’dan uzman bekliyor. Bu durum hangi soruna işaret eder?",
+          "options": [
+            "Üretim teknolojisinde dışa bağımlılığa",
+            "Tarımsal üretimin tamamen bitmesine",
+            "Ulaşımın yerelde yasaklanmasına",
+            "Yerli kumaşların bütünüyle ihraç edilmesine"
+          ],
+          "explain": "Fabrika üretiminin başlaması, makinenin ve teknik bilginin ülkede üretildiğini göstermez."
+        },
+        {
+          "type": "Kurum",
+          "prompt": "Dağınık çalışan tabakhanelerin sermayelerini birleştirip bir şirket kurması hangi girişimin modeline uyar?",
+          "options": [
+            "Islah-ı Sanayi Komisyonu",
+            "Hilâl-i Ahmer Cemiyeti",
+            "Düyûn-ı Umûmiyye",
+            "Muzıka-yı Hümayun"
+          ],
+          "explain": "Komisyon esnafı şirketleştirmeye ve ölçek avantajıyla rekabeti artırmaya çalıştı."
+        },
+        {
+          "type": "Ticaret",
+          "prompt": "Pamuk ve tütün satıp işlenmiş kumaş ve makineler alan bir ülkenin ticaretinde hangi yapı görülür?",
+          "options": [
+            "Tarımsal ürün ihracatı ve mamul mal ithalatı",
+            "Ağır sanayi ürünü ihracatı ve tahıl ithalatı",
+            "Hizmet ihracatı ve sermaye girişi dışında alışveriş olmaması",
+            "Tarım mallarının yalnızca iç pazarda kalması"
+          ],
+          "explain": "Pamuk ve tütün tarımsal ürün, kumaş ve makine sanayi ürünüdür."
+        },
+        {
+          "type": "Çıkarım",
+          "prompt": "İç bölgeleri limana bağlayan bir demir yolu aynı zamanda ordunun bölgeye erişimini hızlandırmıştır. Bu durum hangi yorumu destekler?",
+          "options": [
+            "Bir altyapı yatırımı birden fazla amaca hizmet edebilir.",
+            "Demir yolları yalnızca askerî amaç taşır.",
+            "Ulaşım altyapısı tarımsal ticareti bütünüyle durdurur.",
+            "Limanlara bağlanmak iç pazar alışverişini imkânsız yapar."
+          ],
+          "explain": "Demir yolu ticari mal ve asker taşımacılığını aynı ağda destekleyebilir."
+        },
+        {
+          "type": "Neden-sonuç",
+          "prompt": "Düyûn-ı Umûmiyye İdaresinin kuruluş gerekçesi hangisidir?",
+          "options": [
+            "Dış borçların ödenmesindeki tıkanma",
+            "Dokuma tesislerinin yetişmiş işçi açığı",
+            "Balkanlarda yeni demir yolu ihtiyacı",
+            "Yerli halıların Avrupa’da taklit edilmesi"
+          ],
+          "explain": "Alacaklılar, borçların ödenmesi için belirli Osmanlı gelirlerinden tahsilat yapabilecekleri bir idare kurdu."
+        },
+        {
+          "type": "Karşılaştırma",
+          "prompt": "Rusya, Japonya ve Osmanlı’da sanayileşme çalışmaları için hangi eşleştirme doğrudur?",
+          "options": [
+            "Japonya ve Meiji reformları",
+            "Osmanlı ve Trans-Sibirya demir yolu",
+            "Rusya ve Baltalimanı Antlaşması",
+            "Osmanlı ve zaibatsular"
+          ],
+          "explain": "Meiji reformları Japonya’da teknoloji, eğitim ve sanayi alanlarında değişimi hızlandırdı."
+        },
+        {
+          "type": "Veri yorumlama",
+          "prompt": "Tarım ürünlerinin toplamı yükselirken ekilen alan da aynı oranda genişlemişse hangi çıkarım yapılabilir?",
+          "options": [
+            "Ürün artışını tek başına verim artışına bağlamak güçtür.",
+            "Tarımdaki makineleşmenin tamamlandığı kanıtlanmıştır.",
+            "Bütün bölgelerde dekara verim yükselmiştir.",
+            "Tarım ürünlerinin tümü dış pazara satılmıştır."
+          ],
+          "explain": "Toplam ürün artabilir ve buna rağmen birim alandan alınan ürün değişmeyebilir."
+        }
+      ]
+    },
+    {
+      "title": "1908–1918 siyasi ve askerî gelişmeleri",
+      "page": 267,
+      "summary": "II. Meşrutiyet anayasal yönetime dönüşü sağladı. Osmanlı Devleti Trablusgarp ve Balkan Savaşları sonunda toprak kaybetti. İttifak Devletleri safında yer aldığı I. Dünya Savaşı’ndan Mondros ile çekildi.",
+      "sections": [
+        {
+          "title": "Meşrutiyet ve iktidar",
+          "text": "Reval görüşmeleri sırasında Osmanlı sınırlarının ve Makedonya’nın geleceğiyle ilgili kaygılar büyüdü. İttihat ve Terakki çevresi anayasal yönetim için baskı yaptı. 1908’de Kanun-i Esasi yeniden yürürlüğe girip meclis toplandı. Ahrar Fırkası erken dönem muhalefet partisiydi. Bulgaristan bağımsızlığını ilan etti ve Avusturya-Macaristan Bosna-Hersek’i ilhak etti. 1909’daki 31 Mart Vakası’nı Hareket Ordusu bastırdı ve II. Abdülhamid tahttan indirildi. 1913 Babıâli Baskını Balkan yenilgileri sırasında yaşanan ayrı bir iktidar değişimidir. Ardından İttihat ve Terakki yönetimde belirleyici oldu."
+        },
+        {
+          "title": "Trablusgarp ve Balkan Savaşları",
+          "text": "İtalya 1911’de Trablusgarp’a saldırınca Osmanlı subayları Derne ve Tobruk’ta yerel direnişi destekledi. Uşi ile Trablusgarp ve Bingazi İtalya’ya bırakıldı. İtalya işgal ettiği On İki Ada’yı elinde tuttu. I. Balkan Savaşı’nda Balkan ittifakı Osmanlı’yı yendi. Müttefikler II. Balkan Savaşı’nda paylaşım için kendi aralarında çatışırken Osmanlı Edirne’yi geri aldı."
+        },
+        {
+          "title": "I. Dünya Savaşı ve Osmanlı",
+          "text": "Sömürgecilik, milliyetçilik, silahlanma ve bloklaşma savaşın başlıca nedenleriydi. Saraybosna suikastı çatışmayı tetikledi. Osmanlı Almanya ile gizli ittifak yaptı. Yavuz ve Midilli’nin de katıldığı Rus limanlarına 29 Ekim 1914 harekâtı savaşa fiilî girişi hızlandırdı. Galiçya, Romanya ve Makedonya’ya İttifak Devletlerine yardım için kuvvet gönderildi."
+        },
+        {
+          "title": "Cephe ve sonuç",
+          "text": "Sarıkamış, Rus kuvvetlerine karşı Kafkas Cephesi’nde yaşandı. Rusya’nın çekilmesinden sonra Brest-Litovsk imzalandı. Kafkas İslam Ordusu Bakü’ye ulaştı. Çanakkale’de Boğazları ele geçirme girişimi durduruldu. İngilizlere karşı Irak’ta Kûtülâmare başarısı kazanıldı. Kanal Cephesi’nde Süveyş hedeflendi. Hicaz’da Fahreddin Paşa Medine’yi savundu. Suriye-Filistin Cephesi’nde İngiliz ilerleyişi karşısında Osmanlı ordusu geri çekildi."
+        },
+        {
+          "title": "Sevk ve iskân ile ateşkes",
+          "text": "1915 tarihli Sevk ve İskân uygulaması kapsamında Ermeniler zorla yerlerinden edildi ve çok sayıda insan hayatını kaybetti. 30 Ekim 1918 Mondros Ateşkesi ordunun terhisi, Boğazların açılması ve işgal hükümleriyle yeni bir siyasi zemin oluşturdu. 7. madde güvenliği tehlikede sayılan stratejik noktaları, 24. madde karışıklık durumunda doğudaki altı vilayeti işgale açabilecek hükümlerdi. Ardından Paris Barış Konferansı mağlup devletlere uygulanacak koşulları ele aldı."
+        }
+      ],
+      "cards": [
+        {
+          "front": "II. Meşrutiyet’in iki anayasal sonucu nedir?",
+          "back": "Kanun-i Esasi’nin yeniden işletilmesi ve meclisin yeniden toplanması."
+        },
+        {
+          "front": "31 Mart Vakası’nı hangi kuvvet bastırdı?",
+          "back": "Hareket Ordusu."
+        },
+        {
+          "front": "Babıâli Baskını kimin gücünü artırdı?",
+          "back": "İttihat ve Terakki."
+        },
+        {
+          "front": "Trablusgarp Savaşı hangi antlaşmayla sona erdi?",
+          "back": "Uşi Antlaşması."
+        },
+        {
+          "front": "Edirne ne zaman geri alındı?",
+          "back": "II. Balkan Savaşı sırasında."
+        },
+        {
+          "front": "Sarıkamış, Kûtülâmare ve Medine hangi cephelerdedir?",
+          "back": "Sırasıyla Kafkas, Irak ve Hicaz."
+        },
+        {
+          "front": "Mondros 7 ile 24 farkı nedir?",
+          "back": "7 stratejik noktalarla, 24 doğudaki altı vilayette olası karışıklıkla ilgiliydi."
+        }
+      ],
+      "questions": [
+        {
+          "type": "Kronoloji",
+          "prompt": "Hangi sıra eskiden yeniye doğrudur?",
+          "options": [
+            "II. Meşrutiyet, 31 Mart Vakası, Trablusgarp Savaşı, Mondros",
+            "31 Mart Vakası, II. Meşrutiyet, Mondros, Trablusgarp Savaşı",
+            "Trablusgarp Savaşı, II. Meşrutiyet, 31 Mart Vakası, Mondros",
+            "II. Meşrutiyet, Mondros, Trablusgarp Savaşı, 31 Mart Vakası"
+          ],
+          "explain": "Yıllar sırasıyla 1908, 1909, 1911 ve 1918’dir."
+        },
+        {
+          "type": "Yorum",
+          "prompt": "1908 sonundaki meclis tutanaklarında farklı topluluk ve fırkalara bağlı mebusların kayıtları bulunuyor. Bu durum neyi gösterir?",
+          "options": [
+            "Meşrutiyetle temsile dayalı siyasetin canlanmasını",
+            "Saltanatın 1908’de sona ermesini",
+            "Meclis çalışmalarının süresiz durdurulmasını",
+            "Siyasi partilerin aynı yıl bütünüyle yasaklanmasını"
+          ],
+          "explain": "Meşrutiyet sonrası açılan Meclis, farklı grupların siyasal temsiline imkân sağladı."
+        },
+        {
+          "type": "Neden-sonuç",
+          "prompt": "Balkan devletleri kendi aralarında savaşmaya başlayınca Osmanlı hangi kenti geri almayı başardı?",
+          "options": [
+            "Edirne",
+            "Selânik",
+            "Manastır",
+            "Üsküp"
+          ],
+          "explain": "II. Balkan Savaşı’nda Balkan ittifakı parçalanırken Osmanlı kuvvetleri Edirne’yi geri aldı."
+        },
+        {
+          "type": "Eşleştirme",
+          "prompt": "Derne ve Tobruk’taki direnişte görev yapan bir subayın hatırası hangi antlaşmayla biten savaşı anlatır?",
+          "options": [
+            "Uşi",
+            "Londra",
+            "Mondros",
+            "Brest-Litovsk"
+          ],
+          "explain": "Derne ve Tobruk Trablusgarp Savaşı’nın mücadele alanlarıdır. Savaş Uşi ile sonuçlandı."
+        },
+        {
+          "type": "Neden-sonuç",
+          "prompt": "İtilaf’ın İstanbul’a ulaşma ve Rusya’ya Boğazlar üzerinden yardım gönderme planını hangi Osmanlı savunması engelledi?",
+          "options": [
+            "Çanakkale",
+            "Irak",
+            "Kafkas",
+            "Hicaz"
+          ],
+          "explain": "Çanakkale’de Boğazların İtilaf tarafından geçilmesi önlendi."
+        },
+        {
+          "type": "Eşleştirme",
+          "prompt": "Halil Paşa’nın İngiliz kuvvetlerini teslim aldığı Kûtülâmare hangi cephedeydi?",
+          "options": [
+            "Irak",
+            "Suriye-Filistin",
+            "Kafkas",
+            "Kanal"
+          ],
+          "explain": "Kûtülâmare, Dicle üzerindeki Irak Cephesi’nde kazanılan önemli bir başarıydı."
+        },
+        {
+          "type": "Belge yorumlama",
+          "prompt": "Bir ateşkes maddesi, İtilaf devletlerine güvenliklerini tehdit eden stratejik noktaları işgal etme hakkı veriyordu. Bu hüküm hangi sonucu kolaylaştırdı?",
+          "options": [
+            "İşgal gerekçesinin geniş biçimde yorumlanmasını",
+            "İşgallerin yalnızca barış antlaşması sonrasında başlamasını",
+            "Osmanlı ordusunun yeniden seferber edilmesini",
+            "İtilaf ordularının Anadolu’dan çekilmesini"
+          ],
+          "explain": "Mondros’un 7. maddesi İtilaf devletlerine geniş yorumlanabilecek bir müdahale hakkı sağladı."
+        },
+        {
+          "type": "Eşleştirme",
+          "prompt": "1918’de Bakü’deki mücadeleye destek veren oluşum hangisidir?",
+          "options": [
+            "Kafkas İslam Ordusu",
+            "Hareket Ordusu",
+            "Yıldırım Orduları Grubu",
+            "Kuvayı Milliye"
+          ],
+          "explain": "Nuri Paşa komutasındaki Kafkas İslam Ordusu Azerbaycan’da görev yaptı."
+        },
+        {
+          "type": "Neden-sonuç",
+          "prompt": "Süveyş Kanalı’nın Osmanlı tarafından denetim altına alınması hangi ülkenin sömürge ulaşımını doğrudan zora sokacaktı?",
+          "options": [
+            "İngiltere",
+            "Avusturya-Macaristan",
+            "Rusya",
+            "Almanya"
+          ],
+          "explain": "Süveyş, İngiltere’nin Akdeniz’den Hint Okyanusu ve Hindistan yönüne uzanan hattında stratejikti."
+        },
+        {
+          "type": "Olay tespiti",
+          "prompt": "Hangi olay Osmanlı Devleti’nin I. Dünya Savaşı’na fiilen katılmasında doğrudan belirleyici oldu?",
+          "options": [
+            "Karadeniz’de Rus limanlarının bombalanması",
+            "İtilaf donanmasının Çanakkale’den çekilmesi",
+            "Brest-Litovsk’un imzalanması",
+            "Kûtülâmare’de İngiliz birliklerinin teslimi"
+          ],
+          "explain": "Rus limanlarına 29 Ekim 1914 harekâtının ardından savaş ilanları geldi."
+        },
+        {
+          "type": "Yorum",
+          "prompt": "Osmanlı kuvvetlerinin Galiçya ve Romanya’ya gönderilmesi hangi gelişmenin örneğidir?",
+          "options": [
+            "Müttefiklere askerî destek verilmesi",
+            "İtilaf ile savunma düzeni kurulması",
+            "Paris Konferansı’nın kararlarının uygulanması",
+            "Çanakkale’de Boğaz savunması yapılması"
+          ],
+          "explain": "Osmanlı Devleti İttifak ortakları için kendi toprakları dışındaki cephelere kuvvet gönderdi."
+        },
+        {
+          "type": "Karşılaştırma",
+          "prompt": "31 Mart Vakası ile Babıâli Baskını hangi seçenekte doğru ayırt edilmiştir?",
+          "options": [
+            "31 Mart’ın bastırılması ve 1913’te yönetimin el değiştirmesi",
+            "31 Mart’ın Uşi’yi getirmesi ve Babıâli’nin Mondros’u başlatması",
+            "31 Mart’ın Rusya’yı savaştan çekmesi ve Babıâli’nin Bulgar bağımsızlığını engellemesi",
+            "31 Mart’ın Meşrutiyet’i ilk kez getirmesi ve Babıâli’nin Meclisi kurması"
+          ],
+          "explain": "Hareket Ordusu 31 Mart Vakası’nı 1909’da bastırdı. Babıâli Baskını 1913’te hükûmet değişikliğine yol açtı."
+        }
+      ]
+    },
+    {
+      "title": "Kitlesel göç ve salgınlar",
+      "page": 309,
+      "summary": "Balkanlar ve Kafkas Cephesi çevresinde savaşlar insanları yerinden etti. Geçici barınaklarda salgın ve kıtlıkla mücadele edildi. Göçler Anadolu’nun nüfus dağılımı ve üretim kültürünü de değiştirdi.",
+      "sections": [
+        {
+          "title": "Rumeli’den göç",
+          "text": "I. Balkan Savaşı’nda geri çekilme, şiddet ve güvenlik kaybı göçü hızlandırdı. Selânik, Edirne ve İstanbul gibi merkezlerde toplanan göçmenlerin bir bölümü Anadolu’daki mevcut köylere, mahallelere ve yeni yerleşmelere iskân edildi."
+        },
+        {
+          "title": "Kafkas Cephesi çevresinde göç",
+          "text": "Sarıkamış yenilgisi ve Rus ilerleyişi doğudaki nüfusu batıya ve güneye yöneltti. Trabzon’dan Ordu ve Samsun’a, Erzurum çevresinden Sivas’a ve daha içteki illere göç edildi. Kimi yerleşmelerde gıda, konut ve sağlık hizmetleri yetersiz kaldı."
+        },
+        {
+          "title": "Sağlık tedbirleri ve yardım",
+          "text": "Kolera temiz suya erişimin zor olduğu kalabalık yerlerde yayıldı. Dönemin önlemleri arasında karantina, hijyen, güvenli su ve aşılama vardı. Savaş yıllarında tifüs ve sıtma da görüldü. Hilâl-i Ahmer Cemiyeti, sağlık ekipleri ve gıda yardımıyla hem sivillere hem askerlere destek verdi."
+        },
+        {
+          "title": "Uzun vade",
+          "text": "Göçle yeni köyler kuruldu, nüfusun bölgesel dağılımı değişti. Balkanlardan gelenler dokumacılık ve tarım bilgilerini getirdi. Pulluk kullanımının yayılması ve bazı kentlerde göçmen emeğinin dokumacılığa katılması ekonomik ve toplumsal değişim örnekleridir."
+        }
+      ],
+      "cards": [
+        {
+          "front": "Muhacir ne demektir?",
+          "back": "Bir yerden başka bir yere göç eden kişi."
+        },
+        {
+          "front": "İskân ne demektir?",
+          "back": "Nüfusun bir yere yerleştirilmesi."
+        },
+        {
+          "front": "Hilâl-i Ahmer Cemiyeti ne yapıyordu?",
+          "back": "Savaş ve göç ortamında sağlık, beslenme ve barınma desteği sağlıyordu."
+        },
+        {
+          "front": "Balkan göçünün iki uzun vadeli etkisi nedir?",
+          "back": "Yeni yerleşimler oluşması ve tarım veya dokuma bilgisinin Anadolu’da yayılması."
+        }
+      ],
+      "questions": [
+        {
+          "type": "Çıkarım",
+          "prompt": "Göçmenler için ilk yıl barınaklar kurulmuştur. Yıllar sonra göçmenlerin dokuma becerileri yaygınlaşmıştır. İkinci olay hangi sonuç türündedir?",
+          "options": [
+            "Göçün uzun vadeli ekonomik ve kültürel etkisi",
+            "Ateşkesin doğrudan askerî şartı",
+            "Kısa vadeli salgın tedbiri",
+            "İdarî sınırın değiştirilmesi"
+          ],
+          "explain": "Beceri ve üretim yöntemlerinin yeni yerleşimde yayılması uzun vadeli bir sonuçtur."
+        },
+        {
+          "type": "Neden-sonuç",
+          "prompt": "Balkan Savaşı sırasında kalabalık geçici merkezlerde temiz suya erişim sıkıntısı hangi hastalığın yayılmasını doğrudan açıklar?",
+          "options": [
+            "Kolera",
+            "Sıtma",
+            "Tifüs",
+            "Kızamık"
+          ],
+          "explain": "Kolera kirli su ve gıda ile yayılabildiği için su güvenliği önemlidir."
+        },
+        {
+          "type": "Kurum",
+          "prompt": "Göçmenler için sağlık, yiyecek ve giyecek sağlamak üzere imdat heyetleri oluşturan kuruluş hangisidir?",
+          "options": [
+            "Hilâl-i Ahmer Cemiyeti",
+            "Düyûn-ı Umûmiyye",
+            "Islah-ı Sanayi Komisyonu",
+            "Osmanlı Ahrar Fırkası"
+          ],
+          "explain": "Hilâl-i Ahmer savaş, göç ve afetlerde insani yardım yürüttü."
+        },
+        {
+          "type": "Kavram",
+          "prompt": "Savaş nedeniyle göç eden ailelerin yeni köylere yerleştirilmesi hangi terimle ifade edilir?",
+          "options": [
+            "İskân",
+            "İlhak",
+            "Mütareke",
+            "Tecrit"
+          ],
+          "explain": "İskân, göç eden nüfusun belirli yerlere yerleştirilmesidir."
+        },
+        {
+          "type": "Harita",
+          "prompt": "Erzurum ve Trabzon’dan Sivas ve Samsun yönüne kitlesel hareketi gösteren 1915–1916 haritası hangi gelişmeyle ilişkilidir?",
+          "options": [
+            "Kafkas Cephesi’ndeki Rus ilerleyişiyle",
+            "Uşi Antlaşması’yla",
+            "II. Meşrutiyet seçimleriyle",
+            "Baltalimanı Antlaşması’yla"
+          ],
+          "explain": "Doğu vilayetleri ve Karadeniz’deki bu hareket, Kafkas Cephesi çevresindeki askerî tehlikeyle bağlantılıdır."
+        },
+        {
+          "type": "Çıkarım",
+          "prompt": "Ailelere köy kurmak için arazi, ürün yetiştirmek için tohum verilmesi hangi ihtiyaçları birlikte karşılar?",
+          "options": [
+            "Barınma ve geçim",
+            "İttifak ve asker sevki",
+            "Müzecilik ve sergileme",
+            "Yasal temsil ve oy kullanma"
+          ],
+          "explain": "Yer tahsisi barınmayı, tohum desteği üretim yoluyla geçim kurmayı destekler."
+        }
+      ]
+    },
+    {
+      "title": "Osmanlı’nın insanlık tarihine katkıları",
+      "page": 327,
+      "summary": "Askerî müzik, sanat, gündelik yaşam, mimarlık ve yönetim Osmanlı kültürel mirasının izlenebildiği alanlardır.",
+      "sections": [
+        {
+          "title": "Siyasi ve askerî miras",
+          "text": "İstimalet, fethedilen bölgelerde halkın güvenini kazanmayı amaçlayan uygulamalardır. Pax Ottomana, Osmanlı hâkimiyetindeki bazı bölgelerdeki istikrarı anlatan bir tarih yazımı terimidir. Türkistan’daki nevbet geleneği Osmanlı’da mehterle devam etti. Mehter, Avrupa askerî bandolarını ve Alla Turca müzik üslubunu etkiledi."
+        },
+        {
+          "title": "Kültür alışverişi",
+          "text": "Elçiler, tüccarlar ve gezginler Osmanlı kültürünün yayılmasına aracılık etti. Avrupa’da Türk üslubuna duyulan ilgi Turquerie diye anılır. Halıların ve dokumaların kullanımı, ebrulu kâğıtların ciltlere girmesi, Türk konulu operalar ve kahvehane kültürünün yayılması bu etkileşimin farklı biçimleridir."
+        },
+        {
+          "title": "Tarihî miras ve kaynak",
+          "text": "Bir köprüyü, camiyi veya hanı incelerken yapının işlevini, mimarisini, yapım dönemini ve toplumdaki etkisini belirle. Fiziksel izleri arşiv, görsel ve araştırma kaynaklarıyla karşılaştır. Kaynağın yazarı, tarihi, amacı ve dayandığı kanıt bir iddiayı değerlendirmeye yarar. Tarihî eserlerin korunması bu kanıtların gelecek kuşaklara aktarılmasını sağlar."
+        }
+      ],
+      "cards": [
+        {
+          "front": "İstimalet hangi amacı taşır?",
+          "back": "Fethedilen bölgelerde halkın güvenini kazanmayı."
+        },
+        {
+          "front": "Turquerie nedir?",
+          "back": "Avrupa’daki Türk tarzı sanat, moda ve eşya ilgisi."
+        },
+        {
+          "front": "Mehterin Avrupa’daki iki etkisi nedir?",
+          "back": "Askerî bando geleneğine örnek olması ve bestelerde ritim veya çalgılarının kullanılması."
+        },
+        {
+          "front": "Avrupa kitaplarında ebrulu kâğıt hangi alanda görülür?",
+          "back": "Kapak içlerinde ve cilt süslemelerinde."
+        }
+      ],
+      "questions": [
+        {
+          "type": "Kavram",
+          "prompt": "Osmanlı desenli dokumalar, Türk kılığına girmiş kişilerin portreleri ve Osmanlı konulu operalar hangi Avrupa beğenisine örnektir?",
+          "options": [
+            "Turquerie",
+            "Pax Ottomana",
+            "İstimalet",
+            "İskân"
+          ],
+          "explain": "Turquerie, Avrupa’da Türk üslubuna yönelik kültürel ilgiyi anlatır."
+        },
+        {
+          "type": "Neden-sonuç",
+          "prompt": "Osmanlı elçilerinin gezilere mehter takımıyla katılması hangi sonucu destekledi?",
+          "options": [
+            "Osmanlı askerî müzik üslubunun Avrupa’da tanınmasını",
+            "Dış borçların ödenmesini",
+            "Zanaatkârların ortak şirketlerde birleşmesini",
+            "Meclislerin yeniden açılmasını"
+          ],
+          "explain": "Elçilik ziyaretleri ritim ve vurmalı çalgıların dinlenip uyarlanmasına aracılık etti."
+        },
+        {
+          "type": "Yorum",
+          "prompt": "Yeni fethedilen bir yerde halkın dinî yaşamı ve mülkiyet hakları için güvence verilmesi hangi yönetim yaklaşımına örnektir?",
+          "options": [
+            "İstimalet",
+            "Turquerie",
+            "Mütareke",
+            "İltizam"
+          ],
+          "explain": "İstimalet, güvenlik ve adaletle halkın yönetime uyumunu kolaylaştırmayı amaçlar."
+        },
+        {
+          "type": "Kaynak",
+          "prompt": "Bir Osmanlı köprüsünün geçmişteki işlevini kanıtlamak için en uygun yöntem hangisidir?",
+          "options": [
+            "Yapıyı yerinde belgeleyip arşiv kayıtlarıyla karşılaştırmak",
+            "Bir tanıtım sloganını kesin tarihsel bilgi saymak",
+            "Yapının dönemini yalnızca günümüzdeki görünüşten belirlemek",
+            "Yapıyla ilgisiz kent fotoğraflarından kesin hüküm vermek"
+          ],
+          "explain": "Fiziksel iz ve bağımsız yazılı kanıt birlikte kullanıldığında değerlendirme güçlenir."
+        },
+        {
+          "type": "Eşleştirme",
+          "prompt": "Avrupa’da üretilen eski bir kitabın kapak içindeki dalgalı renk desenleri Osmanlı örnekleriyle benzerlik taşıyor. Bu bulgu hangi kültür aktarımına örnektir?",
+          "options": [
+            "Ebru ve kitap ciltçiliği",
+            "Saat kulesi mimarisi",
+            "Vapur işletmeciliği",
+            "Askerî müzik"
+          ],
+          "explain": "Ebrulu kâğıt Avrupa’da da ciltlerin kapak içlerinin süslenmesinde kullanıldı."
+        }
+      ]
+    }
+  ]
+}

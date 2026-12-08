@@ -1,0 +1,766 @@
+{
+  "scope": "MEB Açık Öğretim İngilizce 6 ders kitabındaki beş temanın tamamı. Yabancı Dil ders adının İngilizce seçeneği.",
+  "book": "http://aokul.gov.tr/Kitaplar/Kitaplar/2/16/116/ingilizce_6.pdf",
+  "method": [
+    "Önce 5 temanın dilbilgisi kalıbını ve kelimelerini çalış. Modal yardımcı fiilin ardından have + V3, edilgen çatıda ise be + V3 kullanıldığını ayrı örneklerle yaz.",
+    "Diyalogda cevabı okuyup istenen bilgi türünü belirle. Yer için where, neden için why, süre için how long, sıklık için how often düşün.",
+    "Her metinde ana fikir ve bir destekleyici ayrıntı bul. Testten sonra yanlış yaptığın her kalıba kendi örneğini ekle ve ertesi gün seçeneklere bakmadan yeniden kur."
+  ],
+  "units": [
+    {
+      "title": "Open Your Heart — Geçmişi değerlendirmek",
+      "page": 8,
+      "summary": "Geçmişte yapılanı eleştirmek ve eldeki ipuçlarından çıkarım yapmak için modal + have + V3 kullanılır. Konuşanın amacı ve duygusu, doğru seçeneği belirler.",
+      "sections": [
+        {
+          "title": "Eleştiri, pişmanlık ve kullanılmayan fırsat",
+          "text": "Should have + V3 yapılması daha doğru olan ama yapılmayan davranışı ifade eder. Shouldn’t have + V3 yapılmış bir davranışın yanlış olduğunu söyler. I should have called earlier dersem daha erken aramadığıma pişmanım. I could have called, but my phone was off ifadesi arama fırsatının kullanılmadığını anlatır."
+        },
+        {
+          "title": "Geçmişe yönelik çıkarım",
+          "text": "Must have + V3 eldeki güçlü kanıta dayanır. Might have + V3 daha zayıf olasılık bildirir. The printer is warm and there are fresh copies. Someone must have used it. Buna karşılık Someone might have printed a copy ifadesinde kanıt zayıf veya belirsizdir. V3 fiilin üçüncü hâlidir."
+        },
+        {
+          "title": "Duygu, konuşma ve şikâyet",
+          "text": "Relieved rahatlamış, disappointed hayal kırıklığına uğramış, frustrated engellenmiş ve huzursuz anlamına gelir. Şikâyet mektubunda olay, etkisi ve beklenti sıralanır. We waited an hour. We missed the opening. I would appreciate an explanation. Dinlemede should’ve gibi kısaltmaların should have olduğunu tanı."
+        }
+      ],
+      "cards": [
+        {
+          "front": "should have checked",
+          "back": "Kontrol etmeliydi ama etmedi."
+        },
+        {
+          "front": "shouldn’t have returned",
+          "back": "Geri dönmemeliydi ama döndü."
+        },
+        {
+          "front": "must have left",
+          "back": "Güçlü çıkarım. Ayrılmış olmalı."
+        },
+        {
+          "front": "might have left",
+          "back": "Ayrılmış olabilir. Kesin bilgi yok."
+        },
+        {
+          "front": "could have stayed, but...",
+          "back": "Kalabilirdi ama kalmadı. Gerçekleşmeyen fırsat."
+        },
+        {
+          "front": "relieved / disappointed",
+          "back": "Rahatlamış / hayal kırıklığına uğramış."
+        },
+        {
+          "front": "Past participle ne demek?",
+          "back": "Fiilin üçüncü hâli. go → gone, write → written, choose → chosen."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "It was careless of me to leave my wallet on the bus. I ___ the seat before getting off.",
+          "options": [
+            "should have checked",
+            "should have check",
+            "should checked",
+            "shouldn’t have checked"
+          ],
+          "explain": "careless of me geçmişte yapılmayan doğru davranışı gösterir. should have checked ifadesi kontrol etmeliydim anlamına gelir.",
+          "type": "Boşluk doldurma"
+        },
+        {
+          "prompt": "Mia: The hall is empty and the caretaker has locked the doors. Leo: The concert ___.",
+          "options": [
+            "must have ended",
+            "must have end",
+            "shouldn’t have end",
+            "might ending"
+          ],
+          "explain": "Boş salon ve kilitli kapılar güçlü kanıt sağlar. Geçmiş çıkarımda end fiilinin ended biçimi kullanılır.",
+          "type": "Diyalog"
+        },
+        {
+          "prompt": "Which sentence shows that the speaker is unsure about a past event?",
+          "options": [
+            "They might have taken a different route.",
+            "They took a different route at noon.",
+            "They must take a different route tomorrow.",
+            "They should take the next exit."
+          ],
+          "explain": "Might have + V3 geçmiş olay için belirsiz olasılık bildirir.",
+          "type": "Anlam"
+        },
+        {
+          "prompt": "Dan posted a private message online. He ___ it without permission.",
+          "options": [
+            "shouldn’t have shared",
+            "shouldn’t shared",
+            "should have shared",
+            "shouldn’t have share"
+          ],
+          "explain": "Dan mesajı gerçekten paylaştı. Eleştiri için shouldn’t have ve share fiilinin üçüncü hâli shared gerekir.",
+          "type": "Boşluk doldurma"
+        },
+        {
+          "prompt": "What does “We could have booked the early train, but we chose the late one” mean?",
+          "options": [
+            "The early train was an option, but we did not book it.",
+            "We booked both trains.",
+            "The early train did not exist.",
+            "We had to travel early."
+          ],
+          "explain": "Could have + V3 ve but sonrası birlikte gerçekleşmeyen bir seçeneği anlatır.",
+          "type": "Anlam"
+        },
+        {
+          "prompt": "How did Lena feel at the end?",
+          "options": [
+            "Relieved",
+            "Annoyed",
+            "Jealous",
+            "Confused"
+          ],
+          "explain": "Çantanın bulunduğunu öğrenince endişesi sona eriyor. relieved rahatlamış demektir.",
+          "type": "Paragraf",
+          "passage": "Lena could not find her bag after the lesson. She called the school office. When a teacher said it was safe at the reception desk, Lena stopped worrying and smiled."
+        },
+        {
+          "prompt": "A: Why is the window broken? B: I’m not sure. The storm ___ it.",
+          "options": [
+            "might have damaged",
+            "might damage yesterday",
+            "should has damaged",
+            "should have damaging"
+          ],
+          "explain": "I’m not sure belirsizliği gösterir. Geçmiş olasılık için might have damaged uygundur.",
+          "type": "Diyalog"
+        },
+        {
+          "prompt": "Which sentence is a polite request at the end of a complaint email?",
+          "options": [
+            "I would appreciate an explanation for the delay.",
+            "I had a wonderful time at the event.",
+            "The exhibition opened last Tuesday.",
+            "My sister bought two tickets."
+          ],
+          "explain": "I would appreciate bir beklentiyi nazikçe iletmeye yarar. Diğer ifadeler olay veya görüş bildirir.",
+          "type": "İletişim amacı"
+        },
+        {
+          "prompt": "“I shouldn’t’ve said that.” Which form has the same meaning?",
+          "options": [
+            "I should not have said that.",
+            "I should not say that in the future.",
+            "I could not hear that.",
+            "I did not say anything."
+          ],
+          "explain": "shouldn’t’ve konuşmada should not have kalıbının kısalmış biçimidir.",
+          "type": "Boşluk doldurma"
+        }
+      ]
+    },
+    {
+      "title": "Facts About Türkiye — Tarihî yerler",
+      "page": 24,
+      "summary": "Süre, yer, tarih ve işlev sorularını tanı. Bir yapıyı tanıtırken etkene dikkat et ve gerektiğinde present ya da past passive kullan.",
+      "sections": [
+        {
+          "title": "Şimdiki ve geçmiş edilgen",
+          "text": "Bir işlemden etkilenen öge özne yapılır. Düzenli veya genel durum için am/is/are + V3 kullanılır (The rooms are cleaned every morning). Geçmişte tamamlanan olay için was/were + V3 kullanılır (The rooms were painted last year). İşi yapan önemliyse by + kişi/kurum eklenebilir."
+        },
+        {
+          "title": "Tarihî yapıyı betimleme",
+          "text": "Site tarihî/arkeolojik alan, monument anıt, fortress kale, ruins kalıntılar, restore restore etmek, ancient antik, landmark simge yapı. Tanıtımda yeri bildir (It is located near the river), geçmişini anlat (It was built in the 14th century), bugünkü ziyaret deneyimini ekle (It is visited by school groups)."
+        },
+        {
+          "title": "Ziyaret tavsiyesi ve bilgi tarama",
+          "text": "Bir seyahat metninde rota, saat, giriş koşulu ve öneri sözcüklerini hedefle. Do not miss the old market bir öneridir. How long does the tour take? süre, When was it built? yapım zamanı, What was it used for? işlev sorar. Was yardımcı fiil olarak hızlı konuşmada zayıf, vurgulandığında daha belirgin söylenebilir."
+        }
+      ],
+      "cards": [
+        {
+          "front": "is located",
+          "back": "bulunur, konumlanmıştır."
+        },
+        {
+          "front": "was built / were built",
+          "back": "inşa edildi. Tekil / çoğul geçmiş edilgen."
+        },
+        {
+          "front": "is restored / was restored",
+          "back": "restore edilir / restore edildi."
+        },
+        {
+          "front": "ruins / landmark",
+          "back": "harabeler / simge yapı."
+        },
+        {
+          "front": "What was it used for?",
+          "back": "Ne amaçla kullanılıyordu?"
+        },
+        {
+          "front": "How long does the walk take?",
+          "back": "Yürüyüş ne kadar sürüyor?"
+        },
+        {
+          "front": "by + agent",
+          "back": "Edilgende eylemi gerçekleştiren kişi veya kurum."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "After a flood, the stone bridge ___ by local workers in 1912.",
+          "options": [
+            "was rebuilt",
+            "is rebuilt",
+            "were rebuilt",
+            "was rebuild"
+          ],
+          "explain": "In 1912 geçmiş zamanı, stone bridge tekili gösterir. Edilgen yapı was + rebuilt biçiminde kurulur.",
+          "type": "Boşluk doldurma"
+        },
+        {
+          "prompt": "During the holidays, the ruins ___ by hundreds of visitors every day.",
+          "options": [
+            "are visited",
+            "visit",
+            "were visiting",
+            "is visited"
+          ],
+          "explain": "Every day rutin bir durumu gösterir. Ruins çoğul olduğu için are + visited kullanılır.",
+          "type": "Boşluk doldurma"
+        },
+        {
+          "prompt": "Visitor: ___ Guide: It was used as a place to store grain.",
+          "options": [
+            "What was this building used for?",
+            "How many floors did this building have?",
+            "Where did the builders come from?",
+            "When does the building close?"
+          ],
+          "explain": "Cevap yapının kullanım amacını söyler. What for bir amaca yönelir.",
+          "type": "Diyalog"
+        },
+        {
+          "prompt": "Which sentence has the same meaning as “The villagers repaired the fountain last spring”?",
+          "options": [
+            "The fountain was repaired by the villagers last spring.",
+            "The villagers were repaired by the fountain last spring.",
+            "The fountain is repaired every spring.",
+            "The fountain repaired the villagers last spring."
+          ],
+          "explain": "Eski cümlenin nesnesi the fountain yeni cümlenin öznesi olur. Last spring geçmiş edilgeni gerektirir.",
+          "type": "Anlam"
+        },
+        {
+          "prompt": "Who can visit the upper terrace?",
+          "options": [
+            "People who join a guided tour",
+            "Anyone with an online visitor account",
+            "Only school groups",
+            "Only café customers"
+          ],
+          "explain": "Upper terrace koşulu ikinci cümlede belirtilir. Tura katılanlar terasa çıkabilir.",
+          "type": "Paragraf",
+          "passage": "The museum café opens at 10 a.m. The upper terrace is open only to visitors who join a guided tour. Tickets for the tour are sold at the entrance."
+        },
+        {
+          "prompt": "The walls and roof collapsed centuries ago. Visitors can only see the ___ today.",
+          "options": [
+            "ruins",
+            "tickets",
+            "guards",
+            "schedules"
+          ],
+          "explain": "Bir yapının yıkımdan sonra kalan parçaları ruins sözcüğüyle ifade edilir.",
+          "type": "Kelime"
+        },
+        {
+          "prompt": "A: ___ B: It takes about forty minutes on foot.",
+          "options": [
+            "How long does it take to reach the tower?",
+            "How often do you visit the tower?",
+            "How far above sea level is the tower?",
+            "Why is the tower famous?"
+          ],
+          "explain": "Forty minutes bir süre, on foot ulaşım biçimidir. How long süreyi sorar.",
+          "type": "Diyalog"
+        },
+        {
+          "prompt": "The two gates were ___ by the river to control access to the town.",
+          "options": [
+            "built",
+            "building",
+            "build",
+            "builds"
+          ],
+          "explain": "Were geçmiş zamanın edilgen yardımcı fiilidir. Ardından build fiilinin V3 biçimi built gelir.",
+          "type": "Boşluk doldurma"
+        },
+        {
+          "prompt": "Which sentence makes a recommendation for a travel blog?",
+          "options": [
+            "If you enjoy architecture, visit the old railway station.",
+            "The railway station was completed in 1924.",
+            "The station’s clock has four faces.",
+            "Local trains pass through the station twice a day."
+          ],
+          "explain": "Visit emir biçimiyle verilmiş bir gezilecek yer önerisidir. Diğer seçenekler bilgi sunar.",
+          "type": "İletişim amacı"
+        }
+      ]
+    },
+    {
+      "title": "Sports — Sporlar ve röportaj",
+      "page": 40,
+      "summary": "Ekstrem spor sözcükleri, sporcu röportajı ve görüş aktarma işlenir. Cevaptaki bilgi çeşidiyle doğru soru kökünü eşleştir.",
+      "sections": [
+        {
+          "title": "Spor türü ve ekipman",
+          "text": "Cliff diving yüksek kayalıktan suya atlama, rafting akıntılı suda şişme botla ilerleme, paragliding yamaç paraşütü, rock climbing kaya tırmanışı, scuba diving tüplü dalış. Helmet kask, harness emniyet kemeri, life jacket can yeleği, knee pads dizlik. Sorularda ekipmanı, yapıldığı ortamı ve eylemi birbirine bağla."
+        },
+        {
+          "title": "Görüş bildir, soru sor",
+          "text": "Which sport do you prefer? bir tercih, Why do you like it? bir gerekçe, How long have you done it? bir süre, How often do you train? antrenman sıklığı ister. It seems risky to me olumsuz görüş, I find it exciting olumlu görüştür. Dinlemede evet/hayır sorularında genelde yükselen, wh- sorularında çoğunlukla düşen ton duyulur."
+        },
+        {
+          "title": "Sözü doğrudan ve dolaylı verme",
+          "text": "Nora says, “I train on Fridays.” doğrudan aktarımdır. Nora says that she trains on Fridays dolaylı aktarımdır. Says şimdiki zamandaysa burada zaman kayması gerekmez, fakat kişi ve fiil uyumu değişir. Mark says that his coach checks the equipment örneğinde I/my gibi ögeler, aktaranın bakış açısına uyar. Bir röportaj özetinde isim, spor, süre ve gerekçeyi ayrı not al."
+        }
+      ],
+      "cards": [
+        {
+          "front": "harness / life jacket",
+          "back": "Emniyet kemeri / can yeleği."
+        },
+        {
+          "front": "cliff diving / rock climbing",
+          "back": "Kayalıktan suya atlama / kaya tırmanışı."
+        },
+        {
+          "front": "rush / challenging",
+          "back": "Coşku veya heyecan dalgası / zorlayıcı."
+        },
+        {
+          "front": "How often? / How long?",
+          "back": "Ne sıklıkla? / Ne kadar süre?"
+        },
+        {
+          "front": "I find it thrilling.",
+          "back": "Onu heyecan verici buluyorum."
+        },
+        {
+          "front": "Without + V-ing",
+          "back": "Without wearing a helmet. Kask takmadan."
+        },
+        {
+          "front": "Nora says, “I train on Fridays.”",
+          "back": "Nora says that she trains on Fridays."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "A: ___ B: Because it challenges me and I love being outdoors.",
+          "options": [
+            "Why do you go rock climbing?",
+            "When did you start rock climbing?",
+            "How often do you go rock climbing?",
+            "What equipment do you take rock climbing?"
+          ],
+          "explain": "Because ile başlayan cevap bir neden bildirir. Why neden sorar.",
+          "type": "Diyalog"
+        },
+        {
+          "prompt": "Reporter: How often do you practise? Athlete: ___.",
+          "options": [
+            "Three evenings a week",
+            "For three years",
+            "At the sports hall",
+            "With my school team"
+          ],
+          "explain": "Three evenings a week sıklık bildirir. For three years bir süre, at the sports hall yer bildirir.",
+          "type": "Diyalog"
+        },
+        {
+          "prompt": "We put on ___ before getting into the raft so we could float if we fell into the water.",
+          "options": [
+            "life jackets",
+            "knee pads",
+            "sunglasses",
+            "walking boots"
+          ],
+          "explain": "Float su üstünde kalmaktır. Buna yardımcı olan ekipman life jacket yani can yeleğidir.",
+          "type": "Kelime"
+        },
+        {
+          "prompt": "Never ride downhill without ___ a helmet.",
+          "options": [
+            "wearing",
+            "wear",
+            "wore",
+            "worn"
+          ],
+          "explain": "Without bir edat olduğu için ardından gelen fiil wearing biçiminde kullanılır.",
+          "type": "Boşluk doldurma"
+        },
+        {
+          "prompt": "Coach: “I always inspect the ropes.” Which sentence reports the coach’s words?",
+          "options": [
+            "The coach says that she always inspects the ropes.",
+            "The coach says that I always inspect the ropes.",
+            "The coach says that she always inspect the ropes.",
+            "The coach says that the ropes inspect her."
+          ],
+          "explain": "I konuşanı, yani antrenörü ifade eder. Yeni cümlenin öznesi she olunca inspect fiiline -s gelir.",
+          "type": "Sözü aktarma"
+        },
+        {
+          "prompt": "What does the instructor do before the lesson?",
+          "options": [
+            "Checks the weather and equipment",
+            "Chooses the following week’s route",
+            "Starts with a long race",
+            "Discusses the results of a competition"
+          ],
+          "explain": "Eğitmen her dersten önce hava raporuna bakar ve ekipmanı kontrol eder. İki ayrıntı da metnin ilk cümlesinde bulunur.",
+          "type": "Paragraf",
+          "passage": "The instructor reads the weather report and checks the equipment before every lesson. Beginners then practise short turns. At the end, they talk about what they learned."
+        },
+        {
+          "prompt": "A: How do you feel about cliff diving? B: ___.",
+          "options": [
+            "It looks too risky to me.",
+            "I did it twice last year.",
+            "The cliffs are near the village.",
+            "My brother bought a helmet."
+          ],
+          "explain": "How do you feel about bir görüş ister. Looks too risky kişisel değerlendirmedir.",
+          "type": "Diyalog"
+        },
+        {
+          "prompt": "Which sport involves using a parachute-like wing after taking off from a hillside?",
+          "options": [
+            "Paragliding",
+            "Scuba diving",
+            "Rafting",
+            "Rock climbing"
+          ],
+          "explain": "Paragliding yamaçtan başlayıp kanatla havada süzülmeyi içerir.",
+          "type": "Kelime"
+        },
+        {
+          "prompt": "Choose the logical order. I. Finally, we wrote a short profile. II. First, we prepared six questions. III. Then, we interviewed the athlete.",
+          "options": [
+            "II – III – I",
+            "I – III – II",
+            "III – I – II",
+            "II – I – III"
+          ],
+          "explain": "First hazırlıkla, then röportajla, finally görüşme sonucunda yapılan yazıyla eşleşir.",
+          "type": "Paragraf sıralama"
+        }
+      ]
+    },
+    {
+      "title": "My Friends — Kişileri ve yerleri tanıtmak",
+      "page": 56,
+      "summary": "Biyografi ve tanıtım metinlerinde kişi, yer, zaman ve olay bilgisi taranır. Relative clauses ile ismi tanımla veya ona ek bilgi ver.",
+      "sections": [
+        {
+          "title": "İlgi sözcüğünü seç",
+          "text": "Who kişiye, which nesneye veya hayvana, where eylemin yapıldığı yere, when zamana bağlanır. That tanımlayıcı cümlecikte kişi veya nesneye gelebilir. The woman who teaches art is my neighbour cümlesi hangi kadından söz edildiğini belirler. A library where we study ifadesinde where yer görevindedir."
+        },
+        {
+          "title": "Tanımlayıcı ve ek bilgi veren cümlecik",
+          "text": "Tanımlayıcı cümlecik, referansı belirlediğinden genellikle virgülsüzdür. My cousin, who studies in İzmir, calls me on Sundays örneğindeki virgüllü bölüm ek bilgidir. Bu kullanımda that seçilmez. Where bir yerin konum olarak kullanıldığı yan cümlede gelir, which o yer nesne görevindeyse uygundur. The town which we visited ile the town where we stayed farkına bak."
+        },
+        {
+          "title": "Biyografi, yer tanıtımı ve dinleme",
+          "text": "Occupation meslek, achievement başarı, career meslek yaşamı, neighbourhood mahalle, hometown memleket veya kişinin yetiştiği yer. Metinde was born, moved, graduated, worked ve won fiillerine bağlanan yıl veya yeri belirle. Doğal telaffuzda bitişik sesler birbirini etkileyebilir (assimilation) veya bir ses düşebilir (elision)."
+        }
+      ],
+      "cards": [
+        {
+          "front": "who / which",
+          "back": "Kişi / nesne veya hayvan için ilgi sözcüğü."
+        },
+        {
+          "front": "where / when",
+          "back": "Yer / zaman için ilgi sözcüğü."
+        },
+        {
+          "front": "Virgüllü ek bilgide that kullanılır mı?",
+          "back": "Bu kullanımda who veya which gibi uygun ilgi sözcüğü kullanılır."
+        },
+        {
+          "front": "What does she do?",
+          "back": "Ne iş yapar?"
+        },
+        {
+          "front": "hometown / neighbourhood",
+          "back": "Memleket veya yetiştiği yer / mahalle."
+        },
+        {
+          "front": "achievement / occupation",
+          "back": "Başarı / meslek."
+        },
+        {
+          "front": "My cousin, who is a nurse, ...",
+          "back": "Virgüller kişinin mesleğinin ek bilgi olduğunu gösterir."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "The woman ___ runs the bookshop also teaches piano.",
+          "options": [
+            "who",
+            "where",
+            "when",
+            "whose"
+          ],
+          "explain": "Eksik sözcük woman kişisini niteler ve runs fiilinin öznesidir. Who uygundur.",
+          "type": "Boşluk doldurma"
+        },
+        {
+          "prompt": "That is the sports centre ___ our team trains after school.",
+          "options": [
+            "where",
+            "who",
+            "when",
+            "whose"
+          ],
+          "explain": "Yan cümle antrenmanın nerede yapıldığını bildirir. Where yer işlevi taşır.",
+          "type": "Boşluk doldurma"
+        },
+        {
+          "prompt": "My aunt’s camera, ___ she bought in 2018, still works perfectly.",
+          "options": [
+            "which",
+            "where",
+            "that",
+            "who"
+          ],
+          "explain": "Camera bir nesnedir. Virgüllü ek bilgide which kullanılır.",
+          "type": "Boşluk doldurma"
+        },
+        {
+          "prompt": "I will always remember the day ___ we met.",
+          "options": [
+            "when",
+            "where",
+            "which on",
+            "who"
+          ],
+          "explain": "Day zaman bildiren isim, yan cümle o zaman gerçekleşen eylemdir. When uygundur.",
+          "type": "Boşluk doldurma"
+        },
+        {
+          "prompt": "A: ___ B: She designs bridges and tunnels.",
+          "options": [
+            "What does your sister do?",
+            "What does your sister look like?",
+            "What is your sister like?",
+            "Where was your sister born?"
+          ],
+          "explain": "Designs bridges and tunnels mesleğini anlatır. What does she do? meslek ve işi sorar.",
+          "type": "Diyalog"
+        },
+        {
+          "prompt": "What happened after Maya moved to Bursa?",
+          "options": [
+            "She started teaching at a school.",
+            "She was born in Eskişehir.",
+            "She finished university.",
+            "She decided to move to Bursa."
+          ],
+          "explain": "Metinde before moving öğrenimin önce, the following year öğretmenliğin sonra olduğunu gösterir.",
+          "type": "Paragraf",
+          "passage": "Maya was born in Eskişehir. She finished university there before moving to Bursa. The following year, she started teaching art at a school."
+        },
+        {
+          "prompt": "Which sentence gives extra information about an already identified person?",
+          "options": [
+            "Ece, who plays the violin, will lead the group.",
+            "People who live nearby often join the group.",
+            "I saw someone who carries a violin.",
+            "The musicians who arrived early are in the hall."
+          ],
+          "explain": "Ece kendi adıyla belirli. Virgüller keman bilgisinin ek bilgi olduğunu gösterir.",
+          "type": "Anlam"
+        },
+        {
+          "prompt": "The book ___ won the prize was written in two languages.",
+          "options": [
+            "which",
+            "where",
+            "when",
+            "whose"
+          ],
+          "explain": "Book nesnedir ve won fiilini yapan özne konumundadır. Which uygundur.",
+          "type": "Boşluk doldurma"
+        },
+        {
+          "prompt": "Which sentence could introduce a hometown in a booklet?",
+          "options": [
+            "I grew up in a small coastal town with a busy harbour.",
+            "Please put your phone away during the concert.",
+            "I am writing to complain about the missing ticket.",
+            "My friend has trained for the race since March."
+          ],
+          "explain": "Grew up yetişilen yeri, coastal town ve harbour yerin ayırıcı niteliklerini verir.",
+          "type": "Anlam"
+        }
+      ]
+    },
+    {
+      "title": "Values and Norms — Değerler ve normlar",
+      "page": 72,
+      "summary": "Değer, norm ve kültürel uygulama arasındaki ilişkiyi kur. Both… and, either… or, neither… nor ve not only… but also çift kalıplarını tanı.",
+      "sections": [
+        {
+          "title": "Değer ve norm",
+          "text": "Value bir kişi veya toplum için önemli bir ilkeyi ifade eder. Norm ortak davranış beklentisidir. Honesty dürüstlük, tolerance hoşgörü, hospitality misafirperverlik, generosity cömertlik, self-awareness öz farkındalık. Misafirperverlik bir değer, misafire ikram sunmak o değeri yansıtan bir uygulama olabilir."
+        },
+        {
+          "title": "Eşli bağlaçların anlamı",
+          "text": "Both A and B iki olumlu ögeyi, either A or B iki alternatiften birini, neither A nor B iki ögenin de dışarıda kaldığını belirtir. Not only A but also B, B’yi ayrıca vurgulayarak iki ögeyi ekler. Kalıbın iki yarısında benzer yapı kullan. The volunteers both welcome visitors and give directions örneğinde iki fiil de aynı türdedir."
+        },
+        {
+          "title": "Ana fikir, ayrıntı ve slogan",
+          "text": "Bir paragraf compassion değerini açıklayıp gönüllü yardım örneği veriyorsa değer ana fikir, örnek destekleyici ayrıntıdır. Slogan kısa ve harekete geçirici olabilir. Share what you can gibi özgün bir ifade dayanışmayı işler. Feet sözcüğünde /iː/, night sözcüğünde /aɪ/ duyulur."
+        }
+      ],
+      "cards": [
+        {
+          "front": "both … and",
+          "back": "Hem … hem de. Her iki öge geçerli."
+        },
+        {
+          "front": "either … or",
+          "back": "Ya … ya da. İki seçenekten biri."
+        },
+        {
+          "front": "neither … nor",
+          "back": "Ne … ne de. İki öge de geçerli değil."
+        },
+        {
+          "front": "not only … but also",
+          "back": "Sadece … değil, aynı zamanda …."
+        },
+        {
+          "front": "honesty / generosity",
+          "back": "Dürüstlük / cömertlik."
+        },
+        {
+          "front": "hospitality / self-awareness",
+          "back": "Misafirperverlik / öz farkındalık."
+        },
+        {
+          "front": "norm / custom",
+          "back": "Toplumsal davranış beklentisi / gelenek veya âdet."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "On reaching the museum, you can ___ wait here or join the next tour.",
+          "options": [
+            "either",
+            "neither",
+            "both",
+            "not only"
+          ],
+          "explain": "Or kalıbın ikinci yarısıdır. Burada iki seçenekten biri sunulduğu için either… or kullanılır.",
+          "type": "Boşluk doldurma"
+        },
+        {
+          "prompt": "Neither Ola ___ her brother agreed to break the queue.",
+          "options": [
+            "nor",
+            "or",
+            "and",
+            "but also"
+          ],
+          "explain": "Neither’ın eş sözcüğü nor olur. Her ikisinin de sırayı bozmayı kabul etmediği anlaşılır.",
+          "type": "Boşluk doldurma"
+        },
+        {
+          "prompt": "The group is not only helpful ___ also very welcoming.",
+          "options": [
+            "but",
+            "or",
+            "nor",
+            "so"
+          ],
+          "explain": "Not only… but also iki olumlu özelliği ekler ve ikincisini vurgular.",
+          "type": "Boşluk doldurma"
+        },
+        {
+          "prompt": "“Both honesty and fairness matter in our club.” What does this mean?",
+          "options": [
+            "Both values are important to the club.",
+            "The club values fairness only.",
+            "One of the two values is unimportant.",
+            "The club values neither quality."
+          ],
+          "explain": "Both… and iki değerin de geçerli olduğunu belirtir.",
+          "type": "Anlam"
+        },
+        {
+          "prompt": "Which value is shown by offering a guest a seat and a hot drink?",
+          "options": [
+            "Hospitality",
+            "Self-awareness",
+            "Indifference",
+            "Impatience"
+          ],
+          "explain": "Bir konuğu sıcak karşılayıp rahat ettirme misafirperverliktir.",
+          "type": "Kelime"
+        },
+        {
+          "prompt": "What is the main idea?",
+          "options": [
+            "Sharing tasks strengthens life in the community.",
+            "Fresh bread should be sold in the morning.",
+            "Only younger people should clear garden paths.",
+            "Everyone should move to a different village."
+          ],
+          "explain": "Son cümle üç olayın ortak anlamını verir. İşleri paylaşmak topluluğu güçlü kılıyor.",
+          "type": "Paragraf",
+          "passage": "When a family is ill, other villagers bring meals. After a storm, neighbours clear the garden paths together. These small acts make the whole community stronger."
+        },
+        {
+          "prompt": "Which slogan best promotes fairness?",
+          "options": [
+            "One rule for everyone.",
+            "Take the largest share first.",
+            "Listen to your favourites only.",
+            "Keep every good idea to yourself."
+          ],
+          "explain": "Adalet ilkesi aynı kuralların herkes için geçerli olmasıyla yansıtılır.",
+          "type": "İletişim amacı"
+        },
+        {
+          "prompt": "Keiko notices when her frustration makes her speak too quickly. Which quality does this show?",
+          "options": [
+            "Self-awareness",
+            "Hospitality",
+            "Generosity",
+            "Curiosity"
+          ],
+          "explain": "Kendi duygu ve davranışlarını fark etmesi self-awareness yani öz farkındalıktır.",
+          "type": "Kelime"
+        },
+        {
+          "prompt": "Which sentence expresses that neither activity was done?",
+          "options": [
+            "The group did neither the walk nor the quiz.",
+            "The group did both the walk and the quiz.",
+            "The group did either the walk or the quiz.",
+            "The group did not only the walk but also the quiz."
+          ],
+          "explain": "Neither… nor her iki etkinliğin de yapılmadığını söyler.",
+          "type": "Anlam"
+        }
+      ]
+    }
+  ]
+}

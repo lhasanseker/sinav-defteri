@@ -1,0 +1,8 @@
+.git
+.gitignore
+Dockerfile
+docker-compose.yml
+*.cmd
+*.csv
+*.md
+node_modules

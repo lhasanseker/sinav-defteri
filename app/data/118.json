@@ -1,0 +1,557 @@
+{
+  "scope": "MEB kataloğundaki Din Kültürü ve Ahlak Bilgisi 8 kitabının iki ünitesi. Dinî meselelerde kitaptaki yaklaşımı, Hint ve Çin dinlerinde ayırt edici özellikleri çalış.",
+  "book": "http://aokul.gov.tr/Kitaplar/Kitaplar/2/8/30/din_kulturu_8%20d%C3%B6nem%202022.pdf",
+  "method": [
+    "İlk ünitede her örneği korunan değer, uygulanacak ilke ve varsa istisnanın şartı diye üçe ayır.",
+    "Dinler için kurucu, ana kavram, metin ve mekân sütunlarından oluşan bir sayfa yap. Kitabı kapatıp boş tabloyu doldur.",
+    "Karışan kartları ertesi gün örnekleri tersinden sorarak tekrar et. Örneğin önce metin adını gör, sonra dini ve ana kavramını söyle."
+  ],
+  "units": [
+    {
+      "title": "Güncel dinî meseleler",
+      "page": 10,
+      "summary": "Dinî hüküm ve yorumun kaynaklarını, iktisadi adaleti, gıda ve sağlık alanındaki ilkeleri ve En’âm 151–152’nin mesajlarını örneklerle ayırt et.",
+      "sections": [
+        {
+          "title": "İlke ve yöntem",
+          "text": "Kur’an ve sünnet çözümün temel kaynaklarıdır. Açık hüküm bulunmadığında ehil kişinin dinî delillerden hüküm çıkarmak için gösterdiği çabaya içtihat, soruya verilen dinî açıklamaya fetva denir. İcma din bilginlerinin bir konuda görüş birliği, kıyas ortak gerekçe üzerinden bilinen bir hükmü yeni vakaya uygulama yöntemidir. Bir konunun tıbbi veya iktisadi yanını alan uzmanlarıyla değerlendirme, istişare ve kolektif aklın örneğidir. Temel gayeler din, can, akıl, nesil ve malın korunmasıdır."
+        },
+        {
+          "title": "Helal ve iktisadi ahlak",
+          "text": "Helal, dinen izin verilen; haram, yasaklanan; mekruh, hoş karşılanmayan; mubah ise yapılması veya terk edilmesi serbest olan davranışlar için kullanılır. Kitap özel mülkiyeti ve emeğin karşılığını tanır, kazançta meşru yöntem ve harcamada paylaşmayı vurgular. Hırsızlık, gasp, faiz ve kumar gibi yolların yanında kıtlık oluşturup haksız kazanç sağlayan karaborsacılığı ele alır. İşveren ücret, liyakat, güvenlik ve insanca koşullardan, çalışan dürüst ve özenli çalışmaktan sorumludur."
+        },
+        {
+          "title": "Gıda ve bağımlılıklar",
+          "text": "Gıda için helal olma ile temiz, sağlıklı ve yararlı olma ölçüleri birlikte değerlendirilir. Kitap leş, kan, domuz eti ve Allah’tan başkası adına kesilen hayvan eti gibi örnekleri inceler. Hayatı korumak için başka yol kalmadığında zaruret istisnası ancak gereği kadar kullanılabilir. Sarhoş edici maddeler ve bağımlılıklar akla, sağlığa ve topluma verdikleri zarar açısından ele alınır. Ölçülü tüketim israftan kaçınmayı içerir."
+        },
+        {
+          "title": "Sağlık ve tıp konuları",
+          "text": "Kitap teşhis ve adli ihtiyaç gibi gerekçelerde, saygı ve gereklilik ölçüsüyle otopsiyi ele alır. Yaşamın korunması, ötenazi ve intihara karşı yaklaşımın temel ilkesidir. Organ nakli örneğinde ihtiyaç ve beklenen fayda, uzman kanaati, rıza, organın ticarete dönüşmemesi ve ölü vericide ölümün kesinleşmesi şartları birlikte önem taşır. Kan bağışı yardımlaşma örneğidir. Yasak unsur içeren tedavi için kitaptaki istisna, uygun alternatif bulunmaması ve yetkin hekim değerlendirmesiyle birlikte ele alınır."
+        },
+        {
+          "title": "En’âm 151–152",
+          "text": "151. ayette tevhid, anne babaya iyilik, çocukların ve canın korunması, açık ve gizli kötülüklerden uzak durma öne çıkar. 152. ayet yetimin malına özen, ölçü ve tartıda doğruluk, yakınlar söz konusu olduğunda bile adil konuşma ve verilen sözün tutulmasını vurgular. 151’i can ve aile, 152’yi emanet ve adalet ipuçlarıyla ayır."
+        },
+        {
+          "title": "İbaha ve çalışmanın değeri",
+          "text": "Eşyada asıl olan ibaha ilkesi, açık bir yasak bulunmayan şeylerde izinli olmanın esas alınmasını ifade eder. Kitap bunun için Bakara 29’daki yeryüzü nimetlerine işaret eder. Can, akıl veya başkasının hakkına zarar söz konusu olduğunda diğer ahlaki ve dinî ilkeler de değerlendirmeye katılır. Emekle geçinmeye ve ihtiyaç sahipleriyle paylaşmaya ilişkin örnekler iktisadi hayatta helal kazanç, kanaat ve infak başlıklarına girer."
+        }
+      ],
+      "cards": [
+        {
+          "front": "İçtihat, fetva, icma arasındaki ayrım nedir?",
+          "back": "İçtihat ehil kişinin hükme ulaşma çabası, fetva bir soruya dinî cevap, icma görüş birliğidir."
+        },
+        {
+          "front": "Beş ana gaye nelerdir?",
+          "back": "Can, din, akıl, nesil ve malın korunması."
+        },
+        {
+          "front": "Mubah ne demektir?",
+          "back": "Yapılması da terk edilmesi de dinen serbest olan davranış."
+        },
+        {
+          "front": "Karaborsacılığı ayırt eden davranış nedir?",
+          "back": "Ürünü piyasadan saklayıp yapay kıtlık ve haksız fiyat artışı oluşturmak."
+        },
+        {
+          "front": "Gıdada zaruret istisnasının sınırı nedir?",
+          "back": "Gerçek zorunluluk ve başka yol bulunmaması durumunda, ihtiyacı karşılayacak kadar."
+        },
+        {
+          "front": "Kitapta organ naklinin hangi şartları öne çıkar?",
+          "back": "Zaruret, uzman kanaati, rıza, karşılıksızlık ve ölü vericide ölümün kesinleşmesi."
+        },
+        {
+          "front": "En’âm 152 hangi toplumsal ilkeleri öne çıkarır?",
+          "back": "Yetim malını koruma, doğru ölçü tartı, adil konuşma ve verilen sözü tutma."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Hükmü açıkça verilmemiş yeni bir konuda bir fıkıh uzmanı deliller üzerinde çalışarak bir hükme ulaşır. Bu çabaya ne denir?",
+          "options": [
+            "İçtihat",
+            "İcma",
+            "Fetva",
+            "İbadet"
+          ],
+          "explain": "İçtihat hükme ulaşmak için yürütülen çabadır. Fetva ortaya konan dinî cevaptır.",
+          "type": "Kavram"
+        },
+        {
+          "prompt": "Ehliyetli din bilginlerinin bir mesele hakkında görüş birliğine varması hangi kavramla ifade edilir?",
+          "options": [
+            "İcma",
+            "Kıyas",
+            "Fetva",
+            "Mubah"
+          ],
+          "explain": "İcma, görüş birliğini anlatır. Kıyas bir hükmü ortak gerekçeyle yeni vakaya taşır.",
+          "type": "Kavram"
+        },
+        {
+          "prompt": "Bir kurul yeni bir sağlık konusunu incelerken fıkıh uzmanlarının yanında hekimleri de dinliyor. Bu tutum hangi yöntemi örnekler?",
+          "options": [
+            "İstişare ve kolektif akla başvurma",
+            "Sadece kişisel kanaate göre karar verme",
+            "İcma gerçekleştiğini varsayma",
+            "Kapsamı geçmişteki örneklerin aynısıyla sınırlama"
+          ],
+          "explain": "Farklı uzmanlık alanlarının bilgisine başvurulması istişaredir.",
+          "type": "Senaryo"
+        },
+        {
+          "prompt": "Yapılması ve terk edilmesi yönünde kişiye dinî bir yükümlülük getirilmeyen davranış kategorisi hangisidir?",
+          "options": [
+            "Mubah",
+            "Haram",
+            "Mekruh",
+            "Farz"
+          ],
+          "explain": "Mubah serbest bırakılmış davranıştır. Farz yapmakla yükümlü olunan fiildir.",
+          "type": "Kavram"
+        },
+        {
+          "prompt": "Bir satıcı piyasada ihtiyacı yüksek bir ürünü depolayıp kıtlık oluşturarak fiyatı yükseltiyor. Hangi iktisadi sorun ortaya çıkar?",
+          "options": [
+            "Karaborsacılık",
+            "Helal ticaret",
+            "Zekât",
+            "Tasarruf"
+          ],
+          "explain": "İhtiyaç malını piyasadan saklayıp fiyat artışından çıkar elde etmek karaborsacılıktır.",
+          "type": "Senaryo"
+        },
+        {
+          "prompt": "Bir işveren işe başlamadan şartları açıklıyor, güvenlik önlemlerini alıyor ve ücreti zamanında ödüyor. Bu hangi ilkeye örnektir?",
+          "options": [
+            "İşçinin hakkını ve emeğini koruma",
+            "Özel mülkiyeti tümden kaldırma",
+            "Ücretin yalnızca işçinin isteğine göre belirlenmesi",
+            "Yardım vermeyi ücretin yerine koyma"
+          ],
+          "explain": "Şeffaf koşullar, güvenlik ve zamanında ödeme işverenin sorumluluğunu gösterir.",
+          "type": "Senaryo"
+        },
+        {
+          "prompt": "Ders kitabındaki zaruret ilkesine göre bir istisnanın amacı hangisidir?",
+          "options": [
+            "Zorunlu zararı gerekli ölçüde önlemek",
+            "Zorunluluk sona erdiğinde de istisnayı sürdürmek",
+            "Kişisel beğeniyi genel kuralın üstünde tutmak",
+            "İstenilen her miktarı kullanmayı serbest kılmak"
+          ],
+          "explain": "İstisna amaca ve gerek duyulan miktara bağlıdır.",
+          "type": "Yorum"
+        },
+        {
+          "prompt": "Sarhoş edici maddelerle ilgili yasakların kişinin sağlıklı değerlendirme becerisiyle bağlantısı hangi temel gayeyi özellikle gösterir?",
+          "options": [
+            "Aklın korunması",
+            "Neslin korunması",
+            "Malın korunması",
+            "Dinin korunması"
+          ],
+          "explain": "Sorudaki ayırıcı ipucu muhakeme ve akıl sağlığıdır.",
+          "type": "Kavram"
+        },
+        {
+          "prompt": "Organ nakliyle ilgili ders örneğinde gerekli sağlık şartları ve rıza bulunuyor, ancak organ karşılığı ücret talep ediliyor. Hangi ilke ihlal edilmiştir?",
+          "options": [
+            "Organın maddi menfaat konusu yapılmaması",
+            "Alıcının ihtiyacının bulunması",
+            "Uzman görüşü alınması",
+            "Alıcının rızasının alınması"
+          ],
+          "explain": "Kitap, karşılıksızlık ilkesini rıza ve tıbbi ihtiyaçtan ayrı bir şart olarak sayar.",
+          "type": "Senaryo"
+        },
+        {
+          "prompt": "Sağlık bölümünde kan bağışına yer verilmesi en çok hangi değeri örnekler?",
+          "options": [
+            "Canı koruma ve dayanışma",
+            "Tıbbi bilginin önemsizliği",
+            "Mülkiyet hakkını sınırsız kullanma",
+            "Tedavinin ticarete dönüştürülmesi"
+          ],
+          "explain": "Kan bağışı sağlık ihtiyacına gönüllü katkı yoludur.",
+          "type": "Yorum"
+        },
+        {
+          "prompt": "Kitabın yasak unsur içeren tedavi örneğinde hangi durum istisnayı değerlendirmeye elverişlidir?",
+          "options": [
+            "Hayati ihtiyaç, uygun alternatifin bulunmaması ve yetkin hekimin değerlendirmesi",
+            "Kişinin kendi kararıyla kolay olanı seçmesi",
+            "Aynı etkiye sahip uygun alternatifin bulunması",
+            "İhtiyacın sonlanmasına rağmen kullanımın sürdürülmesi"
+          ],
+          "explain": "Ders kitabının örneği zorunluluk ve uzman kanaatini birlikte ele alır.",
+          "type": "Yorum"
+        },
+        {
+          "prompt": "Aşağıdaki mesajlardan hangisi En’âm 152’nin odağındadır?",
+          "options": [
+            "Yakınımız söz konusu olduğunda bile adil konuşmak",
+            "Anne babaya iyi davranmak",
+            "Allah’a ortak koşmamak",
+            "Yoksulluk endişesiyle çocuklara zarar vermemek"
+          ],
+          "explain": "İlk seçenek 152’de, diğer üç tema 151’de öne çıkar.",
+          "type": "Eşleştirme"
+        },
+        {
+          "prompt": "En’âm 151’de aşağıdaki hangi mesaj bulunur?",
+          "options": [
+            "Can dokunulmazlığına saygı göstermek",
+            "Ölçü ve tartıda doğru davranmak",
+            "Yetimin malını özenle korumak",
+            "Verdiği sözü yerine getirmek"
+          ],
+          "explain": "Canın korunması 151. ayette, emanet ve adaletle ilgili diğer seçenekler 152. ayette vurgulanır.",
+          "type": "Eşleştirme"
+        },
+        {
+          "prompt": "Bir satıcı yakın arkadaşının lehine tartıyı eksik yapıyor. En’âm 152 açısından hangi iki ilkeyi çiğniyor?",
+          "options": [
+            "Doğru ölçü ve yakınlık karşısında adalet",
+            "Canı koruma ve anne babaya iyilik",
+            "Sözleşmeyi uzatma ve mal edinme",
+            "İbadette samimiyet ve eğitim hakkı"
+          ],
+          "explain": "Eksik tartı ölçüye, yakınını kayırma tarafsız adalete aykırıdır.",
+          "type": "Yorum"
+        },
+        {
+          "prompt": "Ölmüş bir kişinin bedeninin ölüm nedenini araştırmak amacıyla uzmanlarca incelenmesine hangi terim kullanılır?",
+          "options": [
+            "Otopsi",
+            "Organ nakli",
+            "Ötenazi",
+            "Kan bağışı"
+          ],
+          "explain": "Otopsinin amacı ölüm nedenini veya adli olguları belirlemektir.",
+          "type": "Kavram"
+        },
+        {
+          "type": "Kavram",
+          "prompt": "Bir nesne hakkında dinî bir yasak bulunmadıkça onu kullanmanın serbest olduğunu söyleyen ilke hangisidir?",
+          "options": [
+            "Eşyada asıl olan ibahadır.",
+            "Suç ve yaptırım orantılı olmalıdır.",
+            "Ölçü ve tartıda doğruluk gerekir.",
+            "Akrabalık adil davranmayı engellememelidir."
+          ],
+          "explain": "İbaha ilkesi yasak için dayanak arar. Diğer seçenekler kendi bağlamlarında ayrı ahlaki ölçülerdir."
+        }
+      ]
+    },
+    {
+      "title": "Hint ve Çin dinleri",
+      "page": 36,
+      "summary": "Hinduizm, Budizm, Konfüçyanizm ve Taoizmi köken, kurucu öncüleri, temel kavram, kutsal metin, mekân, ritüel ve sembol üzerinden karşılaştır.",
+      "sections": [
+        {
+          "title": "Hinduizm",
+          "text": "Hindistan kökenli Hinduizm’in tek kurucusu yoktur. Sanatana Dharma ebedî yol anlamıyla anılır. Brahma yaratma, Vişnu koruma, Şiva yıkma ve dönüşümle ilişkilendirilir. Karma eylemlerin sonuçları, samsara doğum ve ölüm döngüsü, tenasüh yeniden doğuş, mokşa bu döngüden kurtuluştur. Vedalar ve Upanişadlar, Ramayana ve Mahabharata önemli metinlerdir. Kast geleneksel toplumsal tabakalaşma, puja sunu ve saygı ayini, Ganj ve Varanasi kutsal mekân örnekleri, Om belirgin bir sembol ve hecedir."
+        },
+        {
+          "title": "Budizm",
+          "text": "Siddhartha Gautama, aydınlanmasından sonra Buda diye anılır. Dört Yüce Gerçek ıstırabı, arzunun ve bağlanmanın neden oluşunu, ıstırabın sona erebileceğini ve bunun yolunu anlatır. Sekiz Dilimli Yol doğru anlayış, niyet, söz, davranış, geçim, çaba, farkındalık ve yoğunlaşmayı içerir. Nirvana, ıstırabı besleyen arzu ve bilgisizliğin sönmesiyle doğum ölüm döngüsünden kurtuluştur. Tripitaka Pali geleneğinde üç sepet olarak bilinen metin derlemesi, vihara ibadet ve manastır mekânı, stupa kutsal emanetlerle anılan yapı, sekiz kollu Dharma çarkı bir semboldür."
+        },
+        {
+          "title": "Konfüçyanizm",
+          "text": "Konfüçyüs, erdemli kişinin ve iyi yönetimin düzenli toplumu oluşturacağını savunur. Tien (Gök) üstün düzen ve kutsallıkla, junzi ise başkalarına saygılı ve erdemli örnek insanla anılır. Altın kural kendine istemediğini başkasına yapmamayı vurgular. Aile, atalara saygı, toplumsal sorumluluk ve davranış kuralları önemlidir. Konuşmalar, Dört Kitap’tan biridir. Beş Klasik ayrı bir metin grubudur."
+        },
+        {
+          "title": "Taoizm",
+          "text": "Çin’de Lao-tzu’nun düşüncesine bağlanır. Tao evrenin kaynağı ve yolu, Te onun varlıklardaki etkin gücü veya erdemidir. Wu wei düzenle uyumlu, zorlamasız eylem ya da gereksiz müdahaleden kaçınma ilkesidir. Yin ve yang karşıt ama birbirini tamamlayan yönleri simgeler. Tao-Te-King, Yol ve Onun Gücü anlamıyla temel metindir. Kitap felsefi ve dinî kolları, tapınakları ve dinî uygulamaları da tanıtır."
+        },
+        {
+          "title": "Karışan terimleri ayır",
+          "text": "Hinduizmde mokşa, Budizmde nirvana kurtuluş başlığı altında karşılaştırılabilir. Vedalar Hinduizm, Tripitaka Budizm, Konuşmalar Konfüçyanizm ve Tao-Te-King Taoizm ile eşleşir. Sosyal düzen ve örnek kişi Konfüçyanizm’i, doğanın akışına uyum ve wu wei Taoizm’i düşündürür."
+        },
+        {
+          "title": "Hinduizm’in dönemleri ve sosyal yapı",
+          "text": "Kitap Vedalar döneminde erken kutsal metinleri ve kastın ortaya çıkışını, Klasik dönemde yayılma ile Brahma, Vişnu ve Şiva’nın öne çıkmasını, Orta Çağ’da İslam ve Hint gelenekleri arasındaki etkileşimi, Modern dönemde reform hareketlerini ve Gandhi’nin sivil itaatsizliğini işler. Geleneksel kast anlatısında Brahmanlar din adamları, Kşatriyalar yöneticiler ve savaşçılar, Vaişyalar üretici ve tüccarlar, Sudralar işçiler olarak ayrılır. Paryalar bu dört grubun dışında görülmüştür. Bu sınıflandırma tarihsel bir dinler tarihi konusudur."
+        },
+        {
+          "title": "Budizm’in yayılması ve simgeler",
+          "text": "Buda sözcüğü aydınlanmış kişi anlamında kullanılır. Kral Aşoka’nın desteği Budizmin Hindistan dışına yayılmasında etkili olmuştur. Üç Cevher, Buda, Dharma (öğreti) ve Sangha (topluluk) diye hatırlanır. Tripitaka kutsal metin derlemesidir. Bodhi ağacı aydınlanmayla, mandala evrenin sembolik tasviriyle bağ kurar."
+        },
+        {
+          "title": "Çin dinlerinde ibadet ve mekân",
+          "text": "Konfüçyanizm’de aile ve atalar anılır, Konfüçyüs Tapınağı ve Kufu kitaptaki başlıca mekânlardır. Taoizm’de dağlar, mağaralar ve tapınaklar önemli görülür. Kitap Taishan Dağı’nı örnek gösterir. Lao-tzu felsefi öncü, Zhang Daoling dinî örgütlenmenin gelişiminde etkili isimdir."
+        }
+      ],
+      "cards": [
+        {
+          "front": "Hindu geleneğindeki Brahma, Vişnu ve Şiva hangi işlevlerle anılır?",
+          "back": "Yaratma, koruma, yıkım ve dönüşüm."
+        },
+        {
+          "front": "Karma, samsara ve mokşa arasındaki fark nedir?",
+          "back": "Karma eylem ve sonucudur, samsara yeniden doğuş döngüsüdür, mokşa döngüden kurtuluştur."
+        },
+        {
+          "front": "Puja ve Om hangi gelenekle ilişkilidir?",
+          "back": "Hinduizm. Puja saygı ve sunu ayini, Om kutsal hece ve semboldür."
+        },
+        {
+          "front": "Budizm’de kurucu ve kurtuluş terimi hangisidir?",
+          "back": "Siddhartha Gautama (Buda) ve nirvana."
+        },
+        {
+          "front": "Tripitaka, vihara ve Dharma çarkı sırasıyla neyi gösterir?",
+          "back": "Budist metin derlemesi, ibadet ve manastır yeri, öğreti ve Sekiz Dilimli Yol sembolü."
+        },
+        {
+          "front": "Junzi ne demektir?",
+          "back": "Konfüçyanizm’de erdemli ve örnek kişi."
+        },
+        {
+          "front": "Tao ve Te nasıl ayrılır?",
+          "back": "Tao temel yol ve kaynak, Te bu ilkenin işleyişi, gücü ve erdemidir."
+        },
+        {
+          "front": "Wu wei hangi ilkeyi anlatır?",
+          "back": "Doğal akışa uygun davranmayı ve gereksiz zorlamadan kaçınmayı."
+        },
+        {
+          "front": "Hinduizm’in kitapta verilen dört tarihsel dönemini sırala.",
+          "back": "Vedalar, Klasik Hinduizm, Orta Çağ, Modern dönem."
+        },
+        {
+          "front": "Buda, Dharma, Sangha birlikte hangi adı alır?",
+          "back": "Üç Cevher. Öğretmen, öğreti ve topluluk."
+        },
+        {
+          "front": "Kast anlatımında Kşatriya, Vaişya ve Sudra kimdir?",
+          "back": "Kşatriya yönetici ve savaşçı, Vaişya tüccar ve çiftçi, Sudra işçi olarak anlatılır."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Aşağıdakilerden hangisi Hinduizm’in üç tanrısal işlevini doğru eşleştirir?",
+          "options": [
+            "Brahma–yaratma, Vişnu–koruma, Şiva–yıkım",
+            "Brahma–koruma, Vişnu–yıkım, Şiva–yaratma",
+            "Brahma–yıkım, Vişnu–yaratma, Şiva–koruma",
+            "Brahma–koruma, Vişnu–yaratma, Şiva–yıkım"
+          ],
+          "explain": "Ders kitabının eşleştirmesinde Brahma yaratıcı, Vişnu koruyucu, Şiva yıkıcı işlevle anılır.",
+          "type": "Eşleştirme"
+        },
+        {
+          "prompt": "Hinduizm’de eylemlerin sonuçlarının yeniden doğuş koşullarını etkilemesi hangi terimle açıklanır?",
+          "options": [
+            "Karma",
+            "Mokşa",
+            "Puja",
+            "Junzi"
+          ],
+          "explain": "Karma eylem ve sonucudur. Mokşa döngünün geride bırakılmasıdır.",
+          "type": "Kavram"
+        },
+        {
+          "prompt": "Hinduizm’de yeniden doğuş döngüsünden kurtuluş ne ad alır?",
+          "options": [
+            "Mokşa",
+            "Samsara",
+            "Tenasüh",
+            "Puja"
+          ],
+          "explain": "Samsara döngünün, mokşa döngüden kurtuluşun adıdır.",
+          "type": "Kavram"
+        },
+        {
+          "prompt": "Ganj Nehri ve Varanasi hangi geleneğin kutsal mekân anlatımında öne çıkar?",
+          "options": [
+            "Hinduizm",
+            "Taoizm",
+            "Konfüçyanizm",
+            "Yahudilik"
+          ],
+          "explain": "Her ikisi Hindu ibadet ve hac geleneğinde önemli örneklerdir.",
+          "type": "Eşleştirme"
+        },
+        {
+          "prompt": "Bir anlatıda tanrı heykellerinin önünde ışık ve yiyecek sunuluyor. Hindu geleneğinde bu saygı ayini ne ad alır?",
+          "options": [
+            "Puja",
+            "Wu wei",
+            "Samsara",
+            "Şabat"
+          ],
+          "explain": "Puja bir ibadet biçimidir. Samsara ibadet değil yeniden doğuş döngüsüdür.",
+          "type": "Senaryo"
+        },
+        {
+          "prompt": "Budizm’in Dört Yüce Gerçek öğretisinde ıstırabı sürükleyen başlıca etken hangisidir?",
+          "options": [
+            "Arzu ve bağlanma",
+            "Mekânların birbirine uzaklığı",
+            "Kurucu metinlerin çokluğu",
+            "Mevsimlerin değişmesi"
+          ],
+          "explain": "Öğreti, ıstırabın kaynağı olarak doyumsuz tutunmayı ve bunun aşılmasını inceler.",
+          "type": "Kavram"
+        },
+        {
+          "prompt": "Budizm’de doğru söz, doğru geçim ve doğru dikkat gibi öğeler hangi listeye aittir?",
+          "options": [
+            "Sekiz Dilimli Yol",
+            "Dört Kitap",
+            "Vedalar",
+            "Dört kapı kırk makam"
+          ],
+          "explain": "Bunlar ıstırabın sona ermesine yönelik yolun basamaklarıdır.",
+          "type": "Eşleştirme"
+        },
+        {
+          "prompt": "İnsanın arzu kaynaklı ıstırap ve yeniden doğuş döngüsünden kurtulmasını Budizm hangi kavramla ifade eder?",
+          "options": [
+            "Nirvana",
+            "Karma",
+            "Samsara",
+            "Tien"
+          ],
+          "explain": "Nirvana kurtuluşa, karma sonuç doğuran eyleme, samsara döngüye işaret eder.",
+          "type": "Kavram"
+        },
+        {
+          "prompt": "Tripitaka hangi geleneğin kutsal metin derlemesidir?",
+          "options": [
+            "Budizm",
+            "Hinduizm",
+            "Taoizm",
+            "Konfüçyanizm"
+          ],
+          "explain": "Tripitaka Pali geleneğindeki üç sepetli metin derlemesidir.",
+          "type": "Eşleştirme"
+        },
+        {
+          "prompt": "Bir Budist kompleksinde ayin, meditasyon ve keşişlerin günlük hayatı için bölümler bulunuyor. Kitaptaki karşılığı hangisidir?",
+          "options": [
+            "Vihara",
+            "Sinagog",
+            "Katedral",
+            "Cemevi"
+          ],
+          "explain": "Vihara Budist ayin ve manastır yapısına verilen addır.",
+          "type": "Eşleştirme"
+        },
+        {
+          "prompt": "Konfüçyanizm’de başkasına kendisi için istemediğini yapmayan erdemli örnek kişi hangi kavramla anılır?",
+          "options": [
+            "Junzi",
+            "Mürşid",
+            "Buda",
+            "Rişi"
+          ],
+          "explain": "Junzi toplumsal ilişkileri erdemle sürdüren örnek kişidir.",
+          "type": "Kavram"
+        },
+        {
+          "prompt": "Dört Kitap’ın bir parçası olan Konuşmalar hangi düşünce geleneğine aittir?",
+          "options": [
+            "Konfüçyanizm",
+            "Taoizm",
+            "Budizm",
+            "Hinduizm"
+          ],
+          "explain": "Öğrencilerin derlediği Konuşmalar, Konfüçyüs’ün öğretileriyle ilişkilidir.",
+          "type": "Eşleştirme"
+        },
+        {
+          "prompt": "Bir yönetici doğal toplumsal işleyişi gereksiz emirlerle zorlamak yerine gerektiğinde ölçülü müdahale ediyor. Hangi öğretiye yakın davranır?",
+          "options": [
+            "Wu wei",
+            "Karma",
+            "Puja",
+            "Kast"
+          ],
+          "explain": "Wu wei Taoizm’de zorlamadan, doğal akışla uyumlu davranmayı anlatır.",
+          "type": "Senaryo"
+        },
+        {
+          "prompt": "Taoizm’de karanlık ve aydınlık gibi karşıtların birbirini tamamlamasıyla ilgili simge hangisidir?",
+          "options": [
+            "Yin ve yang",
+            "Dharma çarkı",
+            "Om",
+            "Menora"
+          ],
+          "explain": "Yin ve yang karşıt ve birbirine bağlı yönlerin dengesini temsil eder.",
+          "type": "Kavram"
+        },
+        {
+          "prompt": "Yol ve Onun Gücü anlamıyla anılan Tao-Te-King hangi gelenektedir?",
+          "options": [
+            "Taoizm",
+            "Konfüçyanizm",
+            "Budizm",
+            "Hinduizm"
+          ],
+          "explain": "Tao ve Te kitabın adında da geçen Taoizmin iki merkezî kavramıdır.",
+          "type": "Eşleştirme"
+        },
+        {
+          "prompt": "İlk düşünür aile, sorumluluk ve örnek yurttaşı, ikinci düşünür sükûneti ve doğal akışı öne çıkarıyor. Hangi eşleştirme doğrudur?",
+          "options": [
+            "İlk düşünür Konfüçyanizm, ikinci Taoizm",
+            "İlk düşünür Taoizm, ikinci Konfüçyanizm",
+            "İlk düşünür Hinduizm, ikinci Budizm",
+            "İlk düşünür Budizm, ikinci Hinduizm"
+          ],
+          "explain": "Toplumsal düzen Konfüçyanizm’i, zorlamasız doğal akış Taoizm’i ayırır.",
+          "type": "Yorum"
+        },
+        {
+          "type": "Eşleştirme",
+          "prompt": "Hindu kutsal metinlerinin ilk kez yazıya geçirilmesi, kitabın tarihsel ayrımında hangi dönemin özelliğidir?",
+          "options": [
+            "Vedalar dönemi",
+            "Modern dönem",
+            "Orta Çağ dönemi",
+            "Klasik dönemin sonu"
+          ],
+          "explain": "Vedalar döneminde kutsal metinlerin erken biçimleri yazıya geçirilir. Modern dönemin ayırıcı konuları reform ve siyasal bağımsızlık mücadelesidir."
+        },
+        {
+          "type": "Eşleştirme",
+          "prompt": "Geleneksel kast anlatısında yönetici ve savaşçıları içeren grup hangisidir?",
+          "options": [
+            "Kşatriyalar",
+            "Brahmanlar",
+            "Vaişyalar",
+            "Sudralar"
+          ],
+          "explain": "Brahmanlar din adamlarıdır. Kşatriyalar yönetici ve savaşçı grubudur."
+        },
+        {
+          "type": "Kavram",
+          "prompt": "Buda, Dharma ve Sangha’nın birlikte oluşturduğu üçlü hangi adla bilinir?",
+          "options": [
+            "Üç Cevher",
+            "Üç kol hâlinde Vedalar",
+            "Dört Yüce Gerçek",
+            "Sekiz Dilimli Yol"
+          ],
+          "explain": "Öğretmen Buda, öğreti Dharma ve topluluk Sangha’ya sığınma Budist Üç Cevher çerçevesidir."
+        },
+        {
+          "type": "Eşleştirme",
+          "prompt": "Budizm’in Hindistan dışında yayılmasını desteklemiş hükümdar hangisidir?",
+          "options": [
+            "Aşoka",
+            "Konfüçyüs",
+            "Lao-tzu",
+            "Zhang Daoling"
+          ],
+          "explain": "Aşoka’nın destek ve elçi gönderme faaliyetleri Budizmin yayılmasında önem taşır."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,769 @@
+{
+  "scope": "MEB Açık Öğretim İngilizce 7 ders kitabındaki beş temanın tamamı. Yabancı Dil ders adının İngilizce seçeneği.",
+  "book": "http://aokul.gov.tr/Kitaplar/Kitaplar/2/16/117/ingilizce_7%20d%C3%B6nem%202022.pdf",
+  "method": [
+    "Bir çalışma kâğıdına şu karşılıkları yazıp gizle. What’s she like? kişilik, What does she look like? görünüş, What does she like? ilgi alanı.",
+    "Müzik ve psikoloji kelimelerini tek başına ezberlemek yerine her kelimeyle bir gerekçe kur. I prefer folk music because… veya I feel nervous because… ile başla.",
+    "Gelecek ve öneri kalıplarını çalıştıktan sonra her diyalogda konuşanın amacı ile cevabın bilgi türünü işaretle. Anket sorularında önce sayıları ve karşılaştırma sözcüklerini taramayı dene."
+  ],
+  "units": [
+    {
+      "title": "Music — Müzik tercihleri",
+      "page": 8,
+      "summary": "Tür ve enstrüman adlarıyla zevk anlat, öneri ve görüşe tepki ver, anket ve söyleşiden tercih bilgisi çıkar.",
+      "sections": [
+        {
+          "title": "Tercih kalıpları",
+          "text": "I prefer jazz to rock ifadesi cazı rock’a tercih ettiğini söyler. Prefer + isim veya V-ing kullanılabilir. I prefer listening to music at home. Would rather + yalın fiil bir tercih belirtir. I’d rather listen to a live band. Karşılaştırma yapılırsa I’d rather listen than dance gibi than kullanılır."
+        },
+        {
+          "title": "Görüş ve müzik sözcükleri",
+          "text": "Lyrics şarkı sözleri, tune melodi, beat ritim vuruşu, soothing sakinleştirici, catchy akılda kalan demektir. I agree, Exactly ve You’re right katılma, I don’t think so ve I see it differently karşı görüş bildirir. I don’t mind benim için sakıncası yok anlamındadır."
+        },
+        {
+          "title": "Anket, röportaj ve tonlama",
+          "text": "What kind of music…? tür, Which instrument…? enstrüman, How often…? sıklık sorar. Anket raporunda grubu, katılımcı sayısını ve baskın tercihi yaz. Most çoğu, half yarısı, only a few yalnızca birkaç ifadesidir. Tonlama ve vurgunun konuşanın ilgisini veya tereddüdünü taşıyabileceğini dinlerken gözle."
+        }
+      ],
+      "cards": [
+        {
+          "front": "prefer jazz to rock",
+          "back": "Cazı rock’a tercih etmek."
+        },
+        {
+          "front": "I’d rather stay.",
+          "back": "Kalmayı tercih ederim. Would rather + yalın fiil."
+        },
+        {
+          "front": "lyrics / tune / beat",
+          "back": "Şarkı sözleri / melodi / ritim vuruşu."
+        },
+        {
+          "front": "catchy / soothing",
+          "back": "Akılda kalan / yatıştırıcı."
+        },
+        {
+          "front": "I don’t think so.",
+          "back": "Öyle olduğunu düşünmüyorum. Karşı görüş."
+        },
+        {
+          "front": "Which instrument do you play?",
+          "back": "Hangi enstrümanı çalıyorsun?"
+        },
+        {
+          "front": "most / half / only a few",
+          "back": "Çoğu / yarısı / yalnızca birkaç."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "When I study, I prefer instrumental music ___ songs with words.",
+          "options": [
+            "to",
+            "than",
+            "with",
+            "for"
+          ],
+          "explain": "Prefer A to B kalıbında karşılaştırma için to kullanılır.",
+          "type": "Boşluk doldurma"
+        },
+        {
+          "prompt": "It’s cold outside. I’d rather ___ to the recording at home.",
+          "options": [
+            "listen",
+            "listening",
+            "to listen",
+            "listened"
+          ],
+          "explain": "Would rather sonrası yalın fiil gelir.",
+          "type": "Boşluk doldurma"
+        },
+        {
+          "prompt": "A: What kind of music do you usually listen to? B: ___.",
+          "options": [
+            "Mostly folk and jazz",
+            "On Sunday evenings",
+            "For about an hour",
+            "At the sports centre"
+          ],
+          "explain": "What kind bir tür sorar. Folk ve jazz müzik türleridir.",
+          "type": "Diyalog"
+        },
+        {
+          "prompt": "A: ___ B: I play the violin.",
+          "options": [
+            "Which instrument do you play?",
+            "How often do you practise?",
+            "Why do you like the concert?",
+            "Where did you buy the tickets?"
+          ],
+          "explain": "The violin bir enstrümandır. Which instrument ile sorulur.",
+          "type": "Diyalog"
+        },
+        {
+          "prompt": "A: Instrumental music is more relaxing. B: ___. Quiet piano pieces always calm me down.",
+          "options": [
+            "I agree with you",
+            "I don’t think so",
+            "I can’t listen to any instruments",
+            "I never listen to quiet music"
+          ],
+          "explain": "İkinci konuşmacının son cümlesi ilk görüşünü destekliyor. I agree with you uygun olur.",
+          "type": "Diyalog"
+        },
+        {
+          "prompt": "Which statement correctly reports the results?",
+          "options": [
+            "Half of the students chose jazz.",
+            "Folk was the most popular genre.",
+            "Only one student chose pop.",
+            "More students chose pop than jazz."
+          ],
+          "explain": "6/12 tam yarıdır. Diğer seçenekler sayılara uymaz.",
+          "type": "Anket yorumu",
+          "passage": "Twelve students chose one genre each. Six chose jazz, four chose pop and two chose folk."
+        },
+        {
+          "prompt": "Lily loves the song’s story and always reads its ___ before singing along.",
+          "options": [
+            "lyrics",
+            "instruments",
+            "volume",
+            "tickets"
+          ],
+          "explain": "Şarkıdaki sözcükler ve metin anlamında lyrics kullanılır.",
+          "type": "Kelime"
+        },
+        {
+          "prompt": "A: How often do you listen to live music? B: ___.",
+          "options": [
+            "Once a month",
+            "At the school hall",
+            "For ninety minutes",
+            "Because it’s exciting"
+          ],
+          "explain": "Once a month sıklık bildirir. How often sıklığı sorar.",
+          "type": "Diyalog"
+        },
+        {
+          "prompt": "Which playlist would Ada probably choose for studying?",
+          "options": [
+            "Quiet instrumental tracks",
+            "Loud songs with fast lyrics",
+            "Live drum solos at high volume",
+            "Spoken interviews with musicians"
+          ],
+          "explain": "Ada ders çalışırken melodiyi seviyor ama sözcüklerle dikkati dağılıyor. Sessiz enstrümantal parçalar iki koşulu sağlar.",
+          "type": "Paragraf",
+          "passage": "Ada enjoys songs with words on the bus. While studying, she loses focus if she can hear people singing. She likes gentle melodies in the background."
+        }
+      ]
+    },
+    {
+      "title": "Friendship — Kişilik ve görünüş",
+      "page": 22,
+      "summary": "Arkadaşların kişiliğini, dış görünüşünü ve ilgi alanlarını ayırt et. Bir nitelikten söz ederken davranışla gerekçelendir.",
+      "sections": [
+        {
+          "title": "Üç look/like sorusu",
+          "text": "What is she like? kişiliği sorar. She is patient and funny. What does she look like? dış görünüşü sorar. She has short hair. What does she like? zevki ve ilgiyi sorar. She likes swimming. Bu üç soru benzer görünse de cevabın türü ayrıdır."
+        },
+        {
+          "title": "Davranıştan sıfat çıkar",
+          "text": "Honest doğruyu söyleyen, trustworthy güvenilir, loyal sadık, supportive destekleyici, generous cömert, easy-going rahat ve uyumlu, thoughtful düşünceli, stubborn inatçı anlamındadır. A friend who keeps a secret güvenilir, bu niteliği yansıtan davranış da keep a secret ifadesidir. Tall, slim, curly hair ve beard görünüş anlatır."
+        },
+        {
+          "title": "Paragraf ve görsel yorumlama",
+          "text": "Görüş paragrafında önce bir özellik seç, sonra gerekçe ve örnek ver. A good friend should be reliable because... diye başla. Tablo sorusunda kişinin satırıyla özelliğin sütununu çaprazla. İlgisiz cümle sorusunda cümlenin ana konuyu, örneğin arkadaşın karakterini, destekleyip desteklemediğini kontrol et. Sözlükte loyalty gibi sözcüklerin hece vurgusuna bak."
+        }
+      ],
+      "cards": [
+        {
+          "front": "What is he like?",
+          "back": "Nasıl biri? Kişiliğini sorar."
+        },
+        {
+          "front": "What does he look like?",
+          "back": "Dış görünüşü nasıl?"
+        },
+        {
+          "front": "What does he like?",
+          "back": "Nelerden hoşlanır?"
+        },
+        {
+          "front": "trustworthy / loyal",
+          "back": "Güvenilir / sadık."
+        },
+        {
+          "front": "supportive / thoughtful",
+          "back": "Destekleyici / düşünceli."
+        },
+        {
+          "front": "stubborn / easy-going",
+          "back": "İnatçı / rahat ve uyumlu."
+        },
+        {
+          "front": "curly hair / beard",
+          "back": "Kıvırcık saç / sakal."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "A: ___ B: She is patient and always encourages her friends.",
+          "options": [
+            "What is Selin like?",
+            "What does Selin look like?",
+            "What does Selin like eating?",
+            "When will Selin arrive?"
+          ],
+          "explain": "Patient ve encourages bir kişinin karakterini ve davranışını anlatır.",
+          "type": "Diyalog"
+        },
+        {
+          "prompt": "A: What does your cousin look like? B: ___.",
+          "options": [
+            "He is tall and has wavy hair.",
+            "He is honest and helpful.",
+            "He likes playing chess.",
+            "He is interested in foreign languages."
+          ],
+          "explain": "Soru görünüşü sorar. Tall ve wavy hair fiziksel betimlemedir.",
+          "type": "Diyalog"
+        },
+        {
+          "prompt": "Mert always keeps private information to himself. That makes him ___.",
+          "options": [
+            "trustworthy",
+            "jealous",
+            "talkative",
+            "careless"
+          ],
+          "explain": "Sırları saklayan ve kendisine güvenilebilen kişi trustworthy olarak tanımlanır.",
+          "type": "Kelime"
+        },
+        {
+          "prompt": "Anita always tells the truth, even when it is difficult. She is ___.",
+          "options": [
+            "honest",
+            "forgetful",
+            "shy",
+            "stubborn"
+          ],
+          "explain": "Tells the truth ifadesi dürüstlüğü gösterir.",
+          "type": "Kelime"
+        },
+        {
+          "prompt": "Which behaviour best shows that a friend is supportive?",
+          "options": [
+            "She helps you practise when you doubt your skills.",
+            "She hides your notes before a test.",
+            "She laughs at your plans in public.",
+            "She leaves when you ask for advice."
+          ],
+          "explain": "Kendi becerilerinden şüphe edene pratik yapması için yardımcı olmak destekleyici davranıştır.",
+          "type": "Anlam"
+        },
+        {
+          "prompt": "Which sentence does not belong in this description of Hakan as a friend?",
+          "options": [
+            "IV",
+            "I",
+            "II",
+            "III"
+          ],
+          "explain": "I–III Hakan’ın arkadaşlarına karşı davranışını anlatır. IV kütüphane hakkında bilgi verir.",
+          "type": "Paragraf",
+          "passage": "I. Hakan keeps his promises. II. He listens when his friends have a problem. III. He also offers practical help. IV. The new library was built downtown in 2016."
+        },
+        {
+          "prompt": "Who values honesty and lives near the school?",
+          "options": [
+            "Arda",
+            "Işıl",
+            "Deniz",
+            "None of these students"
+          ],
+          "explain": "Arda her iki ölçütü de sağlar. Işıl uzakta yaşar, Deniz farklı bir değeri öne çıkarır.",
+          "type": "Anket yorumu",
+          "passage": "Arda lives near the school and values honesty most. Işıl values honesty most but lives far away. Deniz lives near the school and values generosity most."
+        },
+        {
+          "prompt": "A: ___ B: He enjoys chess and cycling.",
+          "options": [
+            "What does your friend like?",
+            "What does your friend look like?",
+            "What is your friend like?",
+            "Who are your friend’s classmates?"
+          ],
+          "explain": "Chess ve cycling ilgi alanıdır ve What does he like? ile eşleşir.",
+          "type": "Diyalog"
+        },
+        {
+          "prompt": "Which sentence gives a reason for calling Elif generous?",
+          "options": [
+            "She shares her lunch when someone forgets theirs.",
+            "She has dark hair and brown eyes.",
+            "She visits school every weekday.",
+            "She is the youngest member of the club."
+          ],
+          "explain": "Generous cömert demektir. Yemeğini paylaşması sıfatı destekler.",
+          "type": "Anlam"
+        }
+      ]
+    },
+    {
+      "title": "Human Rights — İnsan hakları",
+      "page": 36,
+      "summary": "Hakları karşılaştıkları engeller ve somut çözümlerle eşleştir. Öneri ve görüş bildirirken fiil biçimini doğru seç.",
+      "sections": [
+        {
+          "title": "Temel haklar ve erişim",
+          "text": "Right to education eğitim hakkı, right to shelter barınma, right to a fair trial adil yargılanma, freedom of expression ifade özgürlüğü. Equality eşitlik, discrimination ayrımcılık, disadvantaged dezavantajlı, accessible erişilebilir demektir. Bir okulun girişine rampa eklemek fiziksel erişimi artırır. Bir kampanya bir soruna dikkat çekebilir ve destek toplayabilir."
+        },
+        {
+          "title": "Öneri ve yanıt",
+          "text": "Why don’t we + yalın fiil, Shall we + yalın fiil, Let’s + yalın fiil, How about + V-ing ile öneri yapılır. How about starting a campaign? önerisine That sounds like a good idea veya I’d love to, but… gibi tepkiler verilir. Schools should provide accessible entrances cümlesi bir iyileştirme önerir."
+        },
+        {
+          "title": "Paragraf, sav ve slogan",
+          "text": "Metinde problemi, hak türünü ve çözümü ayrı işaretle. Raise awareness farkındalığı artırmak, raise funds para veya fon toplamak demektir. Sav yazısında bir sorun seç, öneriyi because ile gerekçelendir ve neyi değiştireceğini belirt. Slogan kısa ve açıklayıcı olabilir. Every learner deserves access."
+        }
+      ],
+      "cards": [
+        {
+          "front": "right to shelter / right to education",
+          "back": "Barınma hakkı / eğitim hakkı."
+        },
+        {
+          "front": "equality / discrimination",
+          "back": "Eşitlik / ayrımcılık."
+        },
+        {
+          "front": "accessible / disadvantaged",
+          "back": "Erişilebilir / dezavantajlı."
+        },
+        {
+          "front": "raise awareness / raise funds",
+          "back": "Farkındalık artırmak / fon toplamak."
+        },
+        {
+          "front": "Why don’t we + ?",
+          "back": "Yalın fiil. Why don’t we help?"
+        },
+        {
+          "front": "How about + ?",
+          "back": "İsim veya V-ing. How about helping?"
+        },
+        {
+          "front": "I’d love to, but...",
+          "back": "Çok isterdim ama… Nazikçe reddetmeye yarar."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "A: Some people cannot enter the library. ___ ask the council to install a ramp? B: That’s a good idea.",
+          "options": [
+            "Why don’t we",
+            "How about",
+            "What did we",
+            "Would we mind"
+          ],
+          "explain": "Ask yalın fiildir. Why don’t we ask…? karşılık bekleyen bir öneridir.",
+          "type": "Diyalog"
+        },
+        {
+          "prompt": "How about ___ books for the new reading centre?",
+          "options": [
+            "collecting",
+            "collect",
+            "to collect",
+            "collected"
+          ],
+          "explain": "How about sonrasında fiilin -ing biçimi kullanılır. Collecting uygundur.",
+          "type": "Boşluk doldurma"
+        },
+        {
+          "prompt": "Some families do not have a safe place to live. Which right is most directly affected?",
+          "options": [
+            "The right to shelter",
+            "The right to vote",
+            "Freedom of expression",
+            "The right to a fair trial"
+          ],
+          "explain": "Safe place to live güvenli barınmayla ilgilidir.",
+          "type": "Kelime"
+        },
+        {
+          "prompt": "The campaign aims to ___ awareness of barriers that wheelchair users face.",
+          "options": [
+            "raise",
+            "lend",
+            "borrow",
+            "spend"
+          ],
+          "explain": "Raise awareness kalıp olarak farkındalığı artırmak anlamına gelir.",
+          "type": "Kelime"
+        },
+        {
+          "prompt": "Which solution did the school try?",
+          "options": [
+            "Providing free transport",
+            "Reducing the number of lessons",
+            "Asking families to move",
+            "Charging a higher school fee"
+          ],
+          "explain": "Son cümle ailelere ücretsiz otobüs sağlandığını belirtir.",
+          "type": "Paragraf",
+          "passage": "Children in a remote village were missing lessons because the journey was expensive. The school arranged a free bus to bring them to class."
+        },
+        {
+          "prompt": "Which slogan supports equal access to education?",
+          "options": [
+            "Learning is for everyone.",
+            "Books belong to one group.",
+            "Keep the school gates closed.",
+            "Only the rich should study."
+          ],
+          "explain": "Eşit eğitim hakkı öğrenimin herkes için erişilebilir olmasını savunur.",
+          "type": "Anlam"
+        },
+        {
+          "prompt": "A: Shall we join the awareness event? B: ___. I’ve already finished my work for today.",
+          "options": [
+            "Sure, I’d love to",
+            "I can’t because I have work to finish",
+            "No, I’m busy all day",
+            "I’m sorry, I have another meeting then"
+          ],
+          "explain": "B’nin işi bitmiştir ve başka bir engel söylemez. Sure, I’d love to öneriyi kabul eder.",
+          "type": "Diyalog"
+        },
+        {
+          "prompt": "Applications are rejected solely because of an applicant’s background. This is an example of ___.",
+          "options": [
+            "discrimination",
+            "cooperation",
+            "volunteering",
+            "accessibility"
+          ],
+          "explain": "Kişinin geçmişi nedeniyle eşit muamele görmemesi ayrımcılıktır.",
+          "type": "Kelime"
+        },
+        {
+          "prompt": "Which sentence proposes a practical solution for people with limited mobility?",
+          "options": [
+            "We should provide step-free access to public buildings.",
+            "Many public buildings have several floors.",
+            "Some residents arrived at nine o’clock.",
+            "I read a report about a new building."
+          ],
+          "explain": "Should provide açık bir öneri sunar. Step-free access basamaksız giriş ve ulaşımı ifade eder.",
+          "type": "İletişim amacı"
+        }
+      ]
+    },
+    {
+      "title": "Coming Soon — Gelecek ve sanal dünya",
+      "page": 50,
+      "summary": "Tahminleri, olasılıkları ve önceden yapılmış planları ayırt et. Sanal gerçeklik, geleceğin teknolojileri ve dijital güvenlik söz varlığını öğren.",
+      "sections": [
+        {
+          "title": "Will, be going to, might",
+          "text": "I think robots will help at home görüşe dayalı bir tahmindir. I’m going to visit the exhibition. I’ve booked a ticket önceden yapılmış planı anlatır. Look at those clouds. It’s going to rain gözle görülen kanıta dayanır. We might play in virtual rooms olasılık, won’t olumsuz beklenti veya karar bildirir."
+        },
+        {
+          "title": "Dijital dünya ve akış",
+          "text": "Virtual reality kullanıcının etkileştiği sanal ortam, headset başa takılan cihaz, avatar kullanıcının dijital temsili demektir. Password parola, identity theft kişinin bilgilerini kendi çıkarı için onun kimliğine bürünerek kullanmak, cyberbullying dijital ortamda zorbalık anlamındadır. Oyun adımlarında first, next, after that ve finally sırayı gösterir."
+        },
+        {
+          "title": "Tartışma, anlatım ve kısaltmalar",
+          "text": "I think, In my view ve I’m not sure ile görüşün kesinliğini belirt. Bir gelecek betimlemesinde çözülmesini beklediğin sorunu ve çözümün insanlara etkisini yaz. I’ll ve won’t kısaltmalarını ve gonna biçiminin hızlı konuşmada going to olarak duyulabildiğini tanı."
+        }
+      ],
+      "cards": [
+        {
+          "front": "will / won’t",
+          "back": "Gelecek beklentisi veya karar / olumsuz biçimi."
+        },
+        {
+          "front": "be going to",
+          "back": "Önceden belirlenmiş niyet veya güçlü mevcut işarete dayalı tahmin."
+        },
+        {
+          "front": "might / might not",
+          "back": "Olabilir / olmayabilir. Belirsiz olasılık."
+        },
+        {
+          "front": "headset / avatar",
+          "back": "Başa takılan cihaz / dijital temsil."
+        },
+        {
+          "front": "identity theft",
+          "back": "Başkası gibi davranmak için onun kişisel bilgilerinin kullanılması."
+        },
+        {
+          "front": "cyberbullying",
+          "back": "Dijital ortamda zorbalık."
+        },
+        {
+          "front": "first / after that / finally",
+          "back": "İlk önce / bundan sonra / en sonunda."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "I’ve already registered for tomorrow’s event. I ___ test a virtual reality headset there.",
+          "options": [
+            "am going to",
+            "might to",
+            "going",
+            "would rather to"
+          ],
+          "explain": "Already registered önceden yapılmış bir planı gösterir. I am going to test doğru biçimdir.",
+          "type": "Boşluk doldurma"
+        },
+        {
+          "prompt": "We are not sure whether the online lesson will be ready. We ___ use it tomorrow.",
+          "options": [
+            "might",
+            "must to",
+            "will to",
+            "am going to"
+          ],
+          "explain": "Not sure belirsizliği gösterir. Might yalın fiille kullanılır.",
+          "type": "Boşluk doldurma"
+        },
+        {
+          "prompt": "I believe homes ___ use less electricity in the future.",
+          "options": [
+            "will",
+            "are",
+            "did",
+            "used"
+          ],
+          "explain": "I believe ve in the future birlikte bir tahmin kurar. Will + use uygundur.",
+          "type": "Boşluk doldurma"
+        },
+        {
+          "prompt": "Look at that loose cable! The lamp ___ fall.",
+          "options": [
+            "is going to",
+            "might to",
+            "can to",
+            "has been"
+          ],
+          "explain": "Mevcut belirtiye dayalı tahminde is going to fall doğal ve doğru yapıdır.",
+          "type": "Boşluk doldurma"
+        },
+        {
+          "prompt": "Someone used Ali’s details to pretend to be Ali while opening an account. This is ___.",
+          "options": [
+            "identity theft",
+            "virtual reality",
+            "online learning",
+            "face recognition"
+          ],
+          "explain": "Kişisel bilgileri alıp kişinin kimliğine bürünmek identity theft olarak adlandırılır.",
+          "type": "Kelime"
+        },
+        {
+          "prompt": "In the game, the character representing you is your ___.",
+          "options": [
+            "avatar",
+            "password",
+            "screen",
+            "headset"
+          ],
+          "explain": "Avatar, kullanıcının dijital temsilidir. Headset cihaz, password parola anlamındadır.",
+          "type": "Kelime"
+        },
+        {
+          "prompt": "What must players do before selecting a route?",
+          "options": [
+            "Create a character",
+            "Reach the mountain shelter",
+            "Share the final score",
+            "Restart the game"
+          ],
+          "explain": "Create a character ilk adımdır, select a route ardından gelir.",
+          "type": "Paragraf",
+          "passage": "First, players create a character. Next, they select a route. Finally, they reach a mountain shelter and receive their score."
+        },
+        {
+          "prompt": "A: ___ B: I think they will use virtual classrooms more often.",
+          "options": [
+            "How will students study in the future?",
+            "Where did students travel last week?",
+            "What equipment did the students buy?",
+            "When does today’s class end?"
+          ],
+          "explain": "Will ve virtual classrooms gelecekteki öğrenme biçimine yönelik tahmindir.",
+          "type": "Diyalog"
+        },
+        {
+          "prompt": "Which sentence expresses a negative possibility about the future?",
+          "options": [
+            "The robot might not finish the task today.",
+            "The robot finished the task yesterday.",
+            "The robot does not finish this task every day.",
+            "The robot must finish the task today."
+          ],
+          "explain": "Might not gerçekleşmeme olasılığını anlatır. Must bir gereklilik bildirir.",
+          "type": "Anlam"
+        }
+      ]
+    },
+    {
+      "title": "Psychology — Duygular ve öneriler",
+      "page": 64,
+      "summary": "Ruh hâlini, sebebini, öneriyi ve konuşanın tonunu bağlama göre ayırt et. Betimleme ve duyguları açıklamada because gibi işaretleri kullan.",
+      "sections": [
+        {
+          "title": "Duygu sözcükleri",
+          "text": "Nervous gergin, frightened korkmuş, exhausted tükenmiş derecede yorgun, homesick memleketini veya evini özleyen, lonely yalnız hisseden, relieved rahatlamış, grateful minnettar, embarrassed mahcup anlamındadır. Bored kişiyi, boring kişiyi sıkan durumu niteler. I’m bored because the film is boring."
+        },
+        {
+          "title": "Ruh hâlini sorma ve karşılık verme",
+          "text": "How are you feeling? bir duygu, Why are you nervous? bir neden, What’s wrong? bir sorun açıklaması ister. Why don’t you take a short walk? yapıcı bir öneridir. You could talk to someone you trust kalıbında could ardından yalın fiil gelir. Bir diyalogda önerinin tarif edilen sorunla uyumunu kontrol et."
+        },
+        {
+          "title": "Bağlam, ton ve yaratıcı yazı",
+          "text": "Vurgulu sözcüğe ve son sesin yönüne dikkat et. Sıralamada bir sona yaklaşırken ton değişebilir. Bir resim veya şiirle ilgili yorumunda yalnızca duyguyu adlandırma. Boş bank, sessiz sokak, açık pencere gibi ayrıntılardan hangisinin o duyguyu desteklediğini de söyle."
+        }
+      ],
+      "cards": [
+        {
+          "front": "homesick / lonely",
+          "back": "Evini veya memleketini özleyen / yalnız hisseden."
+        },
+        {
+          "front": "nervous / frightened",
+          "back": "Gergin / korkmuş."
+        },
+        {
+          "front": "exhausted / relieved",
+          "back": "Bitkin / rahatlamış."
+        },
+        {
+          "front": "grateful / embarrassed",
+          "back": "Minnettar / mahcup."
+        },
+        {
+          "front": "bored / boring",
+          "back": "Sıkılmış / sıkıcı."
+        },
+        {
+          "front": "What’s wrong?",
+          "back": "Sorun ne? Ne oldu?"
+        },
+        {
+          "front": "Why don’t you take a break?",
+          "back": "Neden ara vermiyorsun? Öneri ifadesi."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "After moving abroad, Can misses his family and the town where he grew up. He feels ___.",
+          "options": [
+            "homesick",
+            "relieved",
+            "amused",
+            "proud"
+          ],
+          "explain": "Aileyi ve memleketi özlemek homesick duygu sözcüğüne uyar.",
+          "type": "Kelime"
+        },
+        {
+          "prompt": "Sara has a job interview in ten minutes and cannot stop checking the time. She feels ___.",
+          "options": [
+            "nervous",
+            "grateful",
+            "bored",
+            "relieved"
+          ],
+          "explain": "Yaklaşan görüşme ve saati tekrar tekrar kontrol etmesi gerginliğine işaret eder.",
+          "type": "Kelime"
+        },
+        {
+          "prompt": "The lecture was so ___ that I felt ___ before it ended.",
+          "options": [
+            "boring – bored",
+            "bored – boring",
+            "bored – bored",
+            "boring – boring"
+          ],
+          "explain": "Ders sıkıcı olduğu için boring, o dersten etkilenen kişi sıkılmış olduğu için bored kullanılır.",
+          "type": "Boşluk doldurma"
+        },
+        {
+          "prompt": "A: I’m exhausted after a long day. B: Why don’t you ___?",
+          "options": [
+            "take a short rest",
+            "starting another task now",
+            "to skip your break",
+            "worked all night"
+          ],
+          "explain": "Öneride yalın fiil gelir ve kısa dinlenme, tükenmişlik hissine uygun yanıttır.",
+          "type": "Diyalog"
+        },
+        {
+          "prompt": "A: ___ B: Because I’ve never spoken in front of the whole school.",
+          "options": [
+            "Why are you feeling nervous?",
+            "What did you buy after school?",
+            "How long was the meeting?",
+            "Where is the school hall?"
+          ],
+          "explain": "Because neden bildirir. Sahne önünde ilk deneyim gerginliğe gerekçe olur.",
+          "type": "Diyalog"
+        },
+        {
+          "prompt": "How did Noah feel once the document was found?",
+          "options": [
+            "Relieved",
+            "Jealous",
+            "Embarrassed",
+            "Bored"
+          ],
+          "explain": "Noah belgeyi bulunca gülümsüyor ve endişelenmeyi bırakıyor. Relieved, rahatlamış demektir.",
+          "type": "Paragraf",
+          "passage": "Noah needed a document for his application. He worried when it was missing. After his sister found it in a folder, he smiled and stopped worrying."
+        },
+        {
+          "prompt": "I’m ___ for your help. I could not have carried those boxes alone.",
+          "options": [
+            "grateful",
+            "frightened",
+            "indifferent",
+            "homesick"
+          ],
+          "explain": "Yardımı takdir etmek grateful for your help kalıbıyla ifade edilir.",
+          "type": "Kelime"
+        },
+        {
+          "prompt": "Which detail most directly suggests loneliness in the description?",
+          "options": [
+            "There is nobody to share the table.",
+            "The window is open.",
+            "The street lamps are yellow.",
+            "It is almost eight."
+          ],
+          "explain": "Birlikte oturacak kimsenin olmaması yalnızlığı doğrudan destekler.",
+          "type": "Paragraf",
+          "passage": "The street lamps are yellow. My window is open and it is almost eight. There is nobody to share the table with me tonight."
+        },
+        {
+          "prompt": "A: I’m embarrassed because I called my new teacher by the wrong name. B: ___.",
+          "options": [
+            "You could explain that it was an honest mistake.",
+            "Why don’t you buy some concert tickets?",
+            "You can leave the books outside overnight.",
+            "That’s great news for your team."
+          ],
+          "explain": "Küçük bir yanlışın açıklanmasını önermek konuya uygun ve destekleyicidir.",
+          "type": "Diyalog"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Sınav Defteri · AÖL",
+  "short_name": "Sınav Defteri",
+  "lang": "tr",
+  "description": "AÖL 2026–2027 1. dönem çalışma alanı",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#15142e",
+  "background_color": "#f6f7fc",
+  "icons": [{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"}]
+}

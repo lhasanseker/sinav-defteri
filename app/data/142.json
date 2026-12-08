@@ -1,0 +1,719 @@
+{
+  "scope": "12. sınıf T.C. İnkılap Tarihi ve Atatürkçülük kitabı, 5–8. üniteler (basılı 172–275. sayfalar).",
+  "book": "http://aokul.gov.tr/Kitaplar/Kitaplar/2/18/78/inkilap_tarihi_1_2.pdf",
+  "method": [
+    "Birinci turda II. Dünya Savaşı için neden, dönüm noktası, Türkiye’nin önlemi ve sonuç başlıklarında dört kutu doldur.",
+    "1946–1950 seçim usulleri, Doğu–Batı blok örgütleri ve Kıbrıs kronolojisini birer kart grubuna dönüştür.",
+    "Son turda 1990 sonrası kurumları etkinlikleriyle eşleştir. 1961 ve 1982 anayasalarını, 1991 ve 2003 Körfez savaşlarını ayrı sütunlarda karşılaştır."
+  ],
+  "units": [
+    {
+      "title": "II. Dünya Savaşı sürecinde Türkiye ve dünya",
+      "page": 172,
+      "summary": "Versailles düzenine tepki, 1929 krizi ve yayılmacılık II. Dünya Savaşı’nın zeminini hazırladı. Türkiye savaşın büyük bölümünde çatışmaya girmeden güvenliğini korumaya çalıştı. Savaş ekonomisi üretimi ve gündelik hayatı etkiledi.",
+      "sections": [
+        {
+          "title": "Savaşın nedenleri ve tarafları",
+          "text": "Almanya Versailles’ın sınırlarını, İtalya ve Japonya güç dağılımını değiştirmek istiyordu. Bu tutuma revizyonizm denir. Almanya, İtalya ve Japonya Mihver Devletlerdi. İngiltere ve Fransa ile birlikte daha sonra ABD ve SSCB Müttefiklerin başlıca devletleriydi. Almanya’nın 1 Eylül 1939’da Polonya’ya saldırması ve İngiltere ile Fransa’nın savaş ilanları Avrupa’daki savaşı başlattı."
+        },
+        {
+          "title": "Dönüm noktaları",
+          "text": "Almanya 1941’de Barbarossa Harekâtı ile SSCB’ye saldırdı. Japonya’nın Pearl Harbor’a saldırısı ABD’nin savaşa girmesini hızlandırdı. Stalingrad’daki Alman yenilgisi doğu cephesinde Sovyet üstünlüğüne giden yolu açtı. 1944 Normandiya Çıkarması Müttefiklere Batı Avrupa’ya geniş bir giriş sağladı. Almanya 1945 Mayıs’ta, Hiroşima ve Nagazaki’ye atom bombaları atıldıktan sonra Japonya Eylül’de resmen teslim oldu. Yalta ve Potsdam konferanslarında savaş sonrası Avrupa ve Almanya tartışıldı."
+        },
+        {
+          "title": "Türkiye’nin denge politikası",
+          "text": "İsmet İnönü yönetimindeki Türkiye, askerî ve ekonomik hazırlıkları ile toprak güvenliğini gözetti. 1939’da İngiltere ve Fransa ile bir ittifak, 1941’de Almanya ile bir dostluk antlaşması yaptı. Adana ve Kahire görüşmelerinde Türkiye’ye savaşa katılma yönünde baskı yapıldı. Türkiye 1945 Şubat’ında Almanya ve Japonya’ya savaş ilan etti. Bu ilan, BM’nin kuruluş aşamasında yer alma süreciyle bağlantılıydı. Düzenli Türk birlikleri cephede savaşmadı."
+        },
+        {
+          "title": "Türkiye’de ekonomi ve toplum",
+          "text": "Seferberlik üretici emeği azalttı ve bütçe kaynaklarını savunmaya yöneltti. Artan fiyatlar ve kıtlık toplumda geçim sıkıntısı yarattı. Karne az bulunan temel gıdaları paylaştırmak için, Millî Korunma Kanunu üretim ve fiyatlara müdahale için kullanıldı. Bir defalık Varlık Vergisi savaş döneminin servet ve maliye politikasıydı; uygulaması özellikle gayrimüslimleri ağır biçimde etkiledi. Toprak Mahsulleri Vergisi tarımsal ürünleri hedefledi. Köy Enstitüleri savaş yıllarında köy okullarına öğretmen yetiştirmek üzere kuruldu."
+        },
+        {
+          "title": "Barış ve savaş sonrası düzen",
+          "text": "Atlantik Bildirisi uluslararası iş birliği, güvenlik ve halkların kendi geleceklerini belirlemesi gibi hedefler koydu. 1942 Birleşmiş Milletler Bildirisi savaş içindeki ortak taahhüttür. BM Şartı 1945’te San Francisco’da imzalandı ve teşkilat aynı yıl yürürlüğe giren şartla kuruldu. Savaş yıkım, göç ve kitlesel can kaybı getirdi. Bretton Woods görüşmeleri savaş sonrası ekonomik iş birliği için IMF ve Dünya Bankasının kurulmasına zemin hazırladı. Nazi rejimi ve iş birlikçileri tarafından Holokost’ta milyonlarca Yahudi ve başka gruplardan insanlar öldürüldü. ABD ve SSCB’nin güçlenmesi iki kutuplu düzene, sömürgelerin zayıflaması bağımsızlık hareketlerine zemin hazırladı."
+        }
+      ],
+      "cards": [
+        {
+          "front": "Revizyonizm ne demektir?",
+          "back": "Mevcut uluslararası düzeni ve güç dağılımını değiştirmeye dönük tutum."
+        },
+        {
+          "front": "Polonya’nın işgali, Pearl Harbor ve Normandiya ayrı ayrı neyi gösterir?",
+          "back": "Savaşın Avrupa’da başlaması, ABD’nin savaşa girişi ve Batı Avrupa’da Müttefik cephesinin açılması."
+        },
+        {
+          "front": "Stalingrad hangi cephenin dönüm noktasıdır?",
+          "back": "Almanya ile SSCB arasındaki Doğu Cephesi’nin."
+        },
+        {
+          "front": "Türkiye’nin 1945 savaş ilanının diplomatik amacı neydi?",
+          "back": "Savaş sonrası uluslararası sistemde ve BM’nin kuruluşunda yer almak."
+        },
+        {
+          "front": "Karne ile Varlık Vergisi hangi farklı amaçlara dayanır?",
+          "back": "Karne gıda dağıtımını düzenledi. Varlık Vergisi servet üzerinden tek seferlik gelir sağlamaya çalıştı."
+        },
+        {
+          "front": "1942 BM Bildirisi ile 1945 BM Şartı nasıl ayrılır?",
+          "back": "İlki savaş zamanı taahhüdü, ikincisi BM teşkilatının kurucu metnidir."
+        }
+      ],
+      "questions": [
+        {
+          "type": "Kavram",
+          "prompt": "Bir iktidar, mevcut antlaşmalarla belirlenmiş sınırları ve güç dengesini yeniden şekillendirmek istiyor. Bu yaklaşım hangi terime uyar?",
+          "options": [
+            "Revizyonist",
+            "Bağlantısız",
+            "Federal",
+            "Statükocu"
+          ],
+          "explain": "Revizyonist siyaset mevcut uluslararası düzeni kendi lehine değiştirmeyi amaçlar."
+        },
+        {
+          "type": "Kronoloji",
+          "prompt": "Almanya’nın saldırısıyla İngiltere ve Fransa’nın Eylül 1939’da savaş ilan ettiği ülke hangisidir?",
+          "options": [
+            "Polonya",
+            "Norveç",
+            "Yunanistan",
+            "SSCB"
+          ],
+          "explain": "1 Eylül 1939’daki Polonya işgali Avrupa’da savaşın başlamasına yol açtı."
+        },
+        {
+          "type": "Neden-sonuç",
+          "prompt": "Japonya’nın Pasifik’teki bir ABD üssüne saldırmasının doğrudan uluslararası sonucu nedir?",
+          "options": [
+            "ABD’nin savaşa girmesi",
+            "SSCB’nin Mihver’e katılması",
+            "Fransa’nın savaştan çekilmesi",
+            "Almanya’nın Polonya’dan geri dönmesi"
+          ],
+          "explain": "Pearl Harbor saldırısı, ABD’nin Aralık 1941’de savaşa katılmasını hızlandırdı."
+        },
+        {
+          "type": "Cephe ve sonuç",
+          "prompt": "Almanya’nın Doğu Cephesi’nde kuvvetli bir Sovyet karşı saldırısıyla büyük yenilgiye uğraması hangi muharebeyle özdeşleşir?",
+          "options": [
+            "Stalingrad",
+            "Normandiya",
+            "Pearl Harbor",
+            "El Alameyn"
+          ],
+          "explain": "Stalingrad Alman ilerleyişinin durması ve SSCB’nin karşı saldırıda üstünlük kazanması bakımından dönüm noktasıdır."
+        },
+        {
+          "type": "Belge yorumlama",
+          "prompt": "Savaş sürerken ABD ve İngiltere’nin yayımladığı bir metin, devletlerin iş birliğini ve halkların kendi geleceklerini belirlemesini savunuyor. Hangi belgedir?",
+          "options": [
+            "Atlantik Bildirisi",
+            "Varşova Paktı",
+            "Montrö Sözleşmesi",
+            "Kars Antlaşması"
+          ],
+          "explain": "Bu ilkeler 1941 Atlantik Bildirisi’nde savaş sonrası barış düzeni için ortaya kondu."
+        },
+        {
+          "type": "Dış politika",
+          "prompt": "Savaş sırasında Türkiye’nin bir tarafta İngiltere ve Fransa ile ittifak, öte tarafta Almanya ile dostluk antlaşması imzalaması neyle açıklanır?",
+          "options": [
+            "Güçler arasında denge kurarak çatışmadan uzak durma hedefiyle",
+            "İki tarafın cephelerine birlikte asker göndermesiyle",
+            "Bağlantısızlar Hareketi’nin kurucu üyesi olmasıyla",
+            "Boğazların yönetimini her iki tarafa devretmesiyle"
+          ],
+          "explain": "Türkiye her iki bloktan baskı görürken toprak bütünlüğünü ve savaşa girmeme politikasını korumaya çalıştı."
+        },
+        {
+          "type": "Neden-sonuç",
+          "prompt": "Ekmek gibi az bulunan ürünlerin hanelere belirli miktarlarla dağıtılmasını sağlayan önlem hangisidir?",
+          "options": [
+            "Karne uygulaması",
+            "Kabotaj uygulaması",
+            "Gümrük birliği",
+            "Marshall yardımı"
+          ],
+          "explain": "Karne, kıt ürünleri belirlenmiş miktar üzerinden paylaştırmaya yarar."
+        },
+        {
+          "type": "Kurum",
+          "prompt": "1940’ta köylere öğretmen yetiştirmek amacıyla hangi kurumlar oluşturuldu?",
+          "options": [
+            "Köy Enstitüleri",
+            "Millet Mektepleri",
+            "Halk Fırkası ocakları",
+            "Türk Tarih Kurumu"
+          ],
+          "explain": "Köy Enstitüleri öğretmen yetiştirmeyi tarım ve mesleki uygulamalarla birleştirdi."
+        },
+        {
+          "type": "Çıkarım",
+          "prompt": "Seferberliğin üretim çağındaki nüfusu silahaltına alması ve savunma harcamalarını artırması hangi tür bir sonuç doğurur?",
+          "options": [
+            "Üretim ve bütçe üzerinde ekonomik baskı",
+            "Uluslararası antlaşmalara katılım zorunluluğu",
+            "Yönetim biçiminin otomatik değişimi",
+            "Köy okullarının yasal olarak özel mülkiyete geçmesi"
+          ],
+          "explain": "İş gücü ve kamu harcamalarındaki değişim üretimi ve sivil ihtiyaçlara ayrılan kaynakları etkiler."
+        },
+        {
+          "type": "Kurum ve sonuç",
+          "prompt": "Savaş sonrası uluslararası barışı sağlamak için 1945’te kurucu şartı kabul edilen kuruluş hangisidir?",
+          "options": [
+            "Birleşmiş Milletler",
+            "Milletler Cemiyeti",
+            "NATO",
+            "Avrupa Ekonomik Topluluğu"
+          ],
+          "explain": "San Francisco’da imzalanan BM Şartı, savaş sonrası Birleşmiş Milletler’in kuruluş belgesidir."
+        },
+        {
+          "type": "Dönem ve kurum",
+          "prompt": "Savaş sonrasında ödemeler sistemi ile yeniden inşa finansmanının uluslararası kurumlarla düzenlenmesi için hangi konferans zemin oluşturdu?",
+          "options": [
+            "Bretton Woods Konferansı",
+            "Paris Barış Konferansı",
+            "Bandung Konferansı",
+            "Helsinki Konferansı"
+          ],
+          "explain": "1944 Bretton Woods görüşmeleri IMF ve Dünya Bankasının temellerini attı."
+        }
+      ]
+    },
+    {
+      "title": "II. Dünya Savaşı sonrasında Türkiye ve dünya",
+      "page": 200,
+      "summary": "Türkiye’de partilerin çoğalması seçim güvencelerinin gelişmesiyle birlikte ilerledi. Sovyet talepleri ve iki kutuplu rekabet, Türkiye’yi Batı kurumlarına yaklaştırdı.",
+      "sections": [
+        {
+          "title": "Çok partili hayat ve seçimler",
+          "text": "1945’te Millî Kalkınma Partisi kuruldu. CHP içinde Dörtlü Takrir’i imzalayan Celal Bayar, Adnan Menderes, Fuat Köprülü ve Refik Koraltan 1946’da Demokrat Partiyi kurdu. 1946 seçimleri çok partili ve tek dereceliydi, açık oy ve gizli sayım uygulandı. 1950’de gizli oy, açık sayım ve yargı güvencesi altında yapılan seçimi Demokrat Parti kazandı. İktidar seçimle değişti, Bayar cumhurbaşkanı ve Menderes başbakan oldu."
+        },
+        {
+          "title": "Soğuk Savaş kurumları",
+          "text": "Truman Doktrini, Sovyet etkisini sınırlamak için Türkiye ve Yunanistan’a yardım programıyla anılır. Marshall Planı, Avrupa ekonomilerini toparlamayı ve Sovyet etkisini sınırlandırmayı amaçladı. NATO Batı’nın müşterek savunma örgütü, Varşova Paktı Doğu Bloku askerî örgütüydü. COMECON Doğu Bloku ekonomik iş birliğidir; Cominform ise komünist partiler arasında eşgüdüm kurdu."
+        },
+        {
+          "title": "Türkiye’nin dış tercihi",
+          "text": "SSCB’nin Boğazlarda üs ve Doğu Anadolu’da toprak talepleri Türkiye’nin güvenlik kaygılarını artırdı. Türkiye Kore Savaşı’na BM kuvvetleri çerçevesinde asker gönderdi ve 1952’de NATO’ya üye oldu. Balkan ve Bağdat paktları da Sovyetlerin çevrelenmesi bağlamında görülen bölgesel girişimlerdir."
+        },
+        {
+          "title": "Demokrat Parti yıllarında toplum ve ekonomi",
+          "text": "Tarım önceliklendirildi, Marshall desteği ve ithal traktörlerle makineleşme hızlandı. Tarım alanı ve verim bazı bölgelerde arttı. Kırsal nüfusun bir kısmı kentlerde iş aradı. Kent nüfusu, iş gücü ve konut ihtiyacı arttı, gecekondulaşma hızlandı. Altyapı ve kara yolu yatırımları öne çıktı. 1950’lerin sonlarında dış ticaret açığı, döviz sıkıntısı ve enflasyon ağırlaştı. 1955’te 6–7 Eylül Olayları’nda özellikle Rumların, ayrıca Ermeni ve Yahudilerin evleri ve iş yerleri saldırıya uğradı. Siyasi gerilim 1960 askerî darbesiyle yeni aşamaya geçti."
+        }
+      ],
+      "cards": [
+        {
+          "front": "Dörtlü Takrir hangi partinin kuruluşuna giden yoldadır?",
+          "back": "Demokrat Parti."
+        },
+        {
+          "front": "1946 ve 1950 seçimlerinde oy-sayım düzeni nasıl ayrılır?",
+          "back": "1946 açık oy gizli sayım, 1950 gizli oy açık sayım ve yargı güvencesi."
+        },
+        {
+          "front": "DP iktidarında cumhurbaşkanı ve başbakan kimdi?",
+          "back": "Celal Bayar ve Adnan Menderes."
+        },
+        {
+          "front": "Truman ve Marshall hedefleri nasıl ayırt edilir?",
+          "back": "Truman, Sovyet baskısına karşı Türkiye ve Yunanistan’a destek. Marshall, Avrupa ekonomisinin toparlanması."
+        },
+        {
+          "front": "NATO, Varşova Paktı ve COMECON neydi?",
+          "back": "Sırasıyla Batı’nın askerî ittifakı, Doğu’nun askerî ittifakı ve Doğu’nun ekonomik iş birliği."
+        },
+        {
+          "front": "Türkiye’nin Kore Savaşı’na asker göndermesinden sonra hangi üyelik geldi?",
+          "back": "1952’de NATO üyeliği."
+        }
+      ],
+      "questions": [
+        {
+          "type": "Seçim usulü",
+          "prompt": "Seçmenin tercihinin saklı kalması ve sayımın gözlemlenebilmesi hangi usulle sağlanır?",
+          "options": [
+            "Gizli oy ve açık sayım",
+            "Açık oy ve gizli sayım",
+            "İki dereceli seçim",
+            "Yalnızca adayların oy kullanması"
+          ],
+          "explain": "1950 seçimlerindeki gizli oy-açık sayım seçmen özgürlüğünü ve sayım şeffaflığını destekledi."
+        },
+        {
+          "type": "Olay ve sonuç",
+          "prompt": "CHP içindeki dört milletvekilinin reform talebinin ardından bu vekillerin oluşturduğu parti hangisidir?",
+          "options": [
+            "Demokrat Parti",
+            "Serbest Cumhuriyet Fırkası",
+            "Terakkiperver Cumhuriyet Fırkası",
+            "Millî Kalkınma Partisi"
+          ],
+          "explain": "Dörtlü Takrir’i veren Bayar, Menderes, Köprülü ve Koraltan DP’yi kurdu."
+        },
+        {
+          "type": "Yorum",
+          "prompt": "Bir tarım bölgesinde traktör sayısı artınca aynı iş daha az emekle yapılmış, köy gençlerinin bir bölümü şehre taşınmıştır. Bu süreç hangi ilişkiyi gösterir?",
+          "options": [
+            "Tarımsal makineleşmenin kırdan kente göçü etkileyebildiğini",
+            "Kentlerden kıra göçün tek sebebinin makineleşme olduğunu",
+            "Traktör kullanımının şehirlerdeki konut ihtiyacını azalttığını",
+            "Kırsal yerleşimlerin tamamında aynı gelir düzeyinin oluştuğunu"
+          ],
+          "explain": "Tarımda iş gücü ihtiyacının azalması bazı işçileri kentte iş aramaya yöneltti."
+        },
+        {
+          "type": "Amaç",
+          "prompt": "Avrupa’daki üretim ve ticareti onarıp ekonomik güçlüklerin Sovyet nüfuzuna dönüşmesini önlemeyi hangi program hedefledi?",
+          "options": [
+            "Marshall Planı",
+            "Varşova Paktı",
+            "Potsdam Konferansı",
+            "Cominform"
+          ],
+          "explain": "Marshall Planı Avrupa’nın ekonomik kalkınmasına yardım etmek ve Batı ile bağını güçlendirmek için düzenlendi."
+        },
+        {
+          "type": "Eşleştirme",
+          "prompt": "Soğuk Savaş’ta Doğu Bloku’nun askerî ittifakı hangi oluşumdur?",
+          "options": [
+            "Varşova Paktı",
+            "NATO",
+            "COMECON",
+            "OECD"
+          ],
+          "explain": "Varşova Paktı askerîdir, COMECON Doğu Bloku’nun ekonomik örgütlenmesidir."
+        },
+        {
+          "type": "Neden-sonuç",
+          "prompt": "Doğu Anadolu’da toprak ve Boğazlarda üs talep eden SSCB’ye karşı Türkiye hangi güvenlik tercihini yaptı?",
+          "options": [
+            "Batı güvenlik sistemine yaklaşmak",
+            "Varşova Paktı’na katılmak",
+            "Almanya ile Mihver ittifakı kurmak",
+            "Boğazları uluslararası komisyona devretmek"
+          ],
+          "explain": "Sovyet talepleri Türkiye’nin ABD ile iş birliği yapma ve NATO üyeliği arama kararında etkili oldu."
+        },
+        {
+          "type": "Kronoloji",
+          "prompt": "Türkiye’nin Kore Savaşı’na asker göndermesinden sonra gerçekleşen üyelik hangisidir?",
+          "options": [
+            "NATO üyeliği",
+            "Milletler Cemiyeti üyeliği",
+            "BM kurucu üyeliği",
+            "Varşova Paktı üyeliği"
+          ],
+          "explain": "Türkiye 1950’de Kore’ye asker gönderdi ve 1952’de NATO’ya üye oldu."
+        },
+        {
+          "type": "Çıkarım",
+          "prompt": "Bir kent arşivinde 1950’lerde çevre mahallelerde ruhsatsız barınakların, nüfusun ve fabrika işçisi sayısının arttığı görülüyor. Bu bilgiler hangi dönüşümle ilişkilidir?",
+          "options": [
+            "Kırdan kente göç ve gecekondulaşma",
+            "Seçimlerin iki dereceli hâle gelmesi",
+            "Boğazların uluslararası yönetime geçmesi",
+            "Tarımsal alanların tamamının terk edilmesi"
+          ],
+          "explain": "Kırsal göçün büyük kentlerde konut talebini hızla artırması gecekondulaşmayı yaygınlaştırdı."
+        },
+        {
+          "type": "Kurum ve amaç",
+          "prompt": "ABD’nin 1947’de Türkiye ve Yunanistan’a askerî ve ekonomik destek sağlaması hangi politika ile ilişkilidir?",
+          "options": [
+            "Truman Doktrini",
+            "Brejnev Doktrini",
+            "Monroe Doktrini",
+            "Briand-Kellogg Paktı"
+          ],
+          "explain": "Truman Doktrini Sovyet baskısıyla karşılaşan Türkiye ve Yunanistan’a yardım verilmesini öngördü."
+        }
+      ]
+    },
+    {
+      "title": "Toplumsal devrim çağında dünya ve Türkiye",
+      "page": 218,
+      "summary": "Soğuk Savaş rekabeti sırasında yumuşama çabaları, Orta Doğu savaşları ve Kıbrıs sorunu birlikte gelişti. Türkiye’de askerî müdahaleler, yeni anayasalar, kentleşme ve ekonomik model değişimleri yaşandı.",
+      "sections": [
+        {
+          "title": "Yumuşama ve bağlantısızlık",
+          "text": "ABD ve SSCB rekabeti Küba Füze Krizi’nde tehlikeli bir aşamaya ulaştı. Doğrudan iletişim ve silahların sınırlandırılması anlaşmaları gerilimi azaltma araçlarıydı. SALT görüşmeleri stratejik silahların sınırlandırılmasıyla, Helsinki Nihai Senedi Avrupa’da güvenlik ve iş birliğiyle ilgilidir. 1955 Bandung Konferansı, bloklara katılmadan iş birliği arayışının öncüsü oldu. Bağlantısızlar Hareketi ilk zirvesini 1961’de Belgrad’da yaptı."
+        },
+        {
+          "title": "Orta Doğu",
+          "text": "1948 İsrail’in kuruluşu sonrasında savaş ve Filistinli mülteciler sorunu büyüdü. 1956 Süveyş Krizi’nin tetikleyicisi Mısır’ın kanalı millîleştirmesiydi. 1967 Altı Gün Savaşı toprak işgallerine yol açtı. 1973 Yom Kippur Savaşı petrol krizini de etkiledi. Camp David görüşmeleri Mısır-İsrail barışının yolunu açtı. İran-Irak anlaşmazlığında Şattülarap su yolu ve Huzistan gibi petrol bölgeleri etkiliydi. 1975 Cezayir Antlaşması sınır sorununu bir süre çözdü, 1980’de başlayan savaş 1988’de sona erdi."
+        },
+        {
+          "title": "Kıbrıs ve Ege",
+          "text": "Enosis, Kıbrıs’ı Yunanistan’a bağlama hedefidir. EOKA bu hedef doğrultusunda silahlı faaliyet yürüttü. Kıbrıslı Türkler arasında Volkan ve Türk Mukavemet Teşkilatı ortaya çıktı. Taksim, adanın Rum ve Türk kesimlerine ayrılmasını savunan tezdi. 1959 Zürih ve Londra antlaşmalarıyla 1960 Kıbrıs Cumhuriyeti’nin zemini oluşturuldu. Türkiye, Yunanistan ve Birleşik Krallık garantördü. 1963 toplumlar arası şiddet ve 1964 Johnson Mektubu sorunları derinleştirdi. Yunan cuntasının desteklediği 1974 darbesinin ardından Türkiye Kıbrıs Barış Harekâtı’nı başlattı. 1975’te Kıbrıs Türk Federe Devleti, 1983’te KKTC ilan edildi. Ege’de kıta sahanlığı deniz tabanı kaynaklarıyla, karasuları ise kıyıdan itibaren uzanan deniz alanıyla ilgilidir. Mavi Vatan kavramı Türkiye’nin çevre denizlerindeki deniz yetki alanları ve deniz hakları yaklaşımıyla ilgilidir. Adaların statüsü ve Batı Trakya Türklerinin hakları diğer dış politika başlıklarıdır. ASALA 1970’ler ve 1980’lerde Türk diplomatlarına yönelik saldırılarla gündeme geldi."
+        },
+        {
+          "title": "Müdahaleler, anayasalar ve ekonomi",
+          "text": "27 Mayıs 1960 darbesini 1961 Anayasası izledi. Anayasa Mahkemesi ve Cumhuriyet Senatosu 1961 Anayasası ile oluşturuldu. Devlet Planlama Teşkilatının anayasal konumu ve TRT’nin kurumsal gelişimi bu dönemle ilişkilidir. 12 Mart 1971 bir muhtıradır. 12 Eylül 1980 askerî müdahalesini 1982 Anayasası izledi. 1982 düzeni tek meclise döndü, yürütmeyi güçlendirdi ve YÖK’e anayasal statü tanıdı. 1960’larda planlı kalkınma ve ithal ikameci sanayileşme öne çıktı. 24 Ocak 1980 kararları dışa açılma ve ihracat yönelimini başlattı, 1980’lerde Turgut Özal döneminde bu yönelim sürdü. Almanya’ya işçi göçü, kentleşme, aile yapısı, sinema ve müzikteki değişimler dönemin toplumsal yüzünü oluşturdu."
+        }
+      ],
+      "cards": [
+        {
+          "front": "Bandung’un temel düşüncesi neydi?",
+          "back": "ABD ve SSCB blokları dışında bağımsız tutum ve dayanışma geliştirmek."
+        },
+        {
+          "front": "SALT ile Helsinki nasıl ayırt edilir?",
+          "back": "SALT stratejik silahları sınırlandırma, Helsinki Avrupa güvenliği ve iş birliği."
+        },
+        {
+          "front": "Enosis ne demektir?",
+          "back": "Kıbrıs’ı Yunanistan’a bağlama hedefi."
+        },
+        {
+          "front": "1960 Kıbrıs Cumhuriyeti’nin garantörleri kimlerdi?",
+          "back": "Türkiye, Yunanistan ve Birleşik Krallık."
+        },
+        {
+          "front": "1960, 1971 ve 1980 müdahaleleri sırasıyla nasıl hatırlanır?",
+          "back": "27 Mayıs darbesi, 12 Mart muhtırası, 12 Eylül darbesi."
+        },
+        {
+          "front": "Kıta sahanlığının ilgili olduğu kaynaklar nelerdir?",
+          "back": "Deniz tabanı ve toprak altı kaynakları."
+        },
+        {
+          "front": "24 Ocak kararlarının temel yönelimi neydi?",
+          "back": "Dışa açık, ihracat odaklı ekonomi."
+        },
+        {
+          "front": "EOKA, TMT ve taksim hangi sorunla ilişkilidir?",
+          "back": "Kıbrıs. EOKA Enosis hedefiyle, TMT Kıbrıs Türklerinin örgütlenmesiyle, taksim adanın ayrılması fikriyle ilgilidir."
+        },
+        {
+          "front": "Mavi Vatan hangi coğrafi konuya bağlıdır?",
+          "back": "Türkiye’nin çevre denizlerindeki deniz yetki alanları ve deniz hakları."
+        },
+        {
+          "front": "Cumhuriyet Senatosu ve YÖK hangi anayasal dönemlerle ilişkilidir?",
+          "back": "Cumhuriyet Senatosu 1961, YÖK’ün anayasal statüsü 1982."
+        }
+      ],
+      "questions": [
+        {
+          "type": "Kurum ve amaç",
+          "prompt": "Asya ve Afrika’dan yeni bağımsız ülkelerin iki büyük bloka katılmadan dayanışması için öncü toplantı hangisidir?",
+          "options": [
+            "Bandung Konferansı",
+            "Yalta Konferansı",
+            "Paris Barış Konferansı",
+            "Locarno Konferansı"
+          ],
+          "explain": "Bandung 1955’te Afrika ve Asya ülkelerinin bağımsız hareket etme yönündeki ilkelerini buluşturdu."
+        },
+        {
+          "type": "Neden-sonuç",
+          "prompt": "Bir ülkenin önemli uluslararası su kanalını millîleştirmesi üzerine İngiltere, Fransa ve İsrail ile kriz yaşaması hangi gelişmedir?",
+          "options": [
+            "1956 Süveyş Krizi",
+            "1962 Küba Füze Krizi",
+            "1967 Altı Gün Savaşı",
+            "1974 Kıbrıs Barış Harekâtı"
+          ],
+          "explain": "Açıklamadaki kanal, Mısır’ın millîleştirdiği Süveyş Kanalı’dır."
+        },
+        {
+          "type": "Eşleştirme",
+          "prompt": "İsrail ile Mısır barışına zemin oluşturan ve Sina’nın Mısır’a iadesinin önünü açan gelişme hangisidir?",
+          "options": [
+            "Camp David süreci",
+            "Helsinki Nihai Senedi",
+            "SALT I",
+            "Zürih Antlaşması"
+          ],
+          "explain": "Camp David görüşmelerinin ardından 1979’da Mısır ve İsrail barış antlaşması imzaladı."
+        },
+        {
+          "type": "Belge",
+          "prompt": "Şattülarap sınırına ilişkin İran-Irak anlaşmazlığında 1975’te geçici uzlaşma hangi antlaşmayla sağlandı?",
+          "options": [
+            "Cezayir Antlaşması",
+            "Dayton Antlaşması",
+            "Montreux Sözleşmesi",
+            "Kars Antlaşması"
+          ],
+          "explain": "1975 Cezayir Antlaşması Irak ile İran arasındaki sınır uyuşmazlığını bir süreliğine çözdü."
+        },
+        {
+          "type": "Kavram",
+          "prompt": "Kıbrıs’ı Yunanistan’a bağlamak isteyen bir siyasi hareket hangi hedefi izlemektedir?",
+          "options": [
+            "Enosis",
+            "Détente",
+            "İthal ikamesi",
+            "Bağlantısızlık"
+          ],
+          "explain": "Enosis adanın Yunanistan ile siyasi birleşmesi hedefidir."
+        },
+        {
+          "type": "Kronoloji",
+          "prompt": "Hangisi Kıbrıs sorunu bakımından doğru sıradır?",
+          "options": [
+            "Zürih-Londra antlaşmaları, Kıbrıs Cumhuriyeti, Barış Harekâtı, KKTC",
+            "Kıbrıs Cumhuriyeti, KKTC, Zürih-Londra antlaşmaları, Barış Harekâtı",
+            "Barış Harekâtı, Kıbrıs Cumhuriyeti, KKTC, Zürih-Londra antlaşmaları",
+            "KKTC, Barış Harekâtı, Kıbrıs Cumhuriyeti, Zürih-Londra antlaşmaları"
+          ],
+          "explain": "Sırasıyla 1959, 1960, 1974 ve 1983 yıllarıdır."
+        },
+        {
+          "type": "Çıkarım",
+          "prompt": "Kıbrıs’ın Süveyş’e ve Doğu Akdeniz kıyılarına yakınlığının dış politikada vurgulanması adanın hangi özelliğiyle ilgilidir?",
+          "options": [
+            "Jeopolitik konumu",
+            "Resmî yazı dili",
+            "Toplumsal sınıf yapısı",
+            "Tarımda verimliliği"
+          ],
+          "explain": "Ulaşım ve ticaret hatlarına yakınlık ile bölgeye hâkim konum jeopolitik önemi artırır."
+        },
+        {
+          "type": "Kavram",
+          "prompt": "İki kıyı devleti deniz tabanındaki doğal kaynakların hangi ülke tarafından işletileceğini tartışıyor. Uyuşmazlığın doğrudan kavramı hangisidir?",
+          "options": [
+            "Kıta sahanlığı",
+            "Mübadele",
+            "Garantörlük",
+            "Toplu savunma"
+          ],
+          "explain": "Kıta sahanlığı tartışmaları deniz tabanı ve toprak altı kaynaklarına ilişkin yetkiyle ilgilidir."
+        },
+        {
+          "type": "Kurum ve anayasa",
+          "prompt": "1961 Anayasası’nın getirdiği çift meclisli yapının ikinci kanadı hangisiydi?",
+          "options": [
+            "Cumhuriyet Senatosu",
+            "Millî Güvenlik Kurulu",
+            "Danıştay",
+            "Diyanet İşleri Başkanlığı"
+          ],
+          "explain": "1961 düzeninde TBMM, Millet Meclisi ve Cumhuriyet Senatosundan oluşuyordu."
+        },
+        {
+          "type": "Neden-sonuç",
+          "prompt": "24 Ocak 1980 kararlarıyla ekonomide hangi yönelim öne çıktı?",
+          "options": [
+            "İhracatı artırmaya ve dışa açılmaya dönük politikalar",
+            "Dış ticaretin tamamen durdurulması",
+            "Özel girişimin yasaklanması",
+            "Kırsal üretimin uluslararası ticaretten çıkarılması"
+          ],
+          "explain": "24 Ocak kararları ihracatı teşvik eden ve ekonomiyi dış pazarlara açan yapısal bir dönüşüm başlattı."
+        },
+        {
+          "type": "Kronoloji",
+          "prompt": "Türkiye’de 1982 Anayasası’nın hazırlanmasından önce gelen askerî müdahale hangisidir?",
+          "options": [
+            "12 Eylül 1980 Darbesi",
+            "27 Mayıs 1960 Darbesi",
+            "12 Mart 1971 Muhtırası",
+            "28 Şubat 1997 süreci"
+          ],
+          "explain": "1982 Anayasası 12 Eylül darbesi sonrasında hazırlanıp halkoyuna sunuldu."
+        },
+        {
+          "type": "Savaş ve sonuç",
+          "prompt": "Golan Tepeleri ve Sina Yarımadası dahil bir dizi bölgenin 1967’de İsrail tarafından işgal edildiği çatışma hangisidir?",
+          "options": [
+            "Altı Gün Savaşı",
+            "Süveyş Krizi",
+            "Yom Kippur Savaşı",
+            "İran-Irak Savaşı"
+          ],
+          "explain": "İsrail’in Mısır, Suriye ve Ürdün’e karşı üstün geldiği Altı Gün Savaşı 1967’de yaşandı."
+        },
+        {
+          "type": "Dış politika",
+          "prompt": "Bir ders notunda Türkiye’nin çevre denizlerindeki kıta sahanlığı ve deniz yetki alanlarının savunulması ele alınıyor. Bu konu hangi terimle ilişkilidir?",
+          "options": [
+            "Mavi Vatan",
+            "Enosis",
+            "Bağlantısızlık",
+            "Détente"
+          ],
+          "explain": "Mavi Vatan deniz yetki alanları ve bu alanlardaki ulusal haklar etrafındaki yaklaşımdır."
+        }
+      ]
+    },
+    {
+      "title": "21. yüzyılın eşiğinde Türkiye ve dünya",
+      "page": 250,
+      "summary": "SSCB ve Yugoslavya’nın dağılması yeni devletler ve bölgesel krizler doğurdu. Türkiye Türk dünyası ve AB ile ilişkilerini geliştirirken 1990 sonrası ekonomik ve siyasi sarsıntılarla da karşılaştı.",
+      "sections": [
+        {
+          "title": "Türkiye’de ekonomi, siyaset ve güvenlik",
+          "text": "1994, 2000 ve 2001 ekonomik krizleri finansman, siyasi belirsizlik ve bankacılık sorunlarıyla bağlantılıdır. 2001’de döviz kuru ve finans sisteminde ciddi değişiklikler yaşandı. 28 Şubat 1997 Millî Güvenlik Kurulu kararları ve ardından gelişen süreç sivil siyaset üzerinde askerî baskının örneğidir. 15 Temmuz 2016’da darbe teşebbüsü yaşandı, TBMM’deki siyasi partiler ortak bildiri yayımladı. Terör şiddetinin can kayıpları, yerinden edilme ve ekonomik maliyet gibi etkileri oldu."
+        },
+        {
+          "title": "Kültür, spor ve bilim",
+          "text": "Yavuz Turgul’un Eşkıya filmi 1996’da yerli sinemanın canlanmasıyla anılır. Nuri Bilge Ceylan Cannes’da ödüller aldı, Kış Uykusu 2014’te Altın Palmiye kazandı. Aziz Sancar DNA onarımı çalışmalarıyla 2015 Nobel Kimya Ödülü’nü paylaşmıştır. İbrahim Çolak 2019’da halka aletinde dünya şampiyonu oldu. Busenaz Sürmeneli 2020 Tokyo Olimpiyatları’nda boksta, Mete Gazoz okçulukta altın madalya aldı."
+        },
+        {
+          "title": "SSCB sonrası kurumlar ve AB",
+          "text": "1991’de SSCB dağılınca Azerbaycan, Kazakistan, Kırgızistan, Özbekistan ve Türkmenistan bağımsız oldu. Rusya, Belarus ve Ukrayna BDT’yi kuran çekirdeği oluşturdu. TİKA kalkınma iş birliği, TÜRKSOY ortak kültür ve sanat, Yunus Emre Enstitüsü Türkçe öğretimi ve kültürel tanıtımla çalışır. Avrupa ile ortaklık 1963 Ankara Antlaşması, tam üyelik başvurusu 1987, Gümrük Birliği 1996, adaylık 1999 Helsinki ve müzakerelerin başlaması 2005 adımlarıyla hatırlanır."
+        },
+        {
+          "title": "Balkanlar ve Orta Doğu",
+          "text": "Yugoslavya’nın dağılması sırasında Slovenya ve Hırvatistan 1991’de bağımsızlık ilan etti. 1992–1995 Bosna Savaşı’nda Srebrenitsa’da soykırım yaşandı, Dayton anlaşması savaşı sona erdirdi. Irak’ın 1990’da Kuveyt’i işgali 1991 Körfez Savaşı’na yol açtı. 2003’te ABD ve Birleşik Krallık Irak’ı işgal etti ve Saddam yönetimi devrildi. 11 Eylül 2001 saldırıları ABD’nin güvenlik ve dış politika önceliklerini, Afganistan müdahalesini ve küresel terörle mücadele gündemini etkiledi. 2011’de başlayan Suriye savaşı Türkiye’yi göç, sınır güvenliği ve insani yardım yönünden etkiledi."
+        }
+      ],
+      "cards": [
+        {
+          "front": "TİKA, TÜRKSOY ve Yunus Emre Enstitüsünü görevleriyle eşleştir.",
+          "back": "Kalkınma iş birliği, Türk dünyasının ortak kültürü, Türkçe öğretimi ve kültürel tanıtım."
+        },
+        {
+          "front": "Bağımsız Devletler Topluluğu kurucu çekirdeği kimlerdir?",
+          "back": "Rusya, Belarus ve Ukrayna."
+        },
+        {
+          "front": "AB ile Türkiye’nin adaylık ve müzakere dönüm noktaları hangi yıllardır?",
+          "back": "1999 Helsinki’de adaylık ve 2005’te müzakerelerin başlaması."
+        },
+        {
+          "front": "Srebrenitsa ve Dayton hangi savaş bağlamındadır?",
+          "back": "Bosna Savaşı. İlki 1995 soykırımı, ikincisi savaşın sonunu getiren anlaşma."
+        },
+        {
+          "front": "1991 ile 2003 Körfez savaşları nasıl ayrılır?",
+          "back": "İlk savaş Irak’ın Kuveyt’i işgaliyle, ikinci savaş Irak’ın işgali ve Saddam yönetiminin devrilmesiyle anılır."
+        },
+        {
+          "front": "İbrahim Çolak, Busenaz Sürmeneli ve Mete Gazoz hangi spor dallarındadır?",
+          "back": "Jimnastik, boks ve okçuluk."
+        }
+      ],
+      "questions": [
+        {
+          "type": "Kurum",
+          "prompt": "Ortak Türk kültürünü sergiler, festivaller ve Nevruz etkinlikleriyle tanıtan uluslararası teşkilat hangisidir?",
+          "options": [
+            "TÜRKSOY",
+            "NATO",
+            "BDT",
+            "COMECON"
+          ],
+          "explain": "TÜRKSOY’un çalışma alanı Türk halklarının ortak kültür ve sanat mirasıdır."
+        },
+        {
+          "type": "Eşleştirme",
+          "prompt": "1991’de SSCB dağılırken Rusya, Belarus ve Ukrayna’nın öncülüğünde kurulan yapı hangisidir?",
+          "options": [
+            "Bağımsız Devletler Topluluğu",
+            "Avrupa Ekonomik Topluluğu",
+            "Varşova Paktı",
+            "Balkan Antantı"
+          ],
+          "explain": "Bu üç eski Sovyet cumhuriyeti BDT’nin kurucu çekirdeğini oluşturdu."
+        },
+        {
+          "type": "Olay ve kurum",
+          "prompt": "Bir ülkenin Türk cumhuriyetleriyle eğitim, altyapı ve kalkınma projeleri yürütmek için kullandığı iş birliği kuruluşu hangisidir?",
+          "options": [
+            "TİKA",
+            "OECD",
+            "Yunus Emre Enstitüsü",
+            "TÜRKSOY"
+          ],
+          "explain": "TİKA kalkınma iş birliği kurumudur. Kültürel tanıtım ve ortak sanat etkinlikleri diğer iki Türk kurumunun öne çıkan işidir."
+        },
+        {
+          "type": "Kronoloji",
+          "prompt": "Türkiye-AB ilişkilerinin doğru sırası hangisidir?",
+          "options": [
+            "Ankara Antlaşması, Gümrük Birliği, Helsinki adaylığı, üyelik müzakereleri",
+            "Gümrük Birliği, Ankara Antlaşması, üyelik müzakereleri, Helsinki adaylığı",
+            "Helsinki adaylığı, Ankara Antlaşması, Gümrük Birliği, üyelik müzakereleri",
+            "Üyelik müzakereleri, Helsinki adaylığı, Gümrük Birliği, Ankara Antlaşması"
+          ],
+          "explain": "Bu adımlar sırasıyla 1963, 1996, 1999 ve 2005 tarihlerine karşılık gelir."
+        },
+        {
+          "type": "Belge ve sonuç",
+          "prompt": "Bosna Savaşı’nı sona erdiren barış düzeni hangisidir?",
+          "options": [
+            "Dayton Anlaşması",
+            "Cezayir Antlaşması",
+            "Camp David süreci",
+            "Helsinki Nihai Senedi"
+          ],
+          "explain": "Dayton 1995’te Bosna-Hersek için barışın ve yeni siyasi düzenin çerçevesini oluşturdu."
+        },
+        {
+          "type": "Neden-sonuç",
+          "prompt": "1991’de uluslararası koalisyonun Irak’a karşı harekâtına hangi gelişme temel gerekçe oluşturdu?",
+          "options": [
+            "Irak’ın Kuveyt’i işgali",
+            "Suriye’de iç savaşın başlaması",
+            "SSCB’nin dağılması",
+            "İran Devrimi"
+          ],
+          "explain": "Irak’ın 1990’da Kuveyt’i işgali ilk Körfez Savaşı’nın doğrudan nedeniydi."
+        },
+        {
+          "type": "Kronoloji",
+          "prompt": "Hangi gelişme 2003 Irak işgalinden önce yaşandı?",
+          "options": [
+            "11 Eylül saldırıları",
+            "Suriye’de iç savaşın başlaması",
+            "Türkiye’nin AB ile üyelik görüşmelerine başlaması",
+            "15 Temmuz darbe teşebbüsü"
+          ],
+          "explain": "11 Eylül saldırıları 2001’de gerçekleşti. Diğer olaylar 2003’ten sonradır."
+        },
+        {
+          "type": "Kişi ve eser",
+          "prompt": "2014 Cannes Film Festivali’nde Kış Uykusu ile Altın Palmiye ödülünü alan yönetmen kimdir?",
+          "options": [
+            "Nuri Bilge Ceylan",
+            "Yavuz Turgul",
+            "Ferzan Özpetek",
+            "Zeki Demirkubuz"
+          ],
+          "explain": "Kış Uykusu, Nuri Bilge Ceylan’ın 2014’te Altın Palmiye alan filmidir."
+        },
+        {
+          "type": "Spor",
+          "prompt": "Tokyo Olimpiyatları’nda altın madalya kazanan Busenaz Sürmeneli hangi branşta yarışmıştır?",
+          "options": [
+            "Boks",
+            "Okçuluk",
+            "Jimnastik",
+            "Halter"
+          ],
+          "explain": "Sürmeneli boksta, Mete Gazoz okçulukta altın madalya kazandı."
+        },
+        {
+          "type": "Spor",
+          "prompt": "2019’da halka aletinde dünya şampiyonu olan sporcu kimdir?",
+          "options": [
+            "İbrahim Çolak",
+            "Mete Gazoz",
+            "Taha Akgül",
+            "Halil Mutlu"
+          ],
+          "explain": "İbrahim Çolak artistik jimnastikte halka branşında dünya şampiyonluğu kazandı."
+        },
+        {
+          "type": "Çıkarım",
+          "prompt": "Suriye’deki çatışmalar nedeniyle Türkiye’de sınır illerine yönelik yoğun insan hareketi ve insani yardım ihtiyacı oluşması hangi sonucu örnekler?",
+          "options": [
+            "Bir bölgesel krizin komşu ülkede toplumsal ve insani sonuçlar doğurmasını",
+            "Bir savaşın etkilerinin yalnızca askerî cephede görülmesini",
+            "AB ortaklık sürecinin otomatik olarak sona ermesini",
+            "Savaş sonrasında ticaretin her ülkede aynı ölçüde artmasını"
+          ],
+          "explain": "Suriye’deki savaş Türkiye’ye yönelen göçü, sınır güvenliğini ve insani yardım ihtiyacını etkiledi."
+        }
+      ]
+    }
+  ]
+}

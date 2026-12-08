@@ -1,0 +1,10 @@
+services:
+  sinav-defteri:
+    build: .
+    container_name: sinav-defteri
+    restart: unless-stopped
+    ports:
+      - "${PORT:-4173}:4173"
+    environment:
+      - HOST=0.0.0.0
+      - PORT=4173

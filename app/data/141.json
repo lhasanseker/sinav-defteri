@@ -1,0 +1,708 @@
+{
+  "scope": "12. sınıf T.C. İnkılap Tarihi ve Atatürkçülük kitabı, 1–4. üniteler (basılı 12–171. sayfalar).",
+  "book": "http://aokul.gov.tr/Kitaplar/Kitaplar/2/18/77/inkilap_tarihi_1_2.pdf",
+  "method": [
+    "Birinci turda her olay için tarih, yer ve ayırt edici sonuç yaz. Mondros ile Mudanya’yı, Sevr ile Lozan’ı, Misak-ı Millî ile Misak-ı İktisadi’yi sesli karşılaştır.",
+    "İnkılap kartlarını ilkeye göre sırala. İki ilke yakın görünüyorsa soruda verilen uygulamanın doğrudan amacını işaretle.",
+    "Kongreler, cepheler ve dış politika için birer zaman çizelgesi çıkar. Son turda bir paragraftan çıkarım, bir belge eşleştirme ve bir kronoloji sorusu çöz."
+  ],
+  "units": [
+    {
+      "title": "20. yüzyıl başlarında Osmanlı Devleti ve dünya",
+      "page": 12,
+      "summary": "Mustafa Kemal’in yetiştiği şehirler ve okullar, Osmanlı’nın çözülme dönemi ile birlikte düşünülür. Trablusgarp ve Balkan Savaşları’nın ardından Osmanlı Devleti I. Dünya Savaşı’na katıldı ve Mondros Ateşkesi’ni imzaladı.",
+      "sections": [
+        {
+          "title": "Mustafa Kemal’in yetişmesi",
+          "text": "Selânik ticaret, basın ve farklı fikirlerin dolaşımı bakımından canlı bir şehirdi. Mustafa Kemal önce Mahalle Mektebi ve Şemsi Efendi Mektebine gitti. Askerî ortaokulu Selânik’te, idadiyi Manastır’da, Harp Okulu ve Harp Akademisini İstanbul’da okudu. Manastır’da tarih ve edebiyata ilgi duydu. Namık Kemal’in vatan ve hürriyet düşünceleri, Ziya Gökalp ve Mehmet Emin Yurdakul’un milliyetçilikle ilgili eserleri fikir dünyasını etkiledi. İlk görev yeri Şam’da Vatan ve Hürriyet Cemiyetini kurdu. Sofya görevi diplomasi ve Avrupa siyasetini gözleme fırsatı sağladı."
+        },
+        {
+          "title": "Osmanlı’nın 20. yüzyıla girişi",
+          "text": "Osmanlıcılık ortak vatandaşlıkla imparatorluğu korumayı, İslamcılık Müslümanları halife etrafında toplamayı, Türkçülük Türk kimliği ve birliğini güçlendirmeyi, Batıcılık Batı’nın bilim ve kurumlarından yararlanmayı amaçladı. II. Meşrutiyet 1908’de anayasa ve meclisi tekrar etkinleştirdi. Trablusgarp İtalya’ya karşı savunuldu ve Uşi ile kaybedildi. Balkan Savaşları toprak ve nüfus kaybına, Anadolu’ya göçe yol açtı. Dış borçlar ve kapitülasyonlar mali alanı daralttı."
+        },
+        {
+          "title": "Savaşa giriş ve cepheler",
+          "text": "Uzun dönemdeki sömürgecilik rekabeti ve bloklaşmanın üstüne Saraybosna suikastı geldi. Osmanlı Almanya ile ittifak kurdu ve Rus limanlarına yönelik 1914 harekâtından sonra savaşa katıldı. Kafkas’ta Rusya’ya, Kanal’da İngiltere’nin Süveyş bağlantısına karşı harekât düzenlendi. Çanakkale savunması Boğazları korudu, Mustafa Kemal’in tanınmasını sağladı. Kûtülâmare Irak, Medine Hicaz cephesindedir. Kafkas Cephesi’nde 16. Kolordu komutanı Mustafa Kemal Muş ve Bitlis’in geri alınmasında, Suriye-Filistin’de 7. Ordu savunmasında görev aldı."
+        },
+        {
+          "title": "Cephe gerisi ve barışa geçiş",
+          "text": "Savaş enflasyon, mal kıtlığı, zorunlu göç ve can kaybı getirdi. 1915 tarihli Sevk ve İskân Kararı kapsamında Ermenilerin zorla yerinden edilmesi ağır sivil kayıplara yol açtı. ABD’nin savaşa girişi ve Rusya’nın çekilişi savaşın dengesini değiştirdi. Mondros’un 7. maddesi stratejik yerlerin işgaline geniş bir gerekçe verdi. Paris Barış Konferansı’nda yenilenlerle barış şartları ve manda düzeni görüşüldü, Yunanistan’a İzmir’i işgal yolu açıldı."
+        },
+        {
+          "title": "Toplumsal değişim",
+          "text": "Telefon, telgraf, tramvay ve otomobil gibi araçlar büyük şehirlerin gündelik yaşamını değiştirdi. Gazete ve dergi sayısı arttı. Kız öğrencilerin de eğitim gördüğü modern okullar ve Batılı sahne sanatları şehir yaşamındaki dönüşümün örnekleridir. Bu değişimler şehirlere ve toplumsal gruplara aynı ölçüde yayılmadı."
+        }
+      ],
+      "cards": [
+        {
+          "front": "Selânik, Manastır, Şam, Sofya hangi yönleriyle öne çıkar?",
+          "back": "Selânik çok kültürlü çevre, Manastır tarih ve yurtseverlik, Şam ilk görev ve Vatan ve Hürriyet, Sofya diplomasi."
+        },
+        {
+          "front": "Osmanlıcılık ile Türkçülük ayırıcı kavramları nedir?",
+          "back": "Osmanlıcılık ortak Osmanlı vatandaşlığı, Türkçülük millî kimlik ve Türk birliği."
+        },
+        {
+          "front": "Trablusgarp Savaşı neden Uşi ile sona erdi?",
+          "back": "Balkan Savaşı başlarken Osmanlı yönetimi iki cephedeki askerî baskıyı sürdüremedi."
+        },
+        {
+          "front": "Çanakkale başarısının I. Dünya Savaşı açısından iki sonucu nedir?",
+          "back": "İtilaf Boğazlardan geçemedi ve Rusya’ya bu yolla yardım ulaştıramadı. Mustafa Kemal’in askerî itibarı arttı."
+        },
+        {
+          "front": "Mondros’un 7. maddesi neyi kolaylaştırdı?",
+          "back": "İtilaf Devletleri’nin güvenlik gerekçesiyle stratejik noktaları işgal etmesini."
+        },
+        {
+          "front": "Paris Barış Konferansı’nda İzmir’le ilgili hangi sonuç doğdu?",
+          "back": "Yunan kuvvetlerinin İzmir’i işgaline İtilaf desteği verildi."
+        }
+      ],
+      "questions": [
+        {
+          "type": "Kişi ve yer",
+          "prompt": "Mustafa Kemal’in ataşemiliter olarak görev yapıp Avrupa diplomasisini gözlemlediği merkez hangisiydi?",
+          "options": [
+            "Sofya",
+            "Manastır",
+            "Selânik",
+            "Şam"
+          ],
+          "explain": "Mustafa Kemal Sofya’da askerî ataşe olarak bulundu. Şam ilk görev yeri, Manastır ve Selânik öğrenim merkezleriydi."
+        },
+        {
+          "type": "Kavram",
+          "prompt": "Bir siyasetçi dil ve din farkı gözetmeden bütün toplulukların ortak yurttaşlıkla devlet etrafında toplanmasını öneriyor. Bu düşünce hangi akıma uyar?",
+          "options": [
+            "Osmanlıcılık",
+            "İslamcılık",
+            "Türkçülük",
+            "Batıcılık"
+          ],
+          "explain": "Osmanlıcılık, ortak Osmanlı vatandaşlığıyla imparatorluğun birliğini korumayı amaçladı."
+        },
+        {
+          "type": "Neden-sonuç",
+          "prompt": "31 Mart Vakası’nı bastırmak üzere İstanbul’a gelen kuvvetin adı nedir?",
+          "options": [
+            "Hareket Ordusu",
+            "Kafkas İslam Ordusu",
+            "Yıldırım Orduları Grubu",
+            "Kuvayı Milliye"
+          ],
+          "explain": "Hareket Ordusu II. Meşrutiyet düzenini tehdit eden 1909 ayaklanmasını bastırdı."
+        },
+        {
+          "type": "Cephesi",
+          "prompt": "İtilaf’ın Rusya’ya yardım ulaştırmak için geçmeye çalıştığı Boğazlar hangi cephede savunuldu?",
+          "options": [
+            "Çanakkale",
+            "Kanal",
+            "Irak",
+            "Hicaz"
+          ],
+          "explain": "İtilaf’ın Boğazları açma ve İstanbul’a ulaşma girişimi Çanakkale’de durduruldu."
+        },
+        {
+          "type": "Eşleştirme",
+          "prompt": "Bir subay, hatırasında 16. Kolordunun 1916’da Muş ve Bitlis çevresindeki görevini anlatıyor. Hangi cepheden söz eder?",
+          "options": [
+            "Kafkas",
+            "Irak",
+            "Çanakkale",
+            "Galiçya"
+          ],
+          "explain": "Mustafa Kemal 16. Kolordu ile Doğu Anadolu’da Rus kuvvetlerine karşı görev yaptı."
+        },
+        {
+          "type": "Kronoloji",
+          "prompt": "Savaşa uzanan gelişmelerin hangisi doğru sıradadır?",
+          "options": [
+            "Saraybosna suikastı, Rus limanlarının bombalanması, Mondros, Paris Konferansı",
+            "Rus limanlarının bombalanması, Saraybosna suikastı, Paris Konferansı, Mondros",
+            "Mondros, Rus limanlarının bombalanması, Saraybosna suikastı, Paris Konferansı",
+            "Saraybosna suikastı, Paris Konferansı, Mondros, Rus limanlarının bombalanması"
+          ],
+          "explain": "Savaş 1914’te başladı, Osmanlı aynı yıl katıldı, 1918’de Mondros’u imzaladı, konferans 1919’da yapıldı."
+        },
+        {
+          "type": "Çıkarım",
+          "prompt": "Bir ateşkesin stratejik bölgelerin tek taraflı güvenlik değerlendirmesiyle işgaline imkân vermesi neyi kolaylaştırır?",
+          "options": [
+            "İşgaller için geniş bir gerekçe oluşturulmasını",
+            "Osmanlı ordusunun mevcudunun artırılmasını",
+            "Tarafların zorunlu olarak eşit hak kazanmasını",
+            "Boğazların Osmanlı denetiminde kapatılmasını"
+          ],
+          "explain": "Mondros’un 7. maddesinde işgal için tanınan geniş yorum alanı Osmanlı toprak bütünlüğünü tehdit etti."
+        },
+        {
+          "type": "Neden-sonuç",
+          "prompt": "Paris Barış Konferansı’nda İtalya ile çıkar çatışması yaşayan bazı galip devletlerin Batı Anadolu’da hangi tercihi öne çıktı?",
+          "options": [
+            "Yunanistan’ın İzmir’i işgalini desteklemek",
+            "Osmanlı’nın İzmir üzerindeki denetimini güçlendirmek",
+            "Sovyet yönetimine İzmir’i bırakmak",
+            "İzmir’deki askerî birlikleri Osmanlı’ya bağlamak"
+          ],
+          "explain": "Paris’te Yunanistan’ın İzmir ve çevresini işgali yönünde karar alınması Millî Mücadele’yi hızlandırdı."
+        },
+        {
+          "type": "Yorum",
+          "prompt": "Cepheden gelen mektuplar ile aynı dönemin esnaf kayıtları birlikte incelendiğinde hangi soru daha iyi yanıtlanır?",
+          "options": [
+            "Savaşın askerler ve kent ekonomisi üzerindeki farklı etkileri nelerdi?",
+            "Mondros’un resmî metnindeki maddelerin sırası nasıldı?",
+            "Meşrutiyetin ilk ilanı hangi yıl gerçekleşti?",
+            "Brest-Litovsk belgesini uluslararası alanda kimler imzaladı?"
+          ],
+          "explain": "Asker mektupları cepheyi, esnaf kayıtları sivil ekonomiyi anlamaya doğrudan yardım eder."
+        },
+        {
+          "type": "Paragraf yorumlama",
+          "prompt": "Bir şehir hatıratında yeni tramvay hatlarından, çoğalan gazetelerden ve kız öğrencilerin de eğitim gördüğü okullardan bahsediliyor. Bu örneklerin ortak teması nedir?",
+          "options": [
+            "Şehir yaşamında toplumsal ve kültürel değişim",
+            "Askerî ittifakların yaygınlaşması",
+            "Dış politikanın yasal olarak belirlenmesi",
+            "İşgal bölgelerindeki direnişin örgütlenmesi"
+          ],
+          "explain": "Ulaşım, basın ve eğitim örnekleri özellikle şehir toplumunun gündelik hayatındaki dönüşümü gösterir."
+        }
+      ]
+    },
+    {
+      "title": "Millî Mücadele",
+      "page": 54,
+      "summary": "İşgallere karşı yerel direniş ulusal örgütlenmeye ve BMM’nin açılmasına dönüştü. Düzenli ordu zaferleri Mudanya’ya, diplomatik süreç Lozan’a ulaştı.",
+      "sections": [
+        {
+          "title": "Kongre ve genelgeler",
+          "text": "İzmir 15 Mayıs 1919’da işgal edildi. Kuvayı Milliye yerel direniş birlikleriydi. Mustafa Kemal 19 Mayıs’ta Samsun’a çıktı. Havza Genelgesi işgallere karşı protesto çağrısı yaptı. Amasya Genelgesi mücadelenin gerekçe, amaç ve yöntemini belirledi ve Sivas’ta ulusal kongre istedi. Erzurum Kongresi bölgesel toplandı, ulusal kararlar aldı. Sivas Kongresi millî cemiyetleri Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti çatısında birleştirdi ve Temsil Heyetinin yetkisini genişletti."
+        },
+        {
+          "title": "Temsil ve meclis",
+          "text": "Amasya Görüşmeleri İstanbul Hükûmetinin Temsil Heyetini muhatap almasını sağladı. Son Osmanlı Mebusan Meclisi Misak-ı Millî’yi kabul etti. İstanbul’un resmen işgal edilmesiyle Ankara’da 23 Nisan 1920’de BMM açıldı. Millet egemenliği ve güçlerin mecliste toplanması dönemin temel özellikleridir. İlk Mecliste Tesanüt, Halk Zümresi ve Müdafaa-i Hukuk gibi gruplar görüldü. Felâh-ı Vatan ise son Osmanlı Mebusan Meclisindeki gruptu. Ayaklanmalarla mücadelede Hıyanet-i Vataniye Kanunu ve İstiklal Mahkemeleri kullanıldı. BMM Sevr’i reddetti, Sevr yürürlüğe girmedi."
+        },
+        {
+          "title": "Doğu ve Güney",
+          "text": "Doğu’da Kazım Karabekir’in kuvvetleri mücadele etti, Gümrü Ermenistan ile imzalandı. Moskova Sovyet Rusya ile, Kars ise Kafkas cumhuriyetleriyle doğu sınırının güvenceye alınması sürecindeki antlaşmalardır. Güney’de Maraş, Urfa, Antep ve Çukurova’da halk direnişi belirleyiciydi. Sütçü İmam, Şahin Bey, Ali Saip Bey ve Tayyar Rahmiye Hanım Güney Cephesi’nin örnek isimleridir. Fransa ile 1921 Ankara Antlaşması Güney Cephesi’ni büyük ölçüde kapattı."
+        },
+        {
+          "title": "Batı Cephesi",
+          "text": "I. İnönü düzenli ordunun ilk başarısıydı. Londra Konferansı’na BMM’nin de çağrılması dış politikadaki etkilerden biridir. II. İnönü yeni bir savunma başarısıdır. Kütahya-Eskişehir sonrası ordu Sakarya’nın doğusuna çekildi, Mustafa Kemal Başkomutan oldu ve Tekâlif-i Milliye emirleri yayımlandı. Sakarya savunması Yunan ordusunun ilerleyişini durdurdu. Büyük Taarruz ve Başkomutanlık Meydan Muharebesi 1922’de işgal kuvvetlerinin Anadolu’dan çıkarılmasının yolunu açtı."
+        },
+        {
+          "title": "Mudanya ve Lozan",
+          "text": "Mudanya Ateşkesi ile savaş sona erdi ve Doğu Trakya’nın savaşılmadan teslimi kararlaştırıldı. Lozan Barış Antlaşması yeni devletin uluslararası tanınması ve kapitülasyonların kaldırılması bakımından belirleyiciydi. Musul sonraya bırakıldı, Boğazlarda komisyonlu düzen kuruldu, Yunanistan ile nüfus mübadelesinde İstanbul Rumları ve Batı Trakya Türkleri kapsam dışında kaldı."
+        },
+        {
+          "title": "Cemiyetler ve gözlem raporları",
+          "text": "Karakol Cemiyeti İstanbul’dan Anadolu’ya insan ve malzeme geçişine destek verdi. Redd-i İlhak İzmir’in Yunanistan’a katılmasına karşı çıktı. Kilikyalılar Cemiyeti Çukurova’da işgale karşı teşkilatlandı. Wilson Prensipleri Cemiyeti ABD mandasını savundu. Mavri Mira Yunanistan’ın bölgesel hedeflerini destekledi. Amiral Bristol başkanlığındaki komisyon İzmir işgali sırasında yaşananları uluslararası gözlemle belgeledi. General Harbord’un heyeti Doğu Anadolu’daki koşulları ve manda olasılığını inceledi."
+        }
+      ],
+      "cards": [
+        {
+          "front": "Havza, Amasya ve Sivas arasındaki temel ayrımlar nedir?",
+          "back": "Havza protesto, Amasya mücadele yöntemi ve kongre çağrısı, Sivas örgütleri tek çatı altında toplama."
+        },
+        {
+          "front": "Erzurum Kongresi hangi açıdan bölgesel ve ulusaldır?",
+          "back": "Delegeler çoğunlukla doğu illerindendi, kararlar bütün vatan ve bağımsızlıkla ilgiliydi."
+        },
+        {
+          "front": "Misak-ı Millî’yi hangi meclis kabul etti?",
+          "back": "Son Osmanlı Mebusan Meclisi."
+        },
+        {
+          "front": "Gümrü ile Ankara Antlaşması neyle ilişkilidir?",
+          "back": "Gümrü Doğu Cephesi ve Ermenistan, 1921 Ankara Antlaşması Güney Cephesi ve Fransa."
+        },
+        {
+          "front": "Kütahya-Eskişehir’den sonra ne oldu?",
+          "back": "Sakarya’nın doğusuna çekilindi, Başkomutanlık ve Tekâlif-i Milliye adımları geldi."
+        },
+        {
+          "front": "Mudanya ile Lozan’ın işlevleri nedir?",
+          "back": "Mudanya askerî çatışmayı sona erdiren ateşkes, Lozan bağımsızlığı uluslararası düzeyde tanıyan barış antlaşması."
+        },
+        {
+          "front": "Karakol ve Wilson Prensipleri cemiyetlerinin amaçları neydi?",
+          "back": "Karakol Anadolu’ya insan ve malzeme aktardı. Wilson Prensipleri Cemiyeti ABD mandasını savundu."
+        },
+        {
+          "front": "Bristol ve Harbord raporlarının alanları neydi?",
+          "back": "Bristol İzmir işgalini, Harbord Doğu Anadolu ve manda olasılığını değerlendirdi."
+        }
+      ],
+      "questions": [
+        {
+          "type": "Belge yorumlama",
+          "prompt": "Bir genelge, ülkenin içinde bulunduğu tehlikeyi açıklıyor, bağımsızlık için milletin kararına dayanıyor ve Sivas’ta kongre çağrısı yapıyor. Bu belge hangisidir?",
+          "options": [
+            "Amasya Genelgesi",
+            "Havza Genelgesi",
+            "Misak-ı Millî",
+            "Tekâlif-i Milliye emirleri"
+          ],
+          "explain": "Gerekçe, amaç ve mücadele yöntemi ile Sivas çağrısı birlikte Amasya Genelgesi’nin ayırt edici özellikleridir."
+        },
+        {
+          "type": "Örgütlenme",
+          "prompt": "Ulusal direniş cemiyetlerinin Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti adı altında birleşmesi hangi toplantıda kararlaştırıldı?",
+          "options": [
+            "Sivas Kongresi",
+            "Erzurum Kongresi",
+            "Londra Konferansı",
+            "Paris Barış Konferansı"
+          ],
+          "explain": "Sivas Kongresi yerel direniş teşkilatlarını ulusal bir çatıya bağladı."
+        },
+        {
+          "type": "Yorum",
+          "prompt": "Erzurum’a ağırlıkla doğu vilayetlerinden temsilciler gelmiş, ancak kararlar vatanın genelini ilgilendirmiştir. Toplantının niteliği nasıl ifade edilir?",
+          "options": [
+            "Toplanışı bölgesel, kararları ulusaldır.",
+            "Toplanışı uluslararası, kararları yereldir.",
+            "Üyeleri yabancı devletlerden, yetkileri askerîdir.",
+            "Toplanışı ulusal, kararları yalnızca şehir yönetimine aittir."
+          ],
+          "explain": "Katılım kapsamı ve kararların kapsamı birbirinden farklıdır."
+        },
+        {
+          "type": "Kurum",
+          "prompt": "Misak-ı Millî’yi kabul eden organ hangisidir?",
+          "options": [
+            "Son Osmanlı Mebusan Meclisi",
+            "Temsil Heyeti",
+            "Sivas Kongresi",
+            "İtilaf Devletleri Konseyi"
+          ],
+          "explain": "Misak-ı Millî İstanbul’daki son Osmanlı Mebusan Meclisinin 1920’de kabul ettiği ulusal hedefler belgesidir."
+        },
+        {
+          "type": "Karşılaştırma",
+          "prompt": "Bir bölgede doğrudan işgale karşı hızla kurulan silahlı grupların ortak komuta ve disiplin altında örgütlenmesi hangi geçişi tarif eder?",
+          "options": [
+            "Kuvayı Milliye’den düzenli orduya",
+            "Düzenli ordudan Temsil Heyetine",
+            "Meclis hükûmetinden saltanata",
+            "Milletler Cemiyetinden NATO’ya"
+          ],
+          "explain": "Yerel direnişin savaşı koordineli sürdürmesi için düzenli orduya geçildi."
+        },
+        {
+          "type": "Neden-sonuç",
+          "prompt": "BMM temsilcilerinin Londra Konferansı’na çağrılmasının önünü açan düzenli ordu başarısı hangisidir?",
+          "options": [
+            "I. İnönü Muharebesi",
+            "Kütahya-Eskişehir Muharebeleri",
+            "Sakarya Meydan Muharebesi",
+            "Büyük Taarruz"
+          ],
+          "explain": "I. İnönü başarıyla sonuçlanınca İtilaf devletleri Ankara’yı Londra görüşmelerine çağırdı."
+        },
+        {
+          "type": "Eşleştirme",
+          "prompt": "Bir araştırmacı, Kazım Karabekir’in Doğu Cephesi’ndeki askerî başarısının ardından BMM’nin imzaladığı ilk antlaşmayı inceliyor. Hangi belgeye bakar?",
+          "options": [
+            "Gümrü Antlaşması",
+            "Mudanya Ateşkesi",
+            "Lozan Barış Antlaşması",
+            "1921 Ankara Antlaşması"
+          ],
+          "explain": "Gümrü, Doğu Cephesi’nde Ermenistan ile imzalandı ve BMM’nin ilk uluslararası antlaşması oldu."
+        },
+        {
+          "type": "Yer ve kişi",
+          "prompt": "Hangi kişi Güney Cephesi’ndeki yerel direnişle ilişkilidir?",
+          "options": [
+            "Şahin Bey",
+            "İsmet Paşa",
+            "Refet Paşa",
+            "Rauf Bey"
+          ],
+          "explain": "Şahin Bey, Antep çevresinde Fransız işgaline karşı yerel direnişin sembol isimlerindendir."
+        },
+        {
+          "type": "Kronoloji",
+          "prompt": "Düzenli ordunun Batı Cephesi takvimi hangi seçenekte doğru sıralanmıştır?",
+          "options": [
+            "I. İnönü, Kütahya-Eskişehir, Sakarya, Büyük Taarruz",
+            "Sakarya, Kütahya-Eskişehir, I. İnönü, Büyük Taarruz",
+            "Büyük Taarruz, Sakarya, I. İnönü, Kütahya-Eskişehir",
+            "Kütahya-Eskişehir, I. İnönü, Büyük Taarruz, Sakarya"
+          ],
+          "explain": "1921’de İnönü ve Kütahya-Eskişehir’i Sakarya izledi, Büyük Taarruz 1922’de yapıldı."
+        },
+        {
+          "type": "Neden-sonuç",
+          "prompt": "Başkomutanın halktan belirli mal ve hizmetleri ordunun ihtiyaçları için istemesi hangi uygulamadır?",
+          "options": [
+            "Tekâlif-i Milliye",
+            "Hıyanet-i Vataniye",
+            "Tevhid-i Tedrisat",
+            "Misak-ı İktisadi"
+          ],
+          "explain": "Tekâlif-i Milliye, Sakarya öncesi ordunun lojistik kaynaklarını güçlendirdi."
+        },
+        {
+          "type": "Belge ve sonuç",
+          "prompt": "Doğu Trakya’nın yeni bir çatışma olmadan Türkiye’ye devredilmesi hangi belgeyle kararlaştırıldı?",
+          "options": [
+            "Mudanya Ateşkes Antlaşması",
+            "Sevr Antlaşması",
+            "Moskova Antlaşması",
+            "Uşi Antlaşması"
+          ],
+          "explain": "Mudanya’da silahlı çatışmanın sona ermesi ve Doğu Trakya’nın teslimi kararlaştırıldı."
+        },
+        {
+          "type": "Belge ve sonuç",
+          "prompt": "Kapitülasyonların kaldırılması ve Musul konusunun sonraki görüşmelere bırakılması hangi antlaşmanın sonuçlarıdır?",
+          "options": [
+            "Lozan",
+            "Gümrü",
+            "Kars",
+            "Mondros"
+          ],
+          "explain": "Lozan kapitülasyonları kaldırdı ve Türkiye-Irak sınırındaki Musul uyuşmazlığının daha sonra ele alınmasını öngördü."
+        },
+        {
+          "type": "Kurum ve görev",
+          "prompt": "İşgal altındaki İstanbul’dan Anadolu’ya haber, personel ve malzeme ulaşmasını sağlayan örgüt hangisidir?",
+          "options": [
+            "Karakol Cemiyeti",
+            "Wilson Prensipleri Cemiyeti",
+            "Mavri Mira Cemiyeti",
+            "Redd-i İlhak Cemiyeti"
+          ],
+          "explain": "Karakol Cemiyeti İstanbul ile Anadolu’daki Millî Mücadele arasında gizli ulaşım ve haberleşme ağı kurdu."
+        },
+        {
+          "type": "Rapor ve olay",
+          "prompt": "Batı Anadolu’da Yunan kuvvetlerinin İzmir’i işgali üzerine İtilaf Devletleri adına gözlem yapan heyetin raporu hangisidir?",
+          "options": [
+            "Amiral Bristol Raporu",
+            "General Harbord Raporu",
+            "Misak-ı Millî",
+            "Tekâlif-i Milliye emirleri"
+          ],
+          "explain": "Amiral Bristol başkanlığındaki komisyon İzmir işgali hakkında inceleme yaptı. Harbord’un inceleme alanı Doğu Anadolu’ydu."
+        },
+        {
+          "type": "Siyasi çıkarım",
+          "prompt": "İtilaf devletleri Lozan’a Ankara ve İstanbul’dan ayrı heyetler çağırdığında BMM, siyasal temsil ikiliğini hangi kararla giderdi?",
+          "options": [
+            "Saltanatı kaldırarak",
+            "Halifeliği kaldırarak",
+            "Medeni Kanun’u kabul ederek",
+            "Ankara’yı başkent yaparak"
+          ],
+          "explain": "Saltanatın 1 Kasım 1922’de kaldırılması, Osmanlı saltanat hükûmetinin Lozan’a ayrı heyet göndermesinin önüne geçti."
+        }
+      ]
+    },
+    {
+      "title": "Atatürkçülük ve Türk inkılabı",
+      "page": 102,
+      "summary": "Siyasi yenilikler millî egemenliği, hukuk ve eğitim yenilikleri çağdaş kurumlaşmayı, ekonomik adımlar bağımsız üretim kapasitesini geliştirdi. Sorularda her uygulamanın doğrudan amacını değerlendir.",
+      "sections": [
+        {
+          "title": "Altı ilke",
+          "text": "Cumhuriyetçilik yönetimde millet iradesi ve temsil, milliyetçilik ulusal bağımsızlık ve ortak kimlik, halkçılık eşitlik ve ayrıcalıksız toplum, laiklik din ve devlet işlerinin ayrılması ve inanç özgürlüğü, devletçilik özel girişimle birlikte devletin kalkınmayı yönlendirmesi, inkılapçılık çağdaş yeniliklerin sürdürülmesiyle ilgilidir. Bir adım birden çok ilkeyi etkileyebilir. Sorudaki vurgu hangi ilkenin öne çıkacağını belirler."
+        },
+        {
+          "title": "Siyasi ve hukukî yenilikler",
+          "text": "Saltanat 1 Kasım 1922’de kaldırıldı. Ankara 13 Ekim 1923’te başkent oldu ve 29 Ekim’de Cumhuriyet ilan edildi. Halifelik 3 Mart 1924’te kaldırıldı. 1924 Anayasası Cumhuriyet’in anayasal düzenini geliştirdi. 1926 Türk Medeni Kanunu evlenme, boşanma ve miras gibi özel hukuk alanlarını düzenledi, resmî nikâh ve tek eşlilik düzeni getirdi."
+        },
+        {
+          "title": "Eğitim, kültür ve toplum",
+          "text": "Tevhid-i Tedrisat 1924’te öğretimin birliğini sağladı. 1928 Harf İnkılabı sonrasında Millet Mekteplerinde yeni harflerle okuma yazma öğretildi. Türk Tarih Kurumu tarih araştırmalarına, Türk Dil Kurumu dil araştırmalarına, 1933 Üniversite Reformu yükseköğretimin yeniden yapılanmasına yöneldi. Tekke ve zaviyelerin kapatılması, takvim, saat ve ölçülerin uluslararası standartlarla uyumlu hâle getirilmesi, Soyadı Kanunu ve spor ile güzel sanatların kurumsallaşması toplumsal yeniliklerdir. Kadınlara belediye seçimleri 1930, muhtarlık ve ihtiyar heyeti 1933, milletvekili seçme ve seçilme 1934’te tanındı."
+        },
+        {
+          "title": "Ekonomi ve sağlık",
+          "text": "1923 İzmir İktisat Kongresi ulusal ekonomi, yerli üretim ve kalkınma ilkeleri üzerinde durdu. Aşarın kaldırılması köylü üzerindeki yükü azalttı. Kabotaj Kanunu denizlerde ulusal ekonomik egemenliği destekledi. 1929 bunalımıyla üretim yatırımlarında devlet daha etkin oldu ve Birinci Beş Yıllık Sanayi Planı uygulandı. Hıfzıssıhha düzenlemeleri, koruyucu sağlık hizmetleri ve salgınlarla mücadele Cumhuriyet’in sağlık politikalarının parçalarıdır."
+        }
+      ],
+      "cards": [
+        {
+          "front": "Cumhuriyetçilik, halkçılık, laiklik anahtarları nedir?",
+          "back": "Temsil ve seçim, kanun önünde eşitlik, din ve devlet işlerinin ayrılığı."
+        },
+        {
+          "front": "Saltanatın kaldırılması, Cumhuriyet’in ilanı ve halifeliğin kaldırılması hangi yıllardadır?",
+          "back": "Sırasıyla 1922, 1923 ve 1924."
+        },
+        {
+          "front": "Medeni Kanun’un düzenlediği konular nelerdir?",
+          "back": "Aile, evlenme, boşanma ve miras gibi özel hukuk alanları."
+        },
+        {
+          "front": "Tevhid-i Tedrisat ve Millet Mektepleri arasında işlev farkı nedir?",
+          "back": "Öğretim birliği ve yeni harflerle yetişkin okuryazarlığı."
+        },
+        {
+          "front": "Kadınların siyasi hakları hangi sırayla genişledi?",
+          "back": "Belediye 1930, köy yönetimi 1933, milletvekilliği 1934."
+        },
+        {
+          "front": "Aşar ve kabotaj nedir?",
+          "back": "Aşar kaldırılan tarımsal vergidir. Kabotaj yurtiçi deniz taşımacılığı konusunda millî yetki sağlar."
+        }
+      ],
+      "questions": [
+        {
+          "type": "İlke uygulama",
+          "prompt": "Seçilen temsilciler aracılığıyla yönetimin millet iradesine bağlanması hangi ilkenin merkezindedir?",
+          "options": [
+            "Cumhuriyetçilik",
+            "Devletçilik",
+            "Laiklik",
+            "İnkılapçılık"
+          ],
+          "explain": "Cumhuriyetçilik, halkın seçime ve temsil kurumlarına dayanarak yönetimde söz sahibi olmasıyla ilgilidir."
+        },
+        {
+          "type": "İlke uygulama",
+          "prompt": "Bir hükûmet özel girişimin yanı sıra büyük kamu fabrikaları ve ulusal yatırım planlarıyla ekonomiye yön veriyor. Bu yaklaşım hangi ilkeyle doğrudan ilişkilidir?",
+          "options": [
+            "Devletçilik",
+            "Halkçılık",
+            "Laiklik",
+            "Cumhuriyetçilik"
+          ],
+          "explain": "Devletçilik kamu yatırımı ve yönlendirme yoluyla ekonomik gelişmeyi destekler."
+        },
+        {
+          "type": "Kronoloji",
+          "prompt": "Yeni Türk devletinin yönetim düzenine ilişkin gelişmeler hangi seçenekte eskiden yeniye sıralanmıştır?",
+          "options": [
+            "Saltanatın kaldırılması, Ankara’nın başkent oluşu, Cumhuriyet’in ilanı, halifeliğin kaldırılması",
+            "Ankara’nın başkent oluşu, halifeliğin kaldırılması, Cumhuriyet’in ilanı, saltanatın kaldırılması",
+            "Cumhuriyet’in ilanı, saltanatın kaldırılması, halifeliğin kaldırılması, Ankara’nın başkent oluşu",
+            "Halifeliğin kaldırılması, Ankara’nın başkent oluşu, saltanatın kaldırılması, Cumhuriyet’in ilanı"
+          ],
+          "explain": "1922’de saltanat kaldırıldı. 1923 Ekim’de önce Ankara başkent oldu, sonra Cumhuriyet ilan edildi. Halifelik 1924’te kaldırıldı."
+        },
+        {
+          "type": "Hukuk",
+          "prompt": "Resmî nikâh ve aile ilişkilerinin hukuki düzenlenmesi hangi yenilikle sağlandı?",
+          "options": [
+            "Türk Medeni Kanunu",
+            "Soyadı Kanunu",
+            "Kabotaj Kanunu",
+            "Tevhid-i Tedrisat Kanunu"
+          ],
+          "explain": "Medeni Kanun aile hukuku, evlenme ve miras gibi özel hukuk ilişkilerini düzenledi."
+        },
+        {
+          "type": "Amaç",
+          "prompt": "Farklı sistemlere bağlı eğitim kurumlarının ortak idare altında toplanması hangi düzenlemenin hedefidir?",
+          "options": [
+            "Tevhid-i Tedrisat Kanunu",
+            "Üniversite Reformu",
+            "Soyadı Kanunu",
+            "Kabotaj Kanunu"
+          ],
+          "explain": "Tevhid-i Tedrisat eğitimde yönetim birliğini sağladı."
+        },
+        {
+          "type": "Kurum",
+          "prompt": "1929’da yetişkinlere yeni Türk harfleriyle okuma yazma öğretmek için başvurulacak yaygın eğitim kurumu hangisidir?",
+          "options": [
+            "Millet Mektepleri",
+            "Türk Tarih Kurumu",
+            "Darülfünun",
+            "Türk Dil Kurumu"
+          ],
+          "explain": "Millet Mektepleri Harf İnkılabı sonrasında yetişkinlerin okuryazarlığını geliştirmek için açıldı."
+        },
+        {
+          "type": "Kronoloji",
+          "prompt": "Kadınlara tanınan seçme ve seçilme haklarının doğru sırası hangisidir?",
+          "options": [
+            "Belediye, köy yönetimi, milletvekilliği",
+            "Milletvekilliği, belediye, köy yönetimi",
+            "Köy yönetimi, milletvekilliği, belediye",
+            "Belediye, milletvekilliği, köy yönetimi"
+          ],
+          "explain": "Sırasıyla 1930’da belediye, 1933’te köy yönetimi ve 1934’te milletvekilliği hakları geldi."
+        },
+        {
+          "type": "Neden-sonuç",
+          "prompt": "Ürün üzerinden alınan aşarın kaldırılması hangi kesimin doğrudan mali yükünü azalttı?",
+          "options": [
+            "Çiftçilerin",
+            "Liman işletmelerinin",
+            "Yükseköğretim kurumlarının",
+            "Yabancı yatırımcıların"
+          ],
+          "explain": "Aşar tarımsal üretimden alınıyordu. Kaldırılması köylüyü doğrudan etkiledi."
+        },
+        {
+          "type": "Amaç",
+          "prompt": "Türk limanları arasındaki deniz taşımacılığının Türk vatandaşları ve gemilerine bırakılması hangi adımın sonucudur?",
+          "options": [
+            "Kabotaj Kanunu",
+            "Tevhid-i Tedrisat Kanunu",
+            "Türk Medeni Kanunu",
+            "Millet Mektepleri Talimatnamesi"
+          ],
+          "explain": "Kabotaj, ülke içindeki limanlar arasında yolcu ve yük taşımacılığında millî yetki sağlar."
+        },
+        {
+          "type": "Yorum",
+          "prompt": "Hıfzıssıhha çalışmaları, aşı üretimi ve halk sağlığı teşkilatının geliştirilmesi hangi hedefe hizmet eder?",
+          "options": [
+            "Koruyucu sağlık hizmetlerini yaygınlaştırmaya",
+            "Deniz taşımacılığını millîleştirmeye",
+            "Tarih araştırmalarını örgütlemeye",
+            "Medeni hukukta mülkiyeti düzenlemeye"
+          ],
+          "explain": "Bu adımlar hastalıkların önlenmesi ve salgın kontrolünde kurumsallaşmanın örnekleridir."
+        }
+      ]
+    },
+    {
+      "title": "İki savaş arasında Türkiye ve dünya",
+      "page": 144,
+      "summary": "Türkiye iç siyasette çok partili hayatı denedi, dış siyasette egemenlik ve barış amaçlı ilişkiler geliştirdi. Dünyada ekonomik bunalım, kutuplaşma ve saldırgan rejimler yeni savaş ortamını büyüttü.",
+      "sections": [
+        {
+          "title": "Çok partili hayatın adımları",
+          "text": "İlk Meclis Millî Mücadele’yi yönetti. İkinci Meclis Cumhuriyet’in kurulması ve inkılapların önemli bölümünü gerçekleştirdi. Terakkiperver Cumhuriyet Fırkası 1924’te Kazım Karabekir öncülüğünde kuruldu, Şeyh Sait Ayaklanması sonrasında Takrir-i Sükûn ortamında kapatıldı. Serbest Cumhuriyet Fırkası 1930’da Fethi Okyar başkanlığında kuruldu ve aynı yıl kendi kendini feshetti. Menemen Olayı, partinin kapanmasından sonra yaşandı."
+        },
+        {
+          "title": "Lozan’dan kalan sorunlar",
+          "text": "Yunanistan ile nüfus mübadelesinde yerleşiklik sorunu 1930’da çözüme bağlandı. Musul, İngiltere ile görüşmelerin ardından 1926 Ankara Antlaşması’yla Irak’ta kaldı. Fransa ile Hatay’ın statüsü görüşüldü. 1938’de Hatay Devleti kuruldu, 1939’da Türkiye’ye katıldı."
+        },
+        {
+          "title": "Barış ve Boğazlar",
+          "text": "Türkiye 1932’de davet üzerine Milletler Cemiyeti’ne katıldı. Balkan Antantı (1934) batıda Türkiye, Yunanistan, Yugoslavya ve Romanya arasında iş birliği kurdu. Sadabat Paktı (1937) doğuda Türkiye, İran, Irak ve Afganistan’ı bir araya getirdi. Montrö Boğazlar Sözleşmesi (1936) ile Boğazlar Komisyonu kaldırıldı, Türkiye’nin Boğazlarda asker bulundurma yetkisi yeniden tanındı. SSCB ile 1925 Dostluk ve Tarafsızlık Antlaşması ikili ilişkilerin örneğidir."
+        },
+        {
+          "title": "Dünya ekonomisi ve ideolojiler",
+          "text": "Milletler Cemiyeti, Locarno ve Briand-Kellogg Paktı uluslararası barış arayışının örnekleridir. Türkiye, savaşı ulusal politika aracı olarak kullanmamayı hedefleyen Briand-Kellogg Paktı’na 1929’da katıldı. 1929 ekonomik bunalımı New York borsasındaki çöküşün ardından başka ülkelere de yayıldı. İşsizlik, banka krizleri ve ticaret daralması görüldü. İtalya’da faşizm, Almanya’da Nazizm ve SSCB’de Stalin dönemi, farklı tarihsel temeller üzerinde otoriter veya totaliter yönetim biçimlerine örnek verilir."
+        }
+      ],
+      "cards": [
+        {
+          "front": "Terakkiperver ve Serbest Cumhuriyet fırkalarının öne çıkan kurucuları kimlerdir?",
+          "back": "Kazım Karabekir ve Fethi Okyar."
+        },
+        {
+          "front": "Musul sorunu hangi devletle ve hangi belgeyle çözüldü?",
+          "back": "İngiltere ile, 1926 Ankara Antlaşması’yla."
+        },
+        {
+          "front": "Hatay’ın iki aşaması hangileridir?",
+          "back": "1938 Hatay Devleti’nin kuruluşu, 1939 Türkiye’ye katılış."
+        },
+        {
+          "front": "Balkan Antantı ile Sadabat Paktı’nın ortak dinamiği nedir?",
+          "back": "Komşularla bölgesel barış ve güvenliğin güçlendirilmesi."
+        },
+        {
+          "front": "Montrö hangi Lozan düzenini değiştirdi?",
+          "back": "Boğazlar Komisyonu kaldırıldı, Türkiye Boğazlarda asker bulundurma yetkisini yeniden kazandı."
+        },
+        {
+          "front": "1929 bunalımının başlıca ekonomik sonuçları nedir?",
+          "back": "İşsizliğin artması, bankacılık sıkıntıları ve uluslararası ticaretin daralması."
+        }
+      ],
+      "questions": [
+        {
+          "type": "İç siyaset",
+          "prompt": "Fethi Okyar’ın başkanlığında 1930’da kurulup aynı yıl kendi kararıyla faaliyetini sona erdiren parti hangisidir?",
+          "options": [
+            "Serbest Cumhuriyet Fırkası",
+            "Terakkiperver Cumhuriyet Fırkası",
+            "Halk Fırkası",
+            "Millî Kalkınma Partisi"
+          ],
+          "explain": "Serbest Cumhuriyet Fırkası 1930’daki çok partili hayat girişimidir ve kurucusu Fethi Okyar’dır."
+        },
+        {
+          "type": "Zaman çizelgesi",
+          "prompt": "Hatay’ın siyasi statüsündeki doğru sıra hangisidir?",
+          "options": [
+            "Hatay Devleti’nin kurulması, Türkiye’ye katılma",
+            "Türkiye’ye katılma, Hatay Devleti’nin kurulması",
+            "Türkiye’ye katılma, 1926 Ankara Antlaşması ile Irak’a bağlanma",
+            "Milletler Cemiyetine katılma, Türkiye’den ayrılma"
+          ],
+          "explain": "Hatay Devleti 1938’de kuruldu. Hatay meclisinin kararıyla 1939’da Türkiye’ye katıldı."
+        },
+        {
+          "type": "Belge ve sonuç",
+          "prompt": "Boğazlardaki uluslararası komisyonun kaldırılması ve Türkiye’nin bölgede asker bulundurabilmesi hangi düzenlemeyle sağlandı?",
+          "options": [
+            "Montrö Boğazlar Sözleşmesi",
+            "Lozan’ın ilk Boğazlar düzenlemesi",
+            "Balkan Antantı",
+            "Sadabat Paktı"
+          ],
+          "explain": "Montrö, Lozan’daki uluslararası komisyon düzenini değiştirerek Türkiye’nin yetkisini güçlendirdi."
+        },
+        {
+          "type": "Eşleştirme",
+          "prompt": "İran, Irak ve Afganistan ile komşuluk ve güvenliği güçlendirme amacı hangi girişime aittir?",
+          "options": [
+            "Sadabat Paktı",
+            "Balkan Antantı",
+            "Briand-Kellogg Paktı",
+            "Locarno Antlaşmaları"
+          ],
+          "explain": "Sadabat Paktı Türkiye’nin doğusundaki komşularıyla kurduğu bölgesel iş birliğidir."
+        },
+        {
+          "type": "Belge ve sonuç",
+          "prompt": "1926 Ankara Antlaşması’nda hangi konu karara bağlandı?",
+          "options": [
+            "Musul’un Irak’ta kalması",
+            "Hatay’ın Türkiye’ye katılması",
+            "Boğazlar Komisyonunun kaldırılması",
+            "Yunanistan ile mübadelenin sona ermesi"
+          ],
+          "explain": "1926 Ankara Antlaşması İngiltere ve Irak ile Türkiye arasındaki sınır ve Musul meselesini sonuçlandırdı."
+        },
+        {
+          "type": "Yorum",
+          "prompt": "Türkiye’nin bir yandan Balkan komşularıyla, diğer yandan doğu komşularıyla ortak güvenlik taahhütleri oluşturması hangi politikayı gösterir?",
+          "options": [
+            "Sınır güvenliğini uluslararası iş birliğiyle desteklemeyi",
+            "Komşularına yönelik işgal siyaseti yürütmeyi",
+            "Dünya ticaretinden bütünüyle çekilmeyi",
+            "Her iki bölgede aynı siyasi rejimi dayatmayı"
+          ],
+          "explain": "Balkan Antantı ve Sadabat Paktı farklı bölgelerde barış ve güvenlik iş birlikleridir."
+        },
+        {
+          "type": "Neden-sonuç",
+          "prompt": "ABD’deki borsa çöküşünün ardından banka kapanmaları ve işsizliğin diğer ülkelere de yayılması hangi olayı anlatır?",
+          "options": [
+            "1929 Dünya Ekonomik Bunalımı",
+            "Locarno Antlaşmaları",
+            "Balkan Antantı",
+            "Kellogg-Briand Paktı"
+          ],
+          "explain": "New York borsasındaki sarsıntı küresel ekonomik krizin dönüm noktasıydı."
+        },
+        {
+          "type": "Eşleştirme",
+          "prompt": "I. Dünya Savaşı sonrasında devletlerin barışı korumak için oluşturduğu, Türkiye’nin 1932’de davetle katıldığı teşkilat hangisidir?",
+          "options": [
+            "Milletler Cemiyeti",
+            "Birleşmiş Milletler",
+            "NATO",
+            "Avrupa Konseyi"
+          ],
+          "explain": "Milletler Cemiyeti I. Dünya Savaşı sonrasında kuruldu. Türkiye 1932’de üyeliğe kabul edildi."
+        }
+      ]
+    }
+  ]
+}

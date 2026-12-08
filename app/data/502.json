@@ -1,0 +1,769 @@
+{
+  "scope": "MEB Açık Öğretim İngilizce 8 ders kitabındaki beş temanın tamamı. Yabancı Dil ders adının İngilizce seçeneği.",
+  "book": "http://aokul.gov.tr/Kitaplar/Kitaplar/2/16/118/ingilizce_8%20d%C3%B6nem%202022.pdf",
+  "method": [
+    "Bir turda rica, kabul, ret, şikâyet, öneri ve özür için birer özgün cümle kur. Ara verip aynı cümleleri kalıba bakmadan yeniden söyle.",
+    "Haber sorusunda zaman çizgisi çiz. While ile arka plandaki süreci, when veya yalın geçmişle kısa olayı, since ve for ile başlangıç ve süreyi ayır.",
+    "Bir okuma parçası veya ilan için önce soruyu oku. İstenen saat, gerekçe, cihaz işlevi veya sonucu bulduktan sonra en benzer iki seçeneği metindeki kanıtla karşılaştır."
+  ],
+  "units": [
+    {
+      "title": "Favors — Rica ve izin",
+      "page": 8,
+      "summary": "Rica biçimini, resmiyet düzeyini, kabul ve reddi bağlamdan ayırt et. Duyuru ve burs başvurusunda belirli bilgiyi tara.",
+      "sections": [
+        {
+          "title": "Rica ve izin yapıları",
+          "text": "Could you + yalın fiil karşı taraftan bir şey yapmasını ister. Could I + yalın fiil izin alır. Would you mind + V-ing bir eylemi rica eder. Do you mind if I + yalın fiil benim bir şey yapmama itiraz olup olmadığını sorar. Do you mind if I sit here? sorusuna No, go ahead izin verir."
+        },
+        {
+          "title": "Cevap ve resmiyet",
+          "text": "Sure, of course ve I’d be glad to olumlu cevap olabilir. I’m sorry, but I need it myself gerekçe içeren kibar bir rettir. Can I kullanımı daha samimi, May I daha resmî duyulur. Could you ve would you hızlı söylenince d ve y sesleri birleşerek /dʒ/ benzeri ses verebilir."
+        },
+        {
+          "title": "Yardım kuruluşu, ilan ve başvuru",
+          "text": "Charity yardım kuruluşu, donation bağış, volunteer gönüllü, scholarship burs, applicant başvuran, deadline son başvuru tarihidir. İlanda nerede, ne zaman, kimlerin katılabileceği ve son tarih bilgilerini ayır. Başvuru yazısında başvurduğun programı ve uygunluğunu belirt, varsa eklerini an ve nazik bir kapanış yaz."
+        }
+      ],
+      "cards": [
+        {
+          "front": "Could you send it? / Could I borrow it?",
+          "back": "Onu gönderir misiniz? / Onu ödünç alabilir miyim?"
+        },
+        {
+          "front": "Would you mind + ?",
+          "back": "Bir ricada V-ing kullanılır. Would you mind waiting?"
+        },
+        {
+          "front": "Do you mind if I sit here? → No, go ahead.",
+          "back": "Buraya oturmama itirazın var mı? → Hayır, buyur otur."
+        },
+        {
+          "front": "borrow / lend",
+          "back": "Ödünç almak / ödünç vermek."
+        },
+        {
+          "front": "charity / donation / volunteer",
+          "back": "Yardım kuruluşu / bağış / gönüllü."
+        },
+        {
+          "front": "scholarship / deadline",
+          "back": "Burs / son tarih."
+        },
+        {
+          "front": "I’m sorry, but…",
+          "back": "Ardından bir neden gelebilen nazik ret başlangıcı."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Would you mind ___ the door while I carry these bags?",
+          "options": [
+            "holding",
+            "hold",
+            "to hold",
+            "held"
+          ],
+          "explain": "Would you mind yapısının ardından fiil -ing biçiminde gelir.",
+          "type": "Boşluk doldurma"
+        },
+        {
+          "prompt": "A: Do you mind if I use this chair? B: ___. Nobody is sitting there.",
+          "options": [
+            "No, go ahead",
+            "Yes, please leave it alone",
+            "No, I need it right now",
+            "I’m sorry, but the chair is taken"
+          ],
+          "explain": "Nobody is sitting there izin verildiğini destekler. Bu soruya no denmesi bir itiraz olmadığını belirtir.",
+          "type": "Diyalog"
+        },
+        {
+          "prompt": "A: Could you lend me your charger for an hour? B: ___. I have to take it to work now.",
+          "options": [
+            "I’m sorry, but I can’t",
+            "Of course, use it all day",
+            "Sure, it’s yours",
+            "Certainly, take it with you"
+          ],
+          "explain": "İşe götürme zorunluluğu şarj cihazını veremediği anlamına gelir. I’m sorry, but I can’t nazik rettir.",
+          "type": "Diyalog"
+        },
+        {
+          "prompt": "Which question politely asks permission for the speaker?",
+          "options": [
+            "May I come in?",
+            "Could you come in?",
+            "Will you come in tomorrow?",
+            "Why did you come in?"
+          ],
+          "explain": "May I konuşanın kendisi için izin istemesidir. Could you karşı taraftan eylem ister.",
+          "type": "Anlam"
+        },
+        {
+          "prompt": "Could I ___ your dictionary until tomorrow? I’ll return it in the morning.",
+          "options": [
+            "borrow",
+            "lend",
+            "donate",
+            "print"
+          ],
+          "explain": "Konuşan sözlüğü almak ve geri vermek istiyor. Borrow ödünç almak demektir.",
+          "type": "Kelime"
+        },
+        {
+          "prompt": "Where will volunteers meet?",
+          "options": [
+            "At the entrance to the park",
+            "At the school office",
+            "At the visitor centre",
+            "At the bus station"
+          ],
+          "explain": "Metinde buluşma noktası park girişi olarak verilmiştir.",
+          "type": "İlan yorumu",
+          "passage": "Park Clean-up · Saturday, 10 a.m. · Meet at the park entrance. The organisers will provide gloves. Register by Thursday evening."
+        },
+        {
+          "prompt": "Who meets both stated conditions?",
+          "options": [
+            "Mina, 17 years old, applying on 11 May",
+            "Kerem, 17 years old, applying on 16 May",
+            "Leyla, 19 years old, applying on 11 May",
+            "Ege, 15 years old, applying on 10 May"
+          ],
+          "explain": "Mina yaş aralığı içindedir ve son başvuru tarihi olan 12 Mayıs’ı geçmez.",
+          "type": "İlan yorumu",
+          "passage": "Summer Art Scholarship · Applicants must be 16–18 years old. Applications are accepted until 12 May."
+        },
+        {
+          "prompt": "Which is the best opening sentence for a formal scholarship application?",
+          "options": [
+            "I am writing to apply for the Green Valley Scholarship.",
+            "Thanks for bringing me a spare notebook!",
+            "Sorry I can’t come to the party tonight.",
+            "You won’t believe what happened after class."
+          ],
+          "explain": "I am writing to apply resmi bir başvuru amacını doğrudan gösterir.",
+          "type": "İletişim amacı"
+        },
+        {
+          "prompt": "A: ___ B: Certainly. It’s on the second floor, opposite the lift.",
+          "options": [
+            "Could you tell me where the office is?",
+            "Would you mind calling me tomorrow?",
+            "Could I borrow your umbrella?",
+            "Do you mind if I open the window?"
+          ],
+          "explain": "On the second floor ve opposite the lift yer belirtir. Dolaylı soruda where the office is dizilişi kullanılır.",
+          "type": "Diyalog"
+        }
+      ]
+    },
+    {
+      "title": "News Stories — Haber ve olay sırası",
+      "page": 24,
+      "summary": "Geçmiş olayları zaman sırasına koy, arka planı kısa olaydan ayır, haberi anlamını koruyarak farklı sözlerle anlat.",
+      "sections": [
+        {
+          "title": "Geçmiş zamanlar ve zaman ifadeleri",
+          "text": "Past continuous was/were + V-ing belli anda sürmekte olan olaydır. Past simple tamamlanan olayı anlatır. While I was making tea, the bell rang cümlesinde çay yapmak sürerken zil çaldı. Had + V3 geçmişteki iki olaydan daha önce gerçekleşeni gösterebilir. Have/has + V3 ile şimdiye uzanan sürede for a period, başlangıçta since a point kullanılır."
+        },
+        {
+          "title": "Bağlaçlar ve yeniden anlatma",
+          "text": "While ve meanwhile eşzamanlılığı, before ve after sırayı, although karşıtlığı, because nedeni gösterir. Fortunately olumlu bir sonucu, unfortunately olumsuz bir sonucu işaretler. Paraphrase yaparken kişi, miktar, zaman ve neden aynı kalır. The roads closed due to snow ifadesi Snow forced the roads to close şeklinde aktarılabilir."
+        },
+        {
+          "title": "Haberin yapısı",
+          "text": "Headline başlık, eyewitness görgü tanığı, rescue kurtarma, injured yaralı, survivor hayatta kalan demektir. Önce what, who, where, when ile ana olayı yakala. Ardından how ve why ile gelişmeyi kur. Cümleler arasında first, later, meanwhile ve finally gibi geçişleri izle."
+        }
+      ],
+      "cards": [
+        {
+          "front": "While I was waiting, the bus arrived.",
+          "back": "Ben beklerken otobüs geldi. Süren eylem + kısa olay."
+        },
+        {
+          "front": "while / meanwhile",
+          "back": "… iken / bu sırada."
+        },
+        {
+          "front": "before / after / although",
+          "back": "… önce / … sonra / … rağmen."
+        },
+        {
+          "front": "since May / for two months",
+          "back": "Mayıstan beri / iki aydır."
+        },
+        {
+          "front": "fortunately / unfortunately",
+          "back": "Neyse ki / maalesef."
+        },
+        {
+          "front": "headline / eyewitness / survivor",
+          "back": "Haber başlığı / görgü tanığı / hayatta kalan."
+        },
+        {
+          "front": "paraphrase",
+          "back": "Anlamı koruyup farklı sözcüklerle yeniden ifade etmek."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "While we ___ for the bus, we heard a loud crash.",
+          "options": [
+            "were waiting",
+            "wait",
+            "have waited",
+            "were wait"
+          ],
+          "explain": "Bekleme, kaza sesi duyulduğu anda sürüyordu. While ve were waiting birlikte arka planı kurar.",
+          "type": "Boşluk doldurma"
+        },
+        {
+          "prompt": "Nora was walking home when her phone ___.",
+          "options": [
+            "rang",
+            "was ring",
+            "has been ringing",
+            "rings"
+          ],
+          "explain": "Telefonun çalması geçmişte yürüyüş sırasında ortaya çıkan kısa olaydır. Rang, ring fiilinin geçmiş hâlidir.",
+          "type": "Boşluk doldurma"
+        },
+        {
+          "prompt": "A: How long have you worked at the local newspaper? B: ___.",
+          "options": [
+            "For three years",
+            "Three years ago",
+            "At nine o’clock",
+            "Every morning"
+          ],
+          "explain": "How long süreyi sorar. For three years üç yıldır demektir.",
+          "type": "Boşluk doldurma"
+        },
+        {
+          "prompt": "The shop was full of smoke. ___, everyone left safely.",
+          "options": [
+            "Fortunately",
+            "Meanwhile",
+            "Although",
+            "Before"
+          ],
+          "explain": "Herkesin güvenle çıkması olumlu gelişmedir. Fortunately bunu ifade eder.",
+          "type": "Boşluk doldurma"
+        },
+        {
+          "prompt": "Which sentence means “Although the team arrived late, it completed the search before dark”?",
+          "options": [
+            "The team got there late but finished the search before dark.",
+            "The team stopped the search because it arrived after dark.",
+            "The team arrived early and finished the search late.",
+            "The team never finished the search."
+          ],
+          "explain": "The team got there late, but… orijinal cümledeki gecikmeyi, tamamlanmayı ve karşıtlığı korur.",
+          "type": "Anlam"
+        },
+        {
+          "prompt": "Why was the road closed?",
+          "options": [
+            "A tree fell across it.",
+            "The firefighters were giving a talk.",
+            "The mayor was visiting a school.",
+            "A bus had its doors open."
+          ],
+          "explain": "İlk cümle yolu kapatan olay olarak ağacın devrilmesini verir.",
+          "type": "Paragraf",
+          "passage": "A tree fell across River Road during a storm on Tuesday, blocking both lanes. Firefighters removed it before midday, and the road reopened at one."
+        },
+        {
+          "prompt": "A: ___ B: On Tuesday morning. The crew repaired the damage by noon.",
+          "options": [
+            "When did the accident happen?",
+            "How long had they worked here?",
+            "What damage did they repair?",
+            "Why did the builders leave?"
+          ],
+          "explain": "On Tuesday morning bir zaman noktasıdır. When bir olayın zamanını sorar.",
+          "type": "Diyalog"
+        },
+        {
+          "prompt": "The reporter rang the mayor’s office. ___, her colleague interviewed the driver.",
+          "options": [
+            "Meanwhile",
+            "Therefore",
+            "Unfortunately",
+            "Although"
+          ],
+          "explain": "İki eylemin aynı zamanda yürüdüğünü belirtmek için meanwhile kullanılır.",
+          "type": "Boşluk doldurma"
+        },
+        {
+          "prompt": "Choose the order. I. Finally, the bus arrived. II. First, we heard the station announcement. III. Then, we waited at the new stop.",
+          "options": [
+            "II – III – I",
+            "III – II – I",
+            "I – III – II",
+            "II – I – III"
+          ],
+          "explain": "First, then ve finally sırasıyla II, III ve I cümlelerinde yer alır.",
+          "type": "Paragraf sıralama"
+        }
+      ]
+    },
+    {
+      "title": "Alternative Energy — Alternatif enerji",
+      "page": 40,
+      "summary": "Enerji kaynağını tanımından bul, çevre sorunlarını etkileri ve çözüm önerileriyle eşleştir. Okuduklarını kısa özet veya resmî şikâyete dönüştür.",
+      "sections": [
+        {
+          "title": "Enerji ve kaynaklar",
+          "text": "Solar güneş, wind rüzgâr, geothermal yerin iç ısısı, wave dalga, hydropower hareketli sudan elde edilen enerji. Renewable doğal olarak yenilenebilen, fossil fuels kömür, petrol ve doğal gaz gibi fosil yakıtlardır. Bir kaynak tanımını okurken ana ipucunu bul. Turbine ve flowing air rüzgârı, sunlight güneşi işaret eder."
+        },
+        {
+          "title": "Sorun, etki ve çözüm",
+          "text": "Litter çevreye atılmış çöp, air pollution hava kirliliği, greenhouse gas emissions sera gazı salımları, energy efficiency enerji verimliliği, climate change iklim değişikliğidir. Public transport toplu taşıma, insulate yalıtmak, reduce consumption tüketimi azaltmak. Bir çözüm önerisinin gerçekten verilen soruna yanıt olup olmadığını denetle."
+        },
+        {
+          "title": "Özet ve resmî şikâyet",
+          "text": "Özet ana fikir ve kilit ayrıntıları kısaltarak aktarır. The report says that… yapısı görüş veya bilgiyi kaynağına bağlar. Şikâyette I am writing about… ile konuyu, Could the council…? veya We suggest… ile uygulanabilir çözümü, I would appreciate… ile beklentiyi belirt."
+        }
+      ],
+      "cards": [
+        {
+          "front": "solar / wind / wave energy",
+          "back": "Güneş / rüzgâr / dalga enerjisi."
+        },
+        {
+          "front": "geothermal energy",
+          "back": "Yerkürenin iç ısısından elde edilen enerji."
+        },
+        {
+          "front": "renewable / fossil fuel",
+          "back": "Yenilenebilir / fosil yakıt."
+        },
+        {
+          "front": "litter / air pollution",
+          "back": "Çevreye atılmış çöp / hava kirliliği."
+        },
+        {
+          "front": "energy efficiency",
+          "back": "Enerji verimliliği."
+        },
+        {
+          "front": "greenhouse gas emissions",
+          "back": "Sera gazı salımları."
+        },
+        {
+          "front": "I am writing to report…",
+          "back": "… bildirmek için yazıyorum. Resmî bir şikâyet başlangıcı."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "The community gets heat from deep underground. It uses ___ energy.",
+          "options": [
+            "geothermal",
+            "solar",
+            "wave",
+            "wind"
+          ],
+          "explain": "Yerin derinindeki ısı geothermal enerjinin kaynağıdır.",
+          "type": "Kelime"
+        },
+        {
+          "prompt": "Which option is a fossil fuel?",
+          "options": [
+            "Coal",
+            "Sunlight",
+            "Wind",
+            "Ocean waves"
+          ],
+          "explain": "Coal kömürdür ve fosil yakıttır. Diğerleri doğal olarak yenilenebilen enerji kaynaklarıdır.",
+          "type": "Kelime"
+        },
+        {
+          "prompt": "Large turbines turn when moving air pushes their blades. What is the source?",
+          "options": [
+            "Wind energy",
+            "Geothermal energy",
+            "Wave energy",
+            "Solar energy"
+          ],
+          "explain": "Moving air rüzgârı tanımlar. Türbin kanatları hava akımıyla döner.",
+          "type": "Kelime"
+        },
+        {
+          "prompt": "A: Why should we insulate the old buildings? B: ___.",
+          "options": [
+            "It can reduce the energy needed to keep them warm.",
+            "It makes people leave more litter in the park.",
+            "It increases the amount of heat lost from them.",
+            "It means the buildings will always need more fuel."
+          ],
+          "explain": "Isı yalıtımı, aynı sıcaklığı korumak için gereken enerji miktarını azaltabilir.",
+          "type": "Diyalog"
+        },
+        {
+          "prompt": "What do residents suggest?",
+          "options": [
+            "Installing more waste bins",
+            "Closing the park every afternoon",
+            "Removing the park benches",
+            "Building a road through the park"
+          ],
+          "explain": "Öneri son cümleyle açıkça verilir. More bins daha çok çöp kutusudur.",
+          "type": "Paragraf",
+          "passage": "Residents say litter collects near the park entrance on busy days. They ask the council for more waste bins near the entrance and picnic tables."
+        },
+        {
+          "prompt": "Which sentence is suitable for raising a concern with the local council?",
+          "options": [
+            "I am writing to report broken recycling bins on Hill Street.",
+            "The weather was lovely when we went to Hill Street.",
+            "You won a free ticket in our prize draw last week.",
+            "I went to my friend’s house after the show."
+          ],
+          "explain": "Resmî şikâyetin başında sorun ve yeri açıkça belirtilir.",
+          "type": "İletişim amacı"
+        },
+        {
+          "prompt": "Which statement best summarises the passage?",
+          "options": [
+            "The school took two steps to use less energy.",
+            "The school stopped reading its electricity bills.",
+            "The school closed because of a power cut.",
+            "The school decided to use coal for all heating."
+          ],
+          "explain": "Isıtma programı ve verimli lambalar tek amaca yönelen iki işlemdir.",
+          "type": "Paragraf",
+          "passage": "A school found that its lights and heating used too much energy. It replaced old bulbs and programmed the heating to switch off when classrooms were empty."
+        },
+        {
+          "prompt": "A: My neighbours complain that the street has too much traffic and exhaust. B: ___.",
+          "options": [
+            "The town could improve its bus service.",
+            "The town could remove the last bus route.",
+            "The town could encourage more one-person car journeys.",
+            "The town could burn more coal close to the street."
+          ],
+          "explain": "Daha kullanışlı toplu taşıma, özel araç kullanımını ve egzozu azaltmaya yardımcı olabilir.",
+          "type": "Diyalog"
+        },
+        {
+          "prompt": "Which term describes energy obtained from sunlight?",
+          "options": [
+            "Solar power",
+            "Wave power",
+            "Wind power",
+            "Geothermal power"
+          ],
+          "explain": "Sunlight güneş ışığı, solar power güneş enerjisidir.",
+          "type": "Kelime"
+        }
+      ]
+    },
+    {
+      "title": "Technology — Teknoloji ve etkileri",
+      "page": 54,
+      "summary": "Cihazı işleviyle eşleştir, teknolojinin avantaj ve sakıncalarını bağlaçlarla anlat, yapılacak bir işi başkasına yaptırmayı ifade et.",
+      "sections": [
+        {
+          "title": "Cihazlar ve internet sözcükleri",
+          "text": "Drone, uzaktan yönetilebilen veya programlanmış bir rotayı izleyebilen hava aracıdır. Fitness tracker aktiviteyi izler, security camera güvenlik için görüntü alır, 3D printer katmanlarla nesne üretir. Browser tarayıcı, hyperlink bağlantı, search box arama kutusu, navigation menu gezinme menüsü demektir."
+        },
+        {
+          "title": "Bağlaç ve düşünce düzeni",
+          "text": "However karşıtlık, moreover ekleme, therefore sonuç, for example örnek, then sıralama bildirir. A smartwatch is useful. However, it needs frequent charging cümleleri önce yararı, sonra sakıncayı verir. Bir tartışma yazısında iki yönü gerekçeli biçimde ele al. Ürün açıklamasında ürünün nasıl çalıştığını ve bir kullanıcının hangi ihtiyacını karşılayacağını belirt."
+        },
+        {
+          "title": "Yaptırma, tepki ve ton",
+          "text": "Have/get + nesne + V3 bir işi ayarlayarak başkasına yaptırmayı anlatır. I had my laptop repaired bilgisayarı tamir ettirdim demektir. Cihazla ilgili şaşırıyorsan Really?, ilgileniyorsan That sounds interesting gibi uygun tepki ver. Sözlükten technology gibi kelimelerin vurgulu hecesini kontrol et."
+        }
+      ],
+      "cards": [
+        {
+          "front": "fitness tracker / drone",
+          "back": "Aktivite takip cihazı / uzaktan yönetilebilen veya programlanabilen hava aracı."
+        },
+        {
+          "front": "hyperlink / browser",
+          "back": "Tıklanabilir bağlantı / tarayıcı."
+        },
+        {
+          "front": "search box / navigation menu",
+          "back": "Arama kutusu / gezinme menüsü."
+        },
+        {
+          "front": "however / moreover",
+          "back": "Ancak / ayrıca."
+        },
+        {
+          "front": "therefore / for example",
+          "back": "Bu nedenle / örneğin."
+        },
+        {
+          "front": "have the screen replaced",
+          "back": "Ekranı değiştirtmek."
+        },
+        {
+          "front": "That sounds interesting.",
+          "back": "Kulağa ilginç geliyor. İlgi belirten tepki."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "The device is easy to carry. ___, its battery runs out quickly.",
+          "options": [
+            "However",
+            "Moreover",
+            "Therefore",
+            "For example"
+          ],
+          "explain": "Taşınabilirlik olumlu, kısa pil süresi olumsuz bir noktadır. Aralarındaki karşıtlığı however taşır.",
+          "type": "Boşluk doldurma"
+        },
+        {
+          "prompt": "The office printer stopped working, so I had it ___ yesterday.",
+          "options": [
+            "repaired",
+            "repair",
+            "repairing",
+            "to repair"
+          ],
+          "explain": "Have + nesne + V3 yapısıyla işin başka biri tarafından yapıldığı ifade edilir.",
+          "type": "Boşluk doldurma"
+        },
+        {
+          "prompt": "Which device records your steps and can track your heart rate during exercise?",
+          "options": [
+            "A fitness tracker",
+            "A 3D printer",
+            "A game console",
+            "A wireless router"
+          ],
+          "explain": "Adım ve kalp atış hızı izleme fitness tracker işlevleridir.",
+          "type": "Kelime"
+        },
+        {
+          "prompt": "A word or image you can click to go to another page is a ___.",
+          "options": [
+            "hyperlink",
+            "password",
+            "headset",
+            "battery"
+          ],
+          "explain": "Başka sayfaya yönlendiren tıklanabilir bağlantı hyperlink olarak adlandırılır.",
+          "type": "Kelime"
+        },
+        {
+          "prompt": "A: These glasses show directions while you walk. B: ___. How do they work?",
+          "options": [
+            "That sounds interesting",
+            "Never mind, let’s forget it",
+            "I did not ask about any device",
+            "I am sorry for being late"
+          ],
+          "explain": "Nasıl çalıştığını sormak merakı gösterir. That sounds interesting doğal bir ilgi ifadesidir.",
+          "type": "Diyalog"
+        },
+        {
+          "prompt": "What disadvantage does the writer mention?",
+          "options": [
+            "Longer hours spent in front of screens",
+            "Difficulty taking a bus to work",
+            "Losing all training materials",
+            "Having to meet more people face to face"
+          ],
+          "explain": "Ancak anlamındaki however sonrasında uzun ekran süresinden söz edilir.",
+          "type": "Paragraf",
+          "passage": "Working online helps my team spend less time travelling. We can also share training materials quickly. However, we now spend more hours in front of screens."
+        },
+        {
+          "prompt": "The device was not charging. ___, we used a different cable to continue the test.",
+          "options": [
+            "Therefore",
+            "Nevertheless",
+            "Furthermore",
+            "In contrast"
+          ],
+          "explain": "Cihazın şarj olmaması nedeniyle başka kablo kullanıldı. Therefore nedenin ardından sonucu verir.",
+          "type": "Boşluk doldurma"
+        },
+        {
+          "prompt": "A: What can this small camera do at night? B: ___.",
+          "options": [
+            "It can record clear images in the dark.",
+            "It was more expensive than a watch.",
+            "It will be on sale at three.",
+            "It is several years old."
+          ],
+          "explain": "Soru cihazın gece hangi işlevi yerine getirdiğini soruyor. Karanlıkta kayıt özelliği uygundur.",
+          "type": "Diyalog"
+        },
+        {
+          "prompt": "Which sentence means someone else replaced Aya’s phone screen for her?",
+          "options": [
+            "Aya had her phone screen replaced.",
+            "Aya replaced her phone screen herself.",
+            "Aya decided to buy another phone.",
+            "Aya has a different screen on her desk."
+          ],
+          "explain": "Had + nesne + V3 ekranın başka biri tarafından değiştirildiği anlamına gelir.",
+          "type": "Anlam"
+        }
+      ]
+    },
+    {
+      "title": "Manners — Görgü, dilek ve özür",
+      "page": 68,
+      "summary": "Görgü davranışını, şimdiki dileği, geçmiş pişmanlığını ve özrü bağlamdan ayırt et. Kültürler arası karşılaştırmada verilen bilgiye dayan.",
+      "sections": [
+        {
+          "title": "Şimdiki ve geçmişe yönelik dilek",
+          "text": "I wish I knew the answer şu anda cevabı bilmediğimi, bilmek istediğimi söyler. Wish + past simple şimdiki gerçekliğin tersini veya istenen farklılığı ifade edebilir. I wish I had answered sooner geçmişte farklı davranmış olma isteğidir. Wish + had + V3 gerçekleşmiş geçmişe yönelik pişmanlıktır. If only benzer işlevi daha güçlü bir tonla verebilir."
+        },
+        {
+          "title": "Davranış değişikliği, özür ve pişmanlık",
+          "text": "I wish you would lower your voice davranışın değişmesini istemektir. I shouldn’t have interrupted kesmekten pişman olduğunu belirtir. I’m sorry for interrupting veya Please accept my apology özür dilemedir. No problem ve I appreciate your apology özre uygun yanıtlardır."
+        },
+        {
+          "title": "Görgü ve kültürel bağlam",
+          "text": "Manners görgü ve davranış biçimleri, polite kibar, rude kaba, respectful saygılı, considerate düşünceli demektir. One custom may differ from another kültürler arasında uygulamaların değişebildiğini gösterir. Bir metin veya tabloda sınanan davranışı doğrudan verilen satırdan bul. Kişisel mektupta olayı, hislerini ve bundan sonra ne yapmak istediğini ayrı cümlelerle anlat."
+        }
+      ],
+      "cards": [
+        {
+          "front": "I wish I had more time.",
+          "back": "Keşke daha çok zamanım olsa. Şimdiki dilek."
+        },
+        {
+          "front": "I wish I had waited.",
+          "back": "Keşke bekleseydim. Geçmiş pişmanlık."
+        },
+        {
+          "front": "I wish you would listen.",
+          "back": "Keşke dinlesen. Davranış değişikliği dileği."
+        },
+        {
+          "front": "If only I had known!",
+          "back": "Keşke bilseydim! Geçmişe güçlü dilek."
+        },
+        {
+          "front": "I’m sorry for arriving late.",
+          "back": "Geç kaldığım için özür dilerim."
+        },
+        {
+          "front": "I shouldn’t have interrupted.",
+          "back": "Sözünü kesmemeliydim. Pişmanlık."
+        },
+        {
+          "front": "polite / rude / considerate",
+          "back": "Kibar / kaba / düşünceli."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "I don’t know my neighbour’s name. I wish I ___ it now.",
+          "options": [
+            "knew",
+            "know",
+            "had known yesterday",
+            "will know"
+          ],
+          "explain": "Now ve don’t know mevcut durumun tersine bir dilek kurar. Wish + knew uygundur.",
+          "type": "Boşluk doldurma"
+        },
+        {
+          "prompt": "I forgot my notes before yesterday’s speech. I wish I ___ them into my bag the night before.",
+          "options": [
+            "had put",
+            "putting",
+            "would put",
+            "have put"
+          ],
+          "explain": "Dün gerçekleşmiş olaydan pişmanlık anlatılır. Wish + had + V3 kullanılır.",
+          "type": "Boşluk doldurma"
+        },
+        {
+          "prompt": "You keep interrupting while I’m speaking. I wish you ___ until I’ve finished.",
+          "options": [
+            "would wait",
+            "had waited yesterday",
+            "waiting",
+            "will waited"
+          ],
+          "explain": "Şu anda tekrarlanan bir davranışın değişmesi isteniyor. Wish + would wait uygundur.",
+          "type": "Boşluk doldurma"
+        },
+        {
+          "prompt": "A: I’m sorry for raising my voice earlier. B: ___.",
+          "options": [
+            "I appreciate your apology.",
+            "How often do you use it?",
+            "It was built in 2015.",
+            "I would rather visit the museum."
+          ],
+          "explain": "İlk konuşmacı özür diliyor. I appreciate your apology özrü kabul eden bir tepkidir.",
+          "type": "Diyalog"
+        },
+        {
+          "prompt": "Which sentence expresses regret about what the speaker did?",
+          "options": [
+            "I shouldn’t have interrupted the presenter.",
+            "I hope to meet the presenter next week.",
+            "I usually listen to presentations after school.",
+            "I will ask a question later."
+          ],
+          "explain": "Shouldn’t have + V3 geçmişteki söz kesme davranışının yanlış görüldüğünü belirtir.",
+          "type": "Anlam"
+        },
+        {
+          "prompt": "Which action is considered polite in this workshop?",
+          "options": [
+            "Putting tools back after use",
+            "Keeping your phone on loud",
+            "Leaving tools on the floor",
+            "Talking over other speakers"
+          ],
+          "explain": "Oda kuralları aletleri geri yerleştirmenin diğer katılımcıların yararına olduğunu söylüyor.",
+          "type": "Paragraf",
+          "passage": "Our workshop has three shared rules. Wait for someone to finish speaking, set your phone to silent and return tools to their shelves so the next person can find them."
+        },
+        {
+          "prompt": "A: I broke your cup. ___. It slipped out of my hand. B: It’s all right.",
+          "options": [
+            "I didn’t mean to",
+            "I’m glad to hear it",
+            "I don’t mind at all",
+            "I can’t wait to do it"
+          ],
+          "explain": "I didn’t mean to bir davranışın kasıtlı olmadığını açıklayan özür ifadesidir.",
+          "type": "Diyalog"
+        },
+        {
+          "prompt": "Offering your seat to someone who has difficulty standing is an example of being ___.",
+          "options": [
+            "considerate",
+            "rude",
+            "impatient",
+            "careless"
+          ],
+          "explain": "Başkasının ihtiyacını düşünüp yer vermek considerate, yani düşünceli olmaktır.",
+          "type": "Kelime"
+        },
+        {
+          "prompt": "Why did Ezra write the note?",
+          "options": [
+            "To apologise and explain why he left",
+            "To invite his friends to another dinner",
+            "To ask for directions to a hospital",
+            "To announce a change in the dinner time"
+          ],
+          "explain": "Sorry ve olayın sebebini bildiren family needed help bağlamı özür ve açıklama amacını gösterir.",
+          "type": "Paragraf",
+          "passage": "Dear Nisa, I’m sorry I left dinner without saying goodbye. My family needed help, and I had to leave at once. I hope we can meet again soon. Ezra."
+        }
+      ]
+    }
+  ]
+}

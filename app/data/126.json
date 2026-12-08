@@ -1,0 +1,647 @@
+{
+  "scope": "MEB kataloğu: 11. sınıf Felsefe ders kitabı, basılı s. 105’ten sonuna. Edebiyat ve Felsefe, Hayatın Anlamı, Hukuk ve Felsefe üniteleri.",
+  "book": "http://aokul.gov.tr/Kitaplar/Kitaplar/2/11/182/FELSEFE%2011.pdf",
+  "method": [
+    "Her ünitede önce problemi bir soruya çevir. Bir görüşü yazarken savını, gerekçesini ve örneğini üç ayrı cümleye yerleştir.",
+    "Filozofları isim yerine ayırt edici ipucuyla öğren. Örneğin ‘seçim ve sorumluluk’, ‘absürt ve başkaldırı’ ya da ‘cehalet örtüsü’ kartını görüp görüşü anlat.",
+    "Paragraf sorusunda önce savı kendi kelimelerinle özetle. Sonra metnin söylediği, metinden çıkarılabilecek ve dışarıdan eklenen iddiaları kontrol et."
+  ],
+  "units": [
+    {
+      "title": "Edebiyat ve felsefe",
+      "page": 106,
+      "summary": "Basılı s. 105–136. Dil ve anlam ortak zemindir. Edebiyatta estetik anlatım, felsefede kavram ve gerekçe öne çıkar. Felsefi problemi metinden belirle ve anlatım araçlarının işlevini yorumla.",
+      "sections": [
+        {
+          "title": "Dil, düşünce ve estetik anlatım",
+          "text": "Dil düşünceyi ifade etmeyi sağlar ve düşüncenin biçimlenmesine de katılır. Humboldt bu üretici rolü vurgular. Felsefe kavramlar, mantıksal tutarlılık ve gerekçeli açıklama üretir. Edebiyat imge, biçim ve estetik deneyime ağırlık verir. İki etkinlik de yazarın yaratıcılığını, dilin işlenmesini ve metin bütünlüğünü kullanır. İçinde geliştikleri toplumsal ve tarihsel koşullardan etkilenirler ve onları etkileyebilirler."
+        },
+        {
+          "title": "Edebî eseri felsefi okumak",
+          "text": "Bir romanın karakteri, olay örgüsü veya bakış açısı bir düşünceyi somut durumda sınamaya yardım eder. Örneğin kahramanın kişisel vicdanı ile yasa arasında kalması adaletin, insanlardan uzaklaşması yabancılaşmanın sorgulanmasına açılır. Felsefi okuma önce metnin ortaya çıkardığı soruyu belirler, sonra metinden destek alarak olası görüşleri değerlendirir. Bir edebî eserin felsefi derinliği olabilir. Felsefi sorgulama bütün eserler için bir tür koşulu değildir."
+        },
+        {
+          "title": "Karakter ve problem ilişkisi",
+          "text": "Kitapta Odysseus akıl ve strateji, Gregor Samsa yabancılaşma, Raskolnikov suç ve vicdan, Don Kişot hayal ile gerçek arasındaki çatışma, İnce Memed adalet, Selim Işık kimlik ve varoluş için örneklenir. Felsefi roman veya şiir, düşünsel soruyu edebî biçimin içinde deneyimlemeyi sağlar. Çalışırken karakterin eyleminin hangi kavrama bağlandığını gerekçeyle açıkla."
+        },
+        {
+          "title": "Felsefede anlatım araçları",
+          "text": "Metafor benzerlik üzerinden soyut bir düşünceyi anlaşılır kılar. Platon’un mağarası görünüş ve bilgi, Locke’un boş levhası deneyim, Herakleitos’un ırmağı değişim için ipucudur. İroni söylenen ile sorgulatılmak istenen arasında bir gerilim kurar. Sokrates’in bildiğini iddia eden kişiye sorular yöneltmesi varsayımları görünür kılar. Mizah ve betimleme okurun dikkatini ve hayal gücünü çalıştırabilir. Felsefi argümanı belirlerken araçtan önce sav ile gerekçenin bağlantısını denetle."
+        }
+      ],
+      "cards": [
+        {
+          "front": "Edebiyat ve felsefenin ortak zemini nedir?",
+          "back": "Dili kullanarak insanı ve dünyayı anlamlandırmaları."
+        },
+        {
+          "front": "Humboldt’un dil hakkındaki temel vurgusu nedir?",
+          "back": "Dil düşünceyi taşır ve onun biçimlenmesine etkin olarak katılır."
+        },
+        {
+          "front": "Felsefi okuma edebî olay örgüsüne hangi soruyu yöneltir?",
+          "back": "Karakter ve olaylar hangi temel kavramı ya da problemi tartışmaya açıyor?"
+        },
+        {
+          "front": "Raskolnikov, Gregor Samsa ve Don Kişot hangi temalarla örneklenir?",
+          "back": "Suç ve vicdan, yabancılaşma, hayal-gerçek çatışması."
+        },
+        {
+          "front": "Platon’un mağarası ve Locke’un boş levhası neyi düşünmeye yöneltir?",
+          "back": "Mağara görünüş ve gerçek bilgiye, boş levha bilginin deneyimle oluşmasına yöneltir."
+        },
+        {
+          "front": "Metafor ve ironi nasıl ayrılır?",
+          "back": "Metafor düşünceyi benzerlikle somutlaştırır. İroni ifade ile amaç arasındaki farkla sorgulatır."
+        },
+        {
+          "front": "İnce Memed ve Selim Işık hangi sorulara örnek olur?",
+          "back": "İnce Memed adalet, Selim Işık kimlik ve varoluş problemlerine açılır."
+        },
+        {
+          "front": "Herakleitos’un ırmak imgesinin felsefi işlevi nedir?",
+          "back": "Değişimi ve aynı görünen şeylerin süreklilik sorununu somutlaştırır."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Bir romanda insanın özgürlüğü, kahramanın bir dizi zor kararı aracılığıyla ele alınıyor. Bu örnek edebiyatın felsefeye nasıl katkı sağladığını gösterir?",
+          "options": [
+            "Soyut bir sorunu yaşanabilir bir durum içinde görünür kılar.",
+            "Her felsefi görüşü yeterli gerekçe olmadan kanıtlar.",
+            "Karakterin bütün seçimlerini ahlaken doğru hâle getirir.",
+            "Felsefi kavramları yalnızca olay sırasına indirger."
+          ],
+          "explain": "Kurgudaki seçimler, soyut özgürlük sorusunu somut bir bağlama taşır.",
+          "type": "Yorum"
+        },
+        {
+          "prompt": "Bir filozofun kavramları tanımlayıp öncüllerin ulaştığı sonucu tartışması hangi yönü öne çıkarır?",
+          "options": [
+            "Mantıksal temellendirme",
+            "Estetik haz",
+            "Olay örgüsünün gerilimi",
+            "Anlatıcı değişimi"
+          ],
+          "explain": "Kavram, öncül ve sonuç felsefi gerekçelendirmenin öğeleridir.",
+          "type": "Kavram"
+        },
+        {
+          "prompt": "Edebiyat ve felsefe için aşağıdaki ifadelerden hangisi ortak özellik belirtir?",
+          "options": [
+            "Dil aracılığıyla insana ve dünyaya bakış kazandırmaları",
+            "Yalnızca soyut ve teknik kavramlarla yazılmaları",
+            "Estetik hazzı aynı derecede birincil amaç saymaları",
+            "Gerçekliği sadece kurmaca kişiler yoluyla ele almaları"
+          ],
+          "explain": "İki alanın ortak zemini dildir. Öncelikleri ve yöntemleri farklılaşır.",
+          "type": "Yorum"
+        },
+        {
+          "prompt": "Edebiyat ve Felsefe ünitesindeki örneklere göre Raskolnikov hangi soruna en doğrudan bağlanır?",
+          "options": [
+            "Suç ve vicdan",
+            "Hayal ve gerçek çatışması",
+            "Akıl ve strateji",
+            "Toplumsal yabancılaşma"
+          ],
+          "explain": "Raskolnikov’un suç sonrası yaşadığı iç sorgulama vicdan temasına açılır.",
+          "type": "Eşleştirme"
+        },
+        {
+          "prompt": "Kitapta yabancılaşmayı örnekleyen edebî karakter hangisidir?",
+          "options": [
+            "Gregor Samsa",
+            "Odysseus",
+            "Don Kişot",
+            "Raskolnikov"
+          ],
+          "explain": "Gregor Samsa’nın kendisi ve çevresiyle bağlarının kırılması yabancılaşma örneğidir.",
+          "type": "Eşleştirme"
+        },
+        {
+          "prompt": "Hayal ile gerçeklik arasındaki gerilimi kitaptaki hangi karakter temsil eder?",
+          "options": [
+            "Don Kişot",
+            "İnce Memed",
+            "Selim Işık",
+            "Odysseus"
+          ],
+          "explain": "Don Kişot’un dünyayı şövalye anlatıları üzerinden kavraması hayal-gerçek çatışmasını gösterir.",
+          "type": "Eşleştirme"
+        },
+        {
+          "prompt": "Bir düşünür edinilen bilgileri, doğduğunda yazısız olup deneyimle dolan bir levha üzerinden anlatır. Bu kullanımın işlevi nedir?",
+          "options": [
+            "Soyut bir bilgi görüşünü metaforla somutlaştırmak",
+            "Ampirik verileri bir deneyde sayısal olarak sınamak",
+            "İddianın doğruluğunu öyküdeki benzerlikle kesin kanıtlamak",
+            "Bir karakterin olay örgüsünü kronolojik dizmek"
+          ],
+          "explain": "Boş levha metaforu düşünceyi anlaşılır kılar. Savı sınamak için gerekçeler ayrıca gerekir.",
+          "type": "Yorum"
+        },
+        {
+          "prompt": "Görünüşle gerçek bilgi arasındaki farkı düşünmeye yönelten mağara örneği hangi filozofa aittir?",
+          "options": [
+            "Platon",
+            "Locke",
+            "Herakleitos",
+            "Descartes"
+          ],
+          "explain": "Mağara anlatısında gölgeler, görüneni gerçek sanma sorununu açar.",
+          "type": "Eşleştirme"
+        },
+        {
+          "prompt": "Bir söyleşide konuşmacı kendisini bilgisiz gibi konumlayıp çok emin görünen muhatabına ardışık sorular soruyor. Muhatap sonunda kendi görüşündeki çelişkiyi fark ediyor. Hangi araç belirgindir?",
+          "options": [
+            "Sokratik ironi",
+            "Geleneksel tümdengelim",
+            "Geçmişe dönüş",
+            "Dili yalnız süsleme için kullanma"
+          ],
+          "explain": "Görünen bilgisizlik, karşıdakinin yeterince sorgulanmamış güvenini açığa çıkarır.",
+          "type": "Senaryo"
+        },
+        {
+          "prompt": "“Bir eserde felsefi sorgulama yoksa bu eser edebiyat sayılamaz.” yargısı kitabın hangi tespitiyle uyuşmaz?",
+          "options": [
+            "Felsefi nitelik edebî eseri derinleştirebilir, ancak türün zorunlu koşulu değildir.",
+            "Felsefi metinler gerekçeli düşünceye dayanır.",
+            "Dil her iki etkinliği de mümkün kılar.",
+            "Bazı felsefi metinler edebî anlatım kullanır."
+          ],
+          "explain": "Soru tür için zorunluluğu sorgular. Felsefi niteliğin katkısı ile zorunluluğu farklı önermelerdir.",
+          "type": "Yorum"
+        },
+        {
+          "prompt": "Bir şiir okuyucuda zamanın geçiciliğini düşünme isteği uyandırıyor. Bu metni felsefi açıdan incelerken ilk adım hangisidir?",
+          "options": [
+            "Şiirin hangi zaman ve yaşam sorusunu ortaya çıkardığını belirlemek",
+            "Şairin ele aldığı bütün görüşleri doğru saymak",
+            "Şiirin ahenk unsurlarını tek anlamı kabul etmek",
+            "Şiirin tarihsel ve kültürel bağlamını dışarıda tutmak"
+          ],
+          "explain": "Felsefi okuma, metnin düşündürdüğü problemi belirleyerek başlar.",
+          "type": "Yorum"
+        }
+      ]
+    },
+    {
+      "title": "Hayatın anlamı",
+      "page": 138,
+      "summary": "Basılı s. 137–168. Mutluluk yaklaşımlarını erdem, iç özgürlük, inanç ve arzu ekseninde öğren. Varoluş ve kendi olma bölümünde seçim, kaygı, sorumluluk, saçma ve yabancılaşmayı birbirinden ayır.",
+      "sections": [
+        {
+          "title": "Anlam, mutluluk ve kendi olma",
+          "text": "Anlam sorusu, yaşamı değerli kılan amaç veya yönün ne olduğu üzerine düşünür. Kaybediş, değişim ve karar anları bu soruyu belirginleştirebilir. Eudaimonizm mutluluğu veya iyi yaşamı etik yönelimin merkezine alır. Mutluluk bir kişide mutluluk veren geçici duyguyu, başka bir görüşte bütün bir hayatın erdemle sürdürülmesini anlatabilir. Varoluş problemi insanın dünyadaki oluşunu, kendi olma problemi seçimlerinin ve kimliğinin sorumluluğunu nasıl taşıdığını sorgular."
+        },
+        {
+          "title": "Mutlulukta erdem, bilgi ve iç özgürlük",
+          "text": "Sokrates için kendini tanıma ve erdem bilgisi iyi yaşamanın parçasıdır. Epiktetos dış olaylar ile kişinin yargı ve tepkilerini ayırır. İç özgürlük, yönetebildiğimiz yargı ve kararları geliştirmeye bağlıdır. Augustinus gerçek mutluluğu Tanrı’yla ilişki ve doğru yönelmiş sevgiyle açıklar. Fârâbî akıl, erdem ve doğru rehberlikle ulaşılabilen gerçek mutluluğu insanın nihai amacı sayar. İbni Miskeveyh ölçülülük, erdem ve toplumsal mutlulukla ilişki kurar. Yusuf Has Hâcib bilgeliği, doğruluğu ve dünya ile ahiret mutluluğu arasındaki ilişkiyi işler."
+        },
+        {
+          "title": "İstenç, arzu ve acı",
+          "text": "Schopenhauer’da her arzunun doyurulması yeni bir eksikliği doğurabilir. İstenç böylece doyum arayışı ve acıyı besler. Bencilliğin aşılması, merhamet ve istencin etkisini azaltma onun etik yaklaşımında önemlidir. Epiktetos’un denetim ayrımı başka bir soruya odaklanır: İnsan değiştiremeyeceği bir koşul karşısında nasıl iç özgürlüğünü korur?"
+        },
+        {
+          "title": "Kendi olma ve varoluşçuluk",
+          "text": "Kierkegaard tekil bireyin seçimlerini, kaygı, umutsuzluk ve inançla ilişkisini vurgular. Nietzsche kendi değerlerini eleştirel biçimde yeniden değerlendirme ve kendini aşmaya yönelir. Heidegger, gündelik çoğunluğun beklentilerine kapılan ‘das Man’ ile kendi olanaklarına uyanan varoluşun farkını tartışır. Kaygı bu uyanışa eşlik edebilir. Sartre’da insan önceden tamamlanmış bir özle gelmez. Seçim ve eylemleriyle kendini kurar ve sorumluluk taşır. Camus’de saçma, insanın anlam talebi ile dünyanın buna karşı sessiz kalmasının gerilimidir. Saçmayla yüzleşme ve başkaldırı yaklaşımının merkezindedir."
+        }
+      ],
+      "cards": [
+        {
+          "front": "Epiktetos için iç özgürlük nasıl başlar?",
+          "back": "Denetleyebildiğin yargı ve seçimleri denetleyemediğin dış koşullardan ayırmakla."
+        },
+        {
+          "front": "Fârâbî mutluluğu araç mı amaç mı sayar?",
+          "back": "Akıl ve erdemle ulaşılan, kendi başına istenen nihai amaç sayar."
+        },
+        {
+          "front": "Schopenhauer’da tatmin neden kalıcı huzur getirmez?",
+          "back": "Tatmin geçici olabilir, yeni arzu ve eksiklikler doğabilir."
+        },
+        {
+          "front": "Heidegger’de das Man neyi hatırlatır?",
+          "back": "Kişinin ‘herkes’in alışkanlıklarına kapılıp kendine özgü olanaklardan uzaklaşmasını."
+        },
+        {
+          "front": "Sartre’da insan özünü nasıl kurar?",
+          "back": "Özgür seçimleri ve eylemleriyle, bunların sorumluluğunu alarak."
+        },
+        {
+          "front": "Camus’de saçma nasıl ortaya çıkar?",
+          "back": "İnsanın anlam beklentisi ile dünyanın buna cevap vermeyişi arasındaki gerilimle."
+        },
+        {
+          "front": "Kierkegaard’ın üç varoluş alanı hangileridir?",
+          "back": "Estetik, etik ve dinî. Birey bu yaşam tarzları karşısında özgür seçimleriyle yön alır."
+        },
+        {
+          "front": "Augustinus ve İbni Miskeveyh mutluluğu hangi ipuçlarıyla açıklar?",
+          "back": "Augustinus Tanrı’ya yönelen sevgiyle, İbni Miskeveyh erdem, ölçülülük ve ortak mutlulukla ilişkilendirir."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Bir sporcu yarışmanın hava koşullarını seçemez ama hazırlığına ve olaylara verdiği tepkiye yön verebilir. Bu örnek en çok kimin yaklaşımına uygundur?",
+          "options": [
+            "Epiktetos",
+            "Augustinus",
+            "Camus",
+            "Schopenhauer"
+          ],
+          "explain": "Epiktetos dış koşul ile kişinin denetimindeki tutumu birbirinden ayırır.",
+          "type": "Senaryo"
+        },
+        {
+          "prompt": "Gerçek mutluluğun Tanrı’yı sevme ve ona yönelme ile mümkün olacağını özellikle vurgulayan düşünür kimdir?",
+          "options": [
+            "Augustinus",
+            "Sartre",
+            "Camus",
+            "Nietzsche"
+          ],
+          "explain": "Kitabın mutluluk tartışmasında bu görüş Augustinus’a aittir.",
+          "type": "Eşleştirme"
+        },
+        {
+          "prompt": "“Mutluluk, başka bir amaç için istenen bir araç yerine insanın nihai amacıdır.” görüşüne kitapta hangi düşünür yakındır?",
+          "options": [
+            "Fârâbî",
+            "Camus",
+            "Heidegger",
+            "Schopenhauer"
+          ],
+          "explain": "Fârâbî, gerçek mutluluğu kendisi için istenen nihai iyilik olarak ele alır.",
+          "type": "Yorum"
+        },
+        {
+          "prompt": "Ölçülülük, orta yolu bulma ve ortak mutluluğa katkının özel mutlulukla ilişkisi hangi isimle öne çıkar?",
+          "options": [
+            "İbni Miskeveyh",
+            "Epiktetos",
+            "Nietzsche",
+            "Camus"
+          ],
+          "explain": "İbni Miskeveyh genel ve özel mutluluğu birbirine bağlar.",
+          "type": "Eşleştirme"
+        },
+        {
+          "prompt": "Bilginin insanı iyiliğe, iyiliğin mutluluğa ulaştırmasını ve iki dünya mutluluğunu vurgulayan düşünür kimdir?",
+          "options": [
+            "Yusuf Has Hâcib",
+            "Heidegger",
+            "Camus",
+            "Sartre"
+          ],
+          "explain": "Yusuf Has Hâcib bilgi ve erdemi dünya ve ahiret mutluluğuyla birlikte düşünür.",
+          "type": "Eşleştirme"
+        },
+        {
+          "prompt": "“Bir isteğimi karşıladığım anda başka bir isteğin eksikliği başlıyor.” cümlesi hangi düşünceyi örnekler?",
+          "options": [
+            "Schopenhauer’un istenç ve acı ilişkisini",
+            "Sartre’ın insanın özünü seçimle kurmasını",
+            "Augustinus’un Tanrı sevgisiyle mutluluğunu",
+            "Nietzsche’nin kültür eleştirisini"
+          ],
+          "explain": "Arzu, doyum ve yeni eksiklik döngüsü Schopenhauer’un görüşüyle eşleşir.",
+          "type": "Yorum"
+        },
+        {
+          "prompt": "Kendi olma sorusunu diğerlerinden en iyi ayıran ifade hangisidir?",
+          "options": [
+            "Kişinin seçimleriyle nasıl bir kimlik kurduğunu sorgulamak",
+            "Bir sözcüğün tarih içindeki değişimini incelemek",
+            "Hava durumunu ölçme birimiyle açıklamak",
+            "Yalnızca mutluluğa yol açan maddi koşulları saymak"
+          ],
+          "explain": "Kendi olma, bireyin kimliğini nasıl seçtiği ve gerçekleştirdiğiyle ilgilidir.",
+          "type": "Yorum"
+        },
+        {
+          "prompt": "Bir genç sırf herkes öyle istiyor diye kendisine uymayan bir meslek seçiyor ve kendi olanaklarını hiç tartmıyor. Heidegger açısından hangi kavram belirleyicidir?",
+          "options": [
+            "Das Man",
+            "Nirvana",
+            "Kıyas",
+            "Merhamet etiği"
+          ],
+          "explain": "Das Man çoğunluğun davranışlarını düşünmeden benimseme hâlini anlatır.",
+          "type": "Senaryo"
+        },
+        {
+          "prompt": "Camus’de saçma hangi iki unsurun karşılaşmasından doğar?",
+          "options": [
+            "İnsanın anlam arayışı ve dünyanın bu talebe cevap vermeyişi",
+            "İnsanın bilgisi ve kanunun yaptırım gücü",
+            "Doymuş istek ve denetlenebilir tepki",
+            "Toplumsal uzlaşma ve içsel özgürlük"
+          ],
+          "explain": "Absürt yalnız bir nesneye ya da kişiye ait değildir. Anlam talebiyle dünyanın sessizliği arasındaki ilişkidir.",
+          "type": "Yorum"
+        },
+        {
+          "prompt": "“Başkasının karar vermesini beklemem bile benim seçimim ve bundan sorumluyum.” diyen kişi hangi düşünürün görüşüne yakındır?",
+          "options": [
+            "Sartre",
+            "Augustinus",
+            "Epiktetos",
+            "Fârâbî"
+          ],
+          "explain": "Sartre açısından seçmemeyi denemek de bir tercih biçimidir ve sorumluluk ortadan kalkmaz.",
+          "type": "Senaryo"
+        },
+        {
+          "prompt": "“Varoluş özden önce gelir.” düşüncesinin sonucu hangisidir?",
+          "options": [
+            "İnsan seçimleri ve eylemleriyle kendini kurar.",
+            "Kimlik doğumda tüm ayrıntılarıyla belirlenir.",
+            "Sorumluluk yalnız önceden belirlenmiş kaderin sonucudur.",
+            "İnsan ne yaptığından bağımsız olarak hep aynı kişi kalır."
+          ],
+          "explain": "Sartre, hazır bir öz yerine insanın eylem yoluyla kendisini belirlediğini savunur.",
+          "type": "Kavram"
+        },
+        {
+          "prompt": "Heidegger’in yaklaşımında kaygı hangi işleve sahip olabilir?",
+          "options": [
+            "Kişinin olanaklarını fark edip kendi olma sorununu düşünmesine yol açabilir.",
+            "Bireyin tüm kararlarını zorunlu olarak geçersiz kılar.",
+            "Dış olaylar üzerinde tam denetim sağlar.",
+            "Toplumsal yasaların ahlaki kaynağını belirler."
+          ],
+          "explain": "Kaygı, bireyin gelecekteki olanakları ve seçimleriyle yüzleşmesine eşlik edebilir.",
+          "type": "Yorum"
+        },
+        {
+          "prompt": "Değerlerin eleştirel yeniden değerlendirilmesi ve kendini aşma vurgusu hangi düşünürle eşleşir?",
+          "options": [
+            "Nietzsche",
+            "Fârâbî",
+            "Augustinus",
+            "Epiktetos"
+          ],
+          "explain": "Nietzsche’nin kendi olma tartışmasındaki ayırt edici çizgi kendini aşma ve değer yaratmadır.",
+          "type": "Eşleştirme"
+        },
+        {
+          "type": "Eşleştirme",
+          "prompt": "Estetik, etik ve dinî varoluş alanları üzerinden bireyin kendi olmasını ele alan düşünür kimdir?",
+          "options": [
+            "Kierkegaard",
+            "Camus",
+            "Epiktetos",
+            "Schopenhauer"
+          ],
+          "explain": "Üç yaşam tarzı ve bunlar arasında özgür seçim, Kierkegaard’ın ayırt edici çerçevesidir."
+        },
+        {
+          "type": "Yorum",
+          "prompt": "Bir kişi her kararının başkalarının onayına bağlı olmasını bırakıp kendi seçimlerine içtenlikle bağlanmak istiyor. Kierkegaard’a göre burada özellikle hangi meseleyle karşılaşır?",
+          "options": [
+            "Bireyin tekil ve öznel varoluşunu gerçekleştirmesiyle",
+            "Bir yasa normunun resmî yürürlüğüyle",
+            "Mutluluğun sınırsız maddi imkan anlamına gelmesiyle",
+            "Doğal olayların deney yoluyla açıklanmasıyla"
+          ],
+          "explain": "Kierkegaard bireyin karar, sorumluluk, kaygı ve bağlanma yoluyla kendi oluşuna yoğunlaşır."
+        },
+        {
+          "type": "Kavram",
+          "prompt": "Mutluluğu veya iyi yaşamı ahlaki çabanın merkezine alan genel yaklaşım hangisidir?",
+          "options": [
+            "Eudaimonizm",
+            "Hukuki pozitivizm",
+            "Nihilizm",
+            "Fenomenoloji"
+          ],
+          "explain": "Eudaimonizm iyi yaşama ve insanın gelişip serpilmesine etik açıdan öncelik verir."
+        }
+      ]
+    },
+    {
+      "title": "Hukuk ve felsefe",
+      "page": 170,
+      "summary": "Basılı s. 169–195. Hakkın, özgürlüğün ve sorumluluğun hukukla ilişkisini anlamlandır. Doğal hukuk ile pozitif hukuk ölçütlerini, ahlaki ve resmî yaptırımı, cezada orantı ve Rawls’un hakkaniyetini ayır.",
+      "sections": [
+        {
+          "title": "Hukuk, hak ve özgürlük",
+          "text": "İnsan ortak bir yaşamda hak talep eder, özgürlüğünü kullanır ve başkalarının haklarına karşı sorumluluk taşır. Doğal hak görüşü bazı hakları insan olmaktan gelen temel haklar olarak düşünür. Yasal haklar yürürlükteki hukuk düzenince tanınır ve korunur. Haklara saygı ve özgürlüğün sınırlandırılmasıyla ilgili kuralların gerekçesi, ortak yaşamı ve insan onurunu güvenceye almaktır."
+        },
+        {
+          "title": "Hukukun kaynağı ve gerekliliği",
+          "text": "Hukuk düzen sağlar, hakları güvenceye alır ve uyuşmazlıkların belirli usullerle çözülmesini mümkün kılar. Doğal hukuk evrensel adalet ve insan doğasından türeyen ilkeleri öncelikli sayar. Pozitif hukuk belirli bir toplumda yetkili iradenin oluşturduğu yürürlükteki kurallara bakar. Soruda ‘yasa yürürlükte mi?’ ile ‘yasa adil mi?’ sorularını ayrı tut. Yürürlük ve ahlaki meşruluk tartışmada farklı ölçütlerdir."
+        },
+        {
+          "title": "Hukuk ile ahlak ve ceza",
+          "text": "Ahlak iyi ve kötüyü vicdan, değerler ve toplumsal değerlendirmeyle ilişkilendirir. Hukuk yaptırımı resmî usullere bağlar. Bazı davranışlar iki alanı da ilgilendirir. Bazen ahlaken kınanan davranışa hukuk ceza koymaz ve bir yürürlük hükmü ahlaken eleştirilebilir. Cezada orantı suç ve yaptırımın ağırlığı arasındaki denge, caydırıcılık benzer ihlalleri önleme, hakkaniyet ise somut koşulları adil biçimde değerlendirme ilkesidir."
+        },
+        {
+          "title": "Rawls ve hakkaniyet olarak adalet",
+          "text": "Cehalet örtüsü düşünce deneyinde insanlar toplumdaki gelirlerini, yeteneklerini, kimlik ve konumlarını bilmeden temel kuralları seçer. Böylece kendilerini ileride ayrıcalıklı sayarak düzen kuramazlar. Rawls eşit temel özgürlükler, fırsatların adil olması ve toplumsal eşitsizliklerin özellikle en dezavantajlıların yararına düzenlenmesini öne çıkarır. Bu, herkese her durumda aynı sonucu vermekle özdeş değildir."
+        },
+        {
+          "title": "Hukukun kaynağına dair beş görüş",
+          "text": "Aristoteles somut koşulları gözeten hakkaniyeti vurgular. İbn Haldun birlikte yaşama ihtiyacından toplumsal kurala varır. Hobbes güvenlik ve barış ihtiyacından ortak, yaptırım gücü olan bir otoriteyi gerekçelendirir. Locke doğa durumundaki hakların korunması için devletin ve pozitif hukukun kurulduğunu, doğal hakların bu düzene temel olduğunu düşünür. Rousseau sosyal sözleşmede doğal özgürlükten medeni özgürlüğe geçişi ve eşitsizlik sorununu tartışır."
+        },
+        {
+          "title": "Hak ve özgürlük mücadeleleri",
+          "text": "Kitap Medine Sözleşmesi’ni farklı topluluklar arasında ortak yaşam ve düzen örneği olarak kullanır. Gandhi’nin Tuz Yürüyüşü barışçıl direniş, Malcolm X’in çalışmaları siyahilerin hakları ve özgürlüğü, Nelson Mandela’nın apartheid karşıtı mücadelesi eşitlik ve uzlaşma üzerinden ele alınır. Bu örneklerde olay adı kadar hangi hakkın ve hangi yöntemle savunulduğunu anlamak önemlidir."
+        }
+      ],
+      "cards": [
+        {
+          "front": "Doğal hak ve yasal hak nasıl ayrılır?",
+          "back": "Doğal hak insan olmaya, yasal hak yürürlükteki hukuk düzeninin tanımasına dayandırılır."
+        },
+        {
+          "front": "Doğal hukuk ile pozitif hukukun dayanağı nedir?",
+          "back": "Doğal hukuk evrensel adalet ilkelerini, pozitif hukuk yetkili iradenin yürürlüğe koyduğu kuralları esas alır."
+        },
+        {
+          "front": "Hukuki ve ahlaki yaptırımın temel ayrımı nedir?",
+          "back": "Hukuki yaptırım resmî kurum ve usulle, ahlaki yaptırım vicdan ve toplumsal tepkiyle işler."
+        },
+        {
+          "front": "Orantı, caydırıcılık, hakkaniyet neyi sorgular?",
+          "back": "Suç ve cezanın dengesi, gelecekteki ihlallerin önlenmesi ve somut koşullara uygun adalet."
+        },
+        {
+          "front": "Cehalet örtüsü kimin yaklaşımıdır ve neyi amaçlar?",
+          "back": "John Rawls. Kişinin kendi konumuna göre çıkar sağlayan adalet kuralları seçmesini önlemeyi amaçlar."
+        },
+        {
+          "front": "Rawls eşitsizliklere ne zaman izin verir?",
+          "back": "Adil fırsatlarla birlikte, söz konusu düzen özellikle en dezavantajlıların yararına olduğunda."
+        },
+        {
+          "front": "Locke’ta doğal haklarla devletin ilişkisi nedir?",
+          "back": "Doğa durumundaki özgürlük ve eşitlik, pozitif hukukun ve devletin koruması altına alınır."
+        },
+        {
+          "front": "Hobbes ve Rousseau toplumsal düzeni hangi ipuçlarıyla ayırır?",
+          "back": "Hobbes güvenlik ve yaptırım gücü olan otorite; Rousseau sosyal sözleşmeyle medeni özgürlük."
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Bir kişinin yaşam hakkının herhangi bir resmî işlemin iznine bağlı olmadan sırf insan olduğu için bulunduğunu savunan görüş hangisidir?",
+          "options": [
+            "Doğal hak yaklaşımı",
+            "Yasal hak anlayışı",
+            "Kamu idaresinin takdir yetkisi",
+            "Caydırıcı yaptırım ilkesi"
+          ],
+          "explain": "Soru, hakkın kaynağını insan olma niteliği olarak kurar.",
+          "type": "Yorum"
+        },
+        {
+          "prompt": "Bir hâkim karar vereceği kuralın yetkili makam tarafından çıkarılıp yürürlüğe girdiğini vurguluyor. Hangi anlayışın ölçütüne öncelik vermektedir?",
+          "options": [
+            "Pozitif hukuk",
+            "Doğal hukuk",
+            "Varoluşçuluk",
+            "Eudaimonizm"
+          ],
+          "explain": "Yetki, usul ve yürürlük pozitif hukuk değerlendirmesinin ölçütleridir.",
+          "type": "Senaryo"
+        },
+        {
+          "prompt": "Bir düşünür, usulüne uygun çıkarılan ayrımcı bir kuralı insan onuru ve evrensel adalet açısından eleştiriyor. Hangi hukuk görüşünün ölçütüne daha yakındır?",
+          "options": [
+            "Doğal hukuk",
+            "Pozitif hukuk",
+            "Hukuki yaptırımın caydırıcılığı",
+            "Yargı yetkisinin usulü"
+          ],
+          "explain": "Evrensel adaletin yürürlükteki kuralları değerlendirmek için ölçüt sayılması doğal hukukla uyumludur.",
+          "type": "Senaryo"
+        },
+        {
+          "prompt": "Hukuk kurallarının çatışmalarda herkese aynı başvuru yolunu tanıması hangi işleve örnektir?",
+          "options": [
+            "Uyuşmazlıkları güvenli ve öngörülebilir usulle çözme",
+            "Ahlaki değerlendirmeleri bütünüyle ortadan kaldırma",
+            "Kişisel intikamı anlaşmazlığın temel çözümü yapma",
+            "Güçlü olanın hakkını ayrıcalıklı koruma"
+          ],
+          "explain": "Ortak usul, tarafların kişisel güçlerine dayanma gereğini azaltır.",
+          "type": "Yorum"
+        },
+        {
+          "prompt": "Bir komşu söz verdiği ziyarete gitmiyor ve davranışı görgüsüzce bulunuyor. Olayda resmî yaptırım yok. Bu örnek öncelikle neyi gösterir?",
+          "options": [
+            "Ahlaki kınamanın her durumda hukuki yaptırım doğurmadığını",
+            "Hukukun sırf vicdanla işlediğini",
+            "Ahlaki davranışların tamamının yasada düzenlendiğini",
+            "Resmî yaptırımın hiçbir davranışı düzenlemediğini"
+          ],
+          "explain": "Sosyal kınama ile resmî yaptırım farklı araçlardır.",
+          "type": "Yorum"
+        },
+        {
+          "prompt": "Küçük bir ihlale çok ağır ceza verildiğinde hangi ilke öncelikle sorgulanır?",
+          "options": [
+            "Orantı",
+            "Caydırıcılık",
+            "Yasal hakların tanınması",
+            "Öncül ve sonuç tutarlılığı"
+          ],
+          "explain": "Orantı, ihlal ile cezanın ağırlığı arasında adil denge ister.",
+          "type": "Kavram"
+        },
+        {
+          "prompt": "Yaptırımın gelecekte benzer bir ihlalin işlenmesini önleme amacı hangi kavramdır?",
+          "options": [
+            "Caydırıcılık",
+            "Hakkaniyet",
+            "Yasal hak",
+            "Ahlaki niyet"
+          ],
+          "explain": "Caydırıcılık yaptırımın daha sonraki davranışları önleyici etkisidir.",
+          "type": "Kavram"
+        },
+        {
+          "prompt": "Genel kuralın aynı biçimde uygulanması somut olayda beklenmedik haksızlık yaratıyor. Karar verici olayın özel koşullarını adalet açısından dikkate alıyor. Hangi ilkeye başvuruyor?",
+          "options": [
+            "Hakkaniyet",
+            "Caydırıcılık",
+            "Hukuki şekilcilik",
+            "Salt çoğunluk yararı"
+          ],
+          "explain": "Hakkaniyet genel kuralın tekil durumdaki adil sonucuyla ilgilenir.",
+          "type": "Senaryo"
+        },
+        {
+          "prompt": "Kişilerin kendi toplumsal konumlarını bilmedikleri varsayımıyla ilkeleri seçmelerini isteyen düşünce deneyine ne denir?",
+          "options": [
+            "Cehalet örtüsü",
+            "Mağara alegorisi",
+            "Boş levha",
+            "Kötü cin"
+          ],
+          "explain": "Rawls’un cehalet örtüsü belirsizlik yoluyla tarafsız seçim yapmayı amaçlar.",
+          "type": "Eşleştirme"
+        },
+        {
+          "prompt": "Rawls’a göre karar verici kendi gelirini ve statüsünü bilmezse aşağıdakilerden hangisine daha çok yönelir?",
+          "options": [
+            "Farklı konumlardaki kişilerin haklarını koruyan kurallara",
+            "Kendi sınıfına özel imtiyaz sağlayan düzenlemelere",
+            "Yalnız en ayrıcalıklı kesimin yararına bir düzene",
+            "Temel özgürlüklerin dağılımını kura ile belirlemeye"
+          ],
+          "explain": "Cehalet örtüsü herkesi olası dezavantajları düşünmeye sevk eder.",
+          "type": "Yorum"
+        },
+        {
+          "prompt": "Rawls açısından toplumsal bir eşitsizliğin adil sayılabilmesi için hangi koşul özellikle önemlidir?",
+          "options": [
+            "En az avantajlıların yararına sonuç üretmesi ve adil fırsatlarla bağdaşması",
+            "Üst gelir grubuna sağladığı faydanın yüksek olması",
+            "Avantajlı kişilerin konumlarını önceden bilmeleri",
+            "Temel hakları değiştirerek verimliliği artırması"
+          ],
+          "explain": "Fark ilkesi, toplumsal ve ekonomik eşitsizlikleri en dezavantajlı kişilerin yararı şartıyla değerlendirir.",
+          "type": "Yorum"
+        },
+        {
+          "type": "Eşleştirme",
+          "prompt": "Doğa durumunda var olan eşitlik ve özgürlüğün siyasal düzen içinde pozitif hukukla güvenceye alınması fikri kimin görüşüne uygundur?",
+          "options": [
+            "Locke",
+            "Rawls",
+            "Camus",
+            "Schopenhauer"
+          ],
+          "explain": "Locke, doğal hakların insan yapımı yasalarla korunmasını ve bu yasalara temel olmasını tartışır."
+        },
+        {
+          "type": "Eşleştirme",
+          "prompt": "İnsanların barış ve güvenlik ihtiyacından ortak iradeye ve yaptırımı olan siyasal otoriteye ulaşan düşünür kimdir?",
+          "options": [
+            "Hobbes",
+            "Epiktetos",
+            "Nietzsche",
+            "Augustinus"
+          ],
+          "explain": "Hobbes’ta güvenli yaşam amacı, bağlayıcı ve uygulanabilir hukuk düzeninin kurulmasını açıklar."
+        },
+        {
+          "type": "Eşleştirme",
+          "prompt": "Kitaptaki hak mücadelesi örneklerinden hangisi Tuz Yürüyüşü aracılığıyla barışçıl direnişle eşleştirilir?",
+          "options": [
+            "Mahatma Gandhi",
+            "Malcolm X",
+            "Nelson Mandela",
+            "John Rawls"
+          ],
+          "explain": "Gandhi’nin Tuz Yürüyüşü, sömürge düzenine şiddete başvurmadan karşı çıkma örneğidir."
+        }
+      ]
+    }
+  ]
+}

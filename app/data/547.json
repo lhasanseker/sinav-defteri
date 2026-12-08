@@ -1,0 +1,686 @@
+{
+  "scope": "MEB kapsamı: Türk Dili ve Edebiyatı 7 AÖL kitabı. Giriş, Hikâye ve Şiir üniteleri.",
+  "book": "http://aokul.gov.tr/Kitaplar/Kitaplar/2/35/93/edebiyat_7%20d%C3%B6nem%202023.pdf",
+  "method": [
+    "Yazar–eser–anlayış üçlülerini kapalı kitaptan hatırla. Ardından ünite sayfasından her üçlüyü destekleyen bir özellik bul.",
+    "Kelime anlamı ve paragraf sorularında işaretli sözü kendi ifadenle değiştir. Cümlenin anlamı değişiyorsa seçenek elenir.",
+    "Hikâyede anlatıcı ile tekniği, şiirde tema ile ahengi ayrı işaretle. İşaretlediğin fikri metinden bir ayrıntıyla doğrula."
+  ],
+  "units": [
+    {
+      "title": "Giriş",
+      "page": 9,
+      "summary": "Edebiyatın felsefe ve psikolojiyle ilişkisi, dilin zamanla değişmesi, Türk sözlükçülüğü ve kelime anlamı.",
+      "sections": [
+        {
+          "title": "Edebiyat, felsefe ve psikoloji",
+          "text": "Felsefe varoluş, bilgi ve ahlak gibi sorunları kavramlar ve akıl yürütmeyle ele alır. Edebî eser aynı sorunları bir karakter, çatışma, diyalog veya imgeyle işleyebilir. Psikoloji bireyin duyguları, davranışları ve iç çatışmalarını değerlendirirken edebî tahlile bakış sağlar. Kurmaca kişiye ilişkin yorum, bir hastaya yapılan klinik değerlendirme gibi düşünülmez."
+        },
+        {
+          "title": "Dilin değişmesi",
+          "text": "Ses değişmesi, örnekseme ve dilin kendi yapısından kaynaklanan eğilimler iç sebepler arasında yer alır. Savaş, göç, kültür ve din teması, siyasi ya da ekonomik değişim ve teknoloji dış sebeplerdir. Bir kelimenin biçimi aynı kaldığı hâlde anlamı değişebilir. İnternet gibi araçlar yeni terimlerin ve kısaltmaların hızla yayılmasını sağlayabilir."
+        },
+        {
+          "title": "Türk sözlükçülüğü",
+          "text": "Kâşgarlı Mahmut’un 11. yüzyılda yazdığı Dîvânu Lugâti’t-Türk, Arapça açıklamalarla Türkçeyi, çeşitli Türk topluluklarının söz varlığını ve kültürünü tanıtır. Ahmet Vefik Paşa Lehçe-i Osmânî’nin, Şemsettin Sami Kâmûs-ı Türkî’nin yazarıdır. Şemsettin Sami’nin Kâmûsü’l-A‘lâm’ı ansiklopedik bir sözlüktür. TDK’nin Türkçe Sözlük’ü genel kullanımı, Derleme Sözlüğü Anadolu ağızlarını, Tarama Sözlüğü tarihî yazılı kaynakları içerir."
+        },
+        {
+          "title": "Kelimede anlam",
+          "text": "Temel anlam kelimenin en yaygın, ilk anlamıdır. Yan anlam benzerlik veya işlev ilişkisiyle genişler; “bardağın ağzı”nda ağız açıklıktır. Mecazda kullanımdan doğan soyut aktarma vardır; “sözleri kırıcıydı” örneğinde kırmak fiziksel değildir. Terim belli bir alana özgüdür; “kök” dil bilgisinde kelimenin anlamlı temelidir. Somut duyularla algılanabilir, soyut düşünce veya duyguyla kavranır. Genelden özele örnek: canlı, bitki, ağaç, meşe."
+        },
+        {
+          "title": "Paragraf, yazım ve anlatma",
+          "text": "Ana düşünce metnin savunduğu en kapsayıcı yargıdır. Giriş cümlesi genellikle önceki bir cümleyi gerektiren “bu nedenle” gibi bağlarla başlamaz. Yazarken konu ve amacı belirle, taslağı düzenle, yazım ve noktalama denetimi yap. Teknoloji dilini anlatan sunumda birkaç terim seç, anlamlarının hangi ihtiyaca karşılık geldiğini açıkla, kullanım örnekleri ver."
+        }
+      ],
+      "cards": [
+        {
+          "front": "Felsefe edebî metinde hangi yollarla görünür?",
+          "back": "Kişilerin düşünceleri, diyaloglar, çatışmalar ve imgeler aracılığıyla."
+        },
+        {
+          "front": "Dilde değişimin bir iç ve bir dış nedeni?",
+          "back": "Ses değişimi iç; göç veya teknoloji dış nedendir."
+        },
+        {
+          "front": "Dîvânu Lugâti’t-Türk kimin eseridir?",
+          "back": "Kâşgarlı Mahmut."
+        },
+        {
+          "front": "Lehçe-i Osmânî ve Kâmûs-ı Türkî kimin?",
+          "back": "Sırasıyla Ahmet Vefik Paşa ve Şemsettin Sami."
+        },
+        {
+          "front": "Derleme ve Tarama sözlüklerinin farkı?",
+          "back": "Derleme Anadolu ağızlarına, Tarama tarihî yazılı kaynaklara dayanır."
+        },
+        {
+          "front": "Gerçek, yan ve mecaz anlam farkı?",
+          "back": "Temel anlam ilk anlamdır. Yan anlam bağlantılı somut genişleme olabilir. Mecaz yeni bağlamda gerçek anlamın dışına çıkar."
+        },
+        {
+          "front": "Somut ve soyut anlamın ölçütü?",
+          "back": "Duyularla algılanabilme."
+        },
+        {
+          "front": "Paragrafın giriş cümlesi nasıl test edilir?",
+          "back": "Önceki bir cümleye dönmeden kendi başına başlayabiliyor mu, kontrol et."
+        }
+      ],
+      "questions": [
+        {
+          "type": "Yorum",
+          "prompt": "Bir romanda iki kişi özgürlük ve sorumluluk üzerinde farklı gerekçeler sunar. Bu örnek hangi ilişkiyi gösterir?",
+          "options": [
+            "Edebiyat ile felsefe",
+            "Edebiyat ile sözlükçülük",
+            "Psikoloji ile coğrafya",
+            "Dil ile ağız derleme"
+          ],
+          "explain": "Kurmacadaki tartışma felsefî bir sorunu kişilerin deneyim ve düşünceleri üzerinden açar."
+        },
+        {
+          "type": "Kavram",
+          "prompt": "Bir eleştirmen kahramanın kaygılarıyla kararları arasındaki bağı inceler. En çok hangi disiplinden yararlanır?",
+          "options": [
+            "Psikoloji",
+            "Sözlük bilimi",
+            "Arkeoloji",
+            "Coğrafya"
+          ],
+          "explain": "Kaygı, güdü ve karar ilişkisi psikolojinin inceleme alanındadır."
+        },
+        {
+          "type": "Sınıflama",
+          "prompt": "Aşağıdakilerden hangisi dil değişiminde dış etkidir?",
+          "options": [
+            "Yeni iletişim araçlarının yaygınlaşması",
+            "Bir ünsüzün ötümlüleşmesi",
+            "Benzer çekim eklerinin örneksemeyle yayılması",
+            "Ünlü düşmesi"
+          ],
+          "explain": "Toplumsal ve teknolojik dönüşüm dil sistemi dışından gelir."
+        },
+        {
+          "type": "Eşleştirme",
+          "prompt": "Hangi sözlük–yazar eşleştirmesi doğrudur?",
+          "options": [
+            "Lehçe-i Osmânî – Ahmet Vefik Paşa",
+            "Kâmûs-ı Türkî – Kâşgarlı Mahmut",
+            "Dîvânu Lugâti’t-Türk – Şemsettin Sami",
+            "Kâmûsü’l-A‘lâm – Ahmet Vefik Paşa"
+          ],
+          "explain": "Lehçe-i Osmânî Ahmet Vefik Paşa’nındır. Kâmûs-ı Türkî ve Kâmûsü’l-A‘lâm Şemsettin Sami’nindir."
+        },
+        {
+          "type": "Kaynak seçimi",
+          "prompt": "Bir araştırmacı Anadolu’nun farklı köylerinde kullanılan yerel sözleri arıyor. Öncelikle nereye bakmalıdır?",
+          "options": [
+            "Derleme Sözlüğü",
+            "Tarama Sözlüğü",
+            "Kâmûsü’l-A‘lâm",
+            "Yazım Kılavuzu"
+          ],
+          "explain": "Derleme Sözlüğü sahadan derlenen halk ağzı kelimelerini içerir."
+        },
+        {
+          "type": "Kelimede anlam",
+          "prompt": "“Bardağın ağzı çatladı.” cümlesindeki “ağız” hangi anlamdadır?",
+          "options": [
+            "Yan anlam",
+            "Mecaz anlam",
+            "Dil bilgisi terimi",
+            "Soyut anlam"
+          ],
+          "explain": "Bardağın açıklığı, temel anlamdaki ağızla biçim ve işlev bakımından bağlantılı somut bir kullanımdır."
+        },
+        {
+          "type": "Kelimede anlam",
+          "prompt": "“Toplantıda kimse bu ağır suçlamayı beklemiyordu.” cümlesindeki “ağır” hangi anlamdadır?",
+          "options": [
+            "Mecaz anlam",
+            "Kütle bildiren temel anlam",
+            "Matematik terimi",
+            "Somut yan anlam"
+          ],
+          "explain": "Ağır burada tartılabilen ağırlığı değil, suçlamanın ciddiyetini ifade eder."
+        },
+        {
+          "type": "Kelimede anlam",
+          "prompt": "“Oyun iki perde sürdü.” cümlesindeki “perde” hangi anlamla kullanılmıştır?",
+          "options": [
+            "Tiyatro terimi",
+            "Mecaz anlam",
+            "Temel anlamda örtü",
+            "Yalnızca soyut anlam"
+          ],
+          "explain": "Perde tiyatroda eserin büyük bölümlerinden birini karşılayan terimdir."
+        },
+        {
+          "type": "Sıralama",
+          "prompt": "Hangisi genelden özele doğru sıralanmıştır?",
+          "options": [
+            "Canlı, bitki, ağaç, meşe",
+            "Ağaç, meşe, bitki, canlı",
+            "Meşe, ağaç, canlı, bitki",
+            "Bitki, canlı, meşe, ağaç"
+          ],
+          "explain": "Her adım önceki kümenin daha dar bir bölümünü karşılar."
+        },
+        {
+          "type": "Yazım",
+          "prompt": "Hangi cümlede yazım yanlışı yoktur?",
+          "options": [
+            "Yazar kitabın ön sözünde dildeki değişimi anlatmış.",
+            "Bizi yarınki toplantıya DA davet ettiler.",
+            "Bu kelimenin kökenini merakettim.",
+            "İnternet deki örnekler güncellendi."
+          ],
+          "explain": "Ön söz ayrı yazılır. Bağlaç da küçük ve ayrı, merak ettim ayrı ve internetteki bitişik yazılır."
+        },
+        {
+          "type": "Paragraf",
+          "prompt": "Hangi cümle önceki bir cümleyi gerektirmeden paragraf başlatabilir?",
+          "options": [
+            "Sözlükler bir dilin geçmişini izlemek için önemli kaynaklardır.",
+            "Bundan dolayı bu kaynaklara yeniden bakıldı.",
+            "Öte yandan verilen üçüncü örnek eksikti.",
+            "Bu yaklaşımın da aynı etkiyi doğurduğu görüldü."
+          ],
+          "explain": "İlk cümle konuyu açıkça tanıtır. Öteki cümleler önceden verilmiş düşünceye veya örneğe dönmektedir."
+        },
+        {
+          "type": "Noktalama",
+          "prompt": "“Dilde değişen üç alan var ( ) sesler, kelimeler ve anlamlar.” Boşluğa ne gelir?",
+          "options": [
+            "İki nokta",
+            "Soru işareti",
+            "Kesme işareti",
+            "Üç nokta"
+          ],
+          "explain": "Önceki yargıyı örnekleyen bir liste başladığı için iki nokta kullanılır."
+        }
+      ]
+    },
+    {
+      "title": "Hikâye",
+      "page": 45,
+      "summary": "1960 sonrası ve 1980 sonrası Türk hikâyesi, modern anlatım teknikleri ve küçürek hikâye. Portakalcı İsmet Bey ile Bu Böyledir ana metinleri.",
+      "sections": [
+        {
+          "title": "1960 sonrası ve Portakalcı İsmet Bey",
+          "text": "Farklı sosyal çevreler, şehirleşme, kadın sorunları, yalnızlık ve bireyin iç dünyası ele alınır. Toplumcu gerçekçi, modernist, dinî duyarlıklı ve varoluşçu eğilimler yan yana gelişir. Emine Işınsu’nun Portakalcı İsmet Bey’inde iyi niyeti kötüye kullanılan bir müşteri güven ve dürüstlüğü sorgular. Birinci kişili anlatım okuru bu güven ve kuşkunun içine alır."
+        },
+        {
+          "title": "1980 sonrası ve Bu Böyledir",
+          "text": "Gelenek sürerken anlatımda çeşitlilik artar. Bireysel ve içsel deneyim, imgesel dil, zaman kırılmaları ve postmodern yöntemler belirginleşir. Mustafa Kutlu’nun Bu Böyledir’inde lunaparkta yaşanan anlarla Süleyman’ın çağrışım ve geçmiş hatıraları birlikte verilir. Kutlu, toplumsal sorunları ve geleneksel değerleri modern tekniklerle işler. Uzun Hikâye ve Yokuşa Akan Sular bilinen eserleridir."
+        },
+        {
+          "title": "Anlatıcı ve teknik",
+          "text": "Kahraman anlatıcı olayın içindedir ve kendi bilgisiyle sınırlıdır. Gözlemci dışarıdan görülebilenleri aktarır. Hâkim anlatıcı birden fazla kişinin zihnine ve geçmişe erişebilir. İç konuşmada karakterin kendine sözü duyulur; iç çözümlemede anlatıcı kişinin düşüncesini aktarır. Bilinç akışında çağrışımlarla sıçrama ve kesik bir zihin akışı görülebilir. Geriye dönüş anlatıyı önceki olaya götürür. Diyalog kişileri kendi sözleriyle gösterir."
+        },
+        {
+          "title": "Küçürek hikâye",
+          "text": "Minimal sanat anlayışının etkisiyle çok az sözcükle yoğun bir olay, an veya durum sezdirilir. Açıklamalar ve geniş tasvirler azaltılır; okur boşlukları tamamlar. Ferit Edgü ve Hulki Aktunç öncü isimlerdendir. Küçürek metin bir özdeyişten, örtük de olsa bir olay ya da değişim kurmasıyla ayrılır."
+        },
+        {
+          "title": "Anlam ilişkileri ve atölye",
+          "text": "Eş anlamlılar benzer kavramı karşılar; yakın anlamlılar her cümlede yer değişmeyebilir. Zıt anlam bir nitelik karşıtlığıdır. Eş seslide ses ve yazım aynı, anlamlar bağlantısızdır; “gül” çiçek ve gülme eylemi olabilir. Nicel ölçülebileni, nitel özelliği bildirir. Hikâye taslağında anlatıcı ve odak çatışmayı seç. Yazar sunumunda yaşam, dönem ve eser ilişkisini bir metin örneğiyle kur."
+        }
+      ],
+      "cards": [
+        {
+          "front": "Portakalcı İsmet Bey kimin hikâyesi?",
+          "back": "Emine Işınsu."
+        },
+        {
+          "front": "Bu Böyledir kimin hikâyesi?",
+          "back": "Mustafa Kutlu."
+        },
+        {
+          "front": "Bu Böyledir’deki geçmişe sıçramalar hangi tekniklere bağlanabilir?",
+          "back": "Bilinç akışı ve geriye dönüş."
+        },
+        {
+          "front": "Yokuşa Akan Sular ve Uzun Hikâye kime ait?",
+          "back": "Mustafa Kutlu."
+        },
+        {
+          "front": "İç konuşma ve iç çözümleme farkı?",
+          "back": "İç konuşmada karakter kendi düşüncesini konuşur gibi verir. İç çözümlemede bu düşünceyi anlatıcı aktarır."
+        },
+        {
+          "front": "Küçürek hikâyenin iki temsilcisi?",
+          "back": "Ferit Edgü ve Hulki Aktunç."
+        },
+        {
+          "front": "1980 sonrası hikâyede hangi tercih belirginleşir?",
+          "back": "Bireysel anlatım, imgesel dil ve farklı kurgu teknikleri."
+        },
+        {
+          "front": "Nicel ve nitel anlam nasıl ayrılır?",
+          "back": "Nicel ölçülebileni, nitel özelliği bildirir."
+        },
+        {
+          "front": "Eş seslinin ölçütü?",
+          "back": "Aynı söyleyiş ve yazım, birbirinden bağımsız anlamlar."
+        }
+      ],
+      "questions": [
+        {
+          "type": "Eser ve yazar",
+          "prompt": "Hangi hikâye–yazar eşleştirmesi doğrudur?",
+          "options": [
+            "Portakalcı İsmet Bey – Emine Işınsu",
+            "Bu Böyledir – Ferit Edgü",
+            "Yokuşa Akan Sular – Hulki Aktunç",
+            "Uzun Hikâye – Emine Işınsu"
+          ],
+          "explain": "Emine Işınsu portakal satıcısı ve müşteri arasındaki güven sorununu işler. Öteki üç eser Mustafa Kutlu’ya aittir."
+        },
+        {
+          "type": "Tema",
+          "prompt": "Satıcı, müşterinin merhametini kullanarak malının miktarı ve niteliği hakkında yanıltıcı bilgi verir. Hangi tema öne çıkar?",
+          "options": [
+            "Dürüstlük ve güven",
+            "Gelenek ile tabiat",
+            "Savaş ve göç",
+            "Sanatın özerkliği"
+          ],
+          "explain": "Satıcının çıkarı için güveni suistimal etmesi ahlakî çatışmayı kurar."
+        },
+        {
+          "type": "Dönem",
+          "prompt": "1980 sonrası Türk hikâyesi için en uygun genel yargı hangisidir?",
+          "options": [
+            "Deneysel kurgu ve bireysel temalar daha görünür olur.",
+            "Tüm yazarlar ortak bir bildirinin çevresindedir.",
+            "Yazarlar yalnızca köy yaşamını anlatır.",
+            "İç konuşma yerini tamamen üçüncü kişiye bırakır."
+          ],
+          "explain": "Bu dönemde ortak programdan çok bireysel arayışlar, yeni biçimler ve farklı kurgu teknikleri görülür."
+        },
+        {
+          "type": "Eser ve teknik",
+          "prompt": "Lunaparktaki bir ses, anlatıcının zihnini geçmişteki satış tezgâhlarına ve çocukluk anılarına götürür. Hangi eser bu örüntüye uygundur?",
+          "options": [
+            "Bu Böyledir",
+            "Portakalcı İsmet Bey",
+            "Kâmûs-ı Türkî",
+            "Ayna"
+          ],
+          "explain": "Kutlu’nun metni lunaparktaki şimdiki zaman ile Süleyman’ın çağrışımlarını iç içe kurar."
+        },
+        {
+          "type": "Anlatım tekniği",
+          "prompt": "“O kırık saat… Annem dün ne dedi? Düğmeler tozlanmış. Sokağın başında o mavi araba.” Bu kesik geçişler hangi tekniği düşündürür?",
+          "options": [
+            "Bilinç akışı",
+            "Tanımlama",
+            "Gözlemci anlatım",
+            "Tarih sırasına göre özet"
+          ],
+          "explain": "Aralarında belirgin mantık bağı kurulmadan sıralanan düşünceler zihnin çağrışım akışını gösterir."
+        },
+        {
+          "type": "Anlatım tekniği",
+          "prompt": "“Otobüse yetişememekten korkuyordu. Yine gecikeceğini düşünüp gözlerini kapattı.” Anlatıcı ne yapmıştır?",
+          "options": [
+            "İç çözümleme",
+            "Doğrudan diyalog",
+            "Montaj",
+            "Alıntılama"
+          ],
+          "explain": "Anlatıcı kişinin duygu ve düşüncesini üçüncü kişiyle açıklar."
+        },
+        {
+          "type": "Anlatıcı",
+          "prompt": "“Kapıyı açtım ama onun niçin orada olduğunu anlayamadım.” Hangi anlatıcıya örnektir?",
+          "options": [
+            "Kahraman anlatıcı",
+            "Hâkim anlatıcı",
+            "Dış gözlemci",
+            "Çoklu anlatıcı"
+          ],
+          "explain": "Olayı yaşayan kişi ‘ben’ diliyle ve kendi bilgisiyle anlatır."
+        },
+        {
+          "type": "Tür",
+          "prompt": "“Ertesi sabah masasını boşalttı. Yıllardır asılı duran anahtarı askıda bıraktı.” Böyle bir metnin küçürek hikâyeye yaklaşmasını hangi özellik sağlar?",
+          "options": [
+            "Az sözle bir ayrılışı sezdirip ayrıntıları okura bırakması",
+            "Bir tarihî dönemi bütünüyle açıklaması",
+            "Olayı mutlaka şiirle dile getirmesi",
+            "Öğüdü her durumda son cümlede açıkça vermesi"
+          ],
+          "explain": "Eksiltili anlatım birkaç hareketle bir değişimi düşündürür."
+        },
+        {
+          "type": "Temsilci",
+          "prompt": "Küçürek hikâyenin öncü isimlerinden biri hangisidir?",
+          "options": [
+            "Ferit Edgü",
+            "Kâşgarlı Mahmut",
+            "Arif Nihat Asya",
+            "Şemsettin Sami"
+          ],
+          "explain": "Ferit Edgü kısa, yoğun ve eksiltili anlatılarıyla bu türün öncüleri arasında gösterilir."
+        },
+        {
+          "type": "Anlam ilişkisi",
+          "prompt": "“Bahçede gül açtı.” ve “Daha çok gül.” cümlelerindeki gül sözcükleri arasındaki ilişki nedir?",
+          "options": [
+            "Eş seslilik",
+            "Zıt anlamlılık",
+            "Çok anlamlılığın yan anlamı",
+            "Yakın anlamlılık"
+          ],
+          "explain": "Çiçek ve gülme eylemi aynı biçimde söylenir, aralarında anlam bağı yoktur."
+        },
+        {
+          "type": "Kelimede anlam",
+          "prompt": "Hangi cümlede ölçülebilen bir özellik vardır?",
+          "options": [
+            "Geniş bir avludan geçtik.",
+            "Güzel bir avludan geçtik.",
+            "Huzurlu bir avludan geçtik.",
+            "Ürkütücü bir avludan geçtik."
+          ],
+          "explain": "Avlunun genişliği ölçülebilir. Öteki nitelikler değerlendirme ve deneyim bildirir."
+        },
+        {
+          "type": "Atölye",
+          "prompt": "Bir hikâyede okurun olayın tamamını kahramanla aynı anda keşfetmesi hedefleniyor. En uygun seçim hangisidir?",
+          "options": [
+            "Yalnız kendi bildiklerini aktaran birinci kişili anlatıcı",
+            "Tüm kişilerin geleceğini bilen anlatıcı",
+            "Olayın sonunu baştan açıklayan özet",
+            "Kahramanın her düşüncesini bilen dış gözlemci"
+          ],
+          "explain": "Sınırlı birinci kişi bilgiye erişimi kahramanın bilgisiyle eşler."
+        }
+      ]
+    },
+    {
+      "title": "Şiir",
+      "page": 71,
+      "summary": "Cumhuriyet şiirinde farklı anlayışlar, şiir tahlili ve kelimelerin zaman içinde geçirdiği anlam değişmeleri.",
+      "sections": [
+        {
+          "title": "Saf şiir, toplumcu şiir ve millî duyarlık",
+          "text": "Saf şiirde estetik, ahenk, imge ve bireysel duyarlık öne çıkar. Cahit Sıtkı Tarancı’nın Otuz Beş Yaş’ı yaşlanma ve ölüm kaygısını işler. Nâzım Hikmet’in Büyük İnsanlık’ı emek ve eşitsizliği görünür kılar; toplumcu gerçekçi şiir serbest söyleyişe açılır. Arif Nihat Asya’nın Fetih Marşı’nda millî tarih, kahramanlık, sesleniş ve coşku belirgindir. Millî Edebiyat çizgisini sürdüren şairler sade dil, memleket teması ve halk şiiri biçimlerini kullanabilir."
+        },
+        {
+          "title": "Garip ve İkinci Yeni",
+          "text": "Orhan Veli, Melih Cevdet ve Oktay Rifat’ın Garip hareketinde konuşma dili, sıradan insan, mizah ve geleneksel ölçü/uyaktan uzaklaşma görülür. Orhan Veli’nin Galata Köprüsü bu gündelik dikkati gösterir. İlhan Berk’in Balad’ı, İkinci Yeni’deki alışılmadık bağdaştırmalar, soyut imgeler ve uzak çağrışımlara örnektir. Bu farkı örnek metin üzerinde kelime seçimiyle göster."
+        },
+        {
+          "title": "Metafizik, 1960 ve 1980 sonrası",
+          "text": "Cahit Zarifoğlu’nun Ayna’sında modern şiir diliyle iç dünya, maneviyat ve maddeyi aşma düşüncesi buluşur. Ataol Behramoğlu’nun Bebeklerin Ulusu Yok’u savaş karşıtlığı ve barış özlemiyle toplumcu çizgidedir. Haydar Ergülen’in İdiller Gazeli, 1980 sonrası şiirde geleneği modern imgelerle yeniden kullanmaya örnektir. Şiirin adında “gazel” geçmesi, her geleneksel biçim kuralına uyduğunu tek başına göstermez."
+        },
+        {
+          "title": "Halk şiiri ve ahenk",
+          "text": "Âşık Veysel’in Aldanma Cahilin Kuru Lafına şiiri nasihat, hece, dörtlük ve sade dil yönüyle halk şiirine bağlıdır. Murat Çobanoğlu ve Şeref Taşlıova âşıklık geleneğini sürdürür. Şiirde ses tekrarları ahenk kurabilir: ünsüzlerin tekrarı aliterasyon, ünlülerin tekrarı asonanstır. Aynı anlam ve görevdeki ek veya kelime tekrarı redif; rediften önceki ses benzerliği uyaktır. Şiiri yorumlarken söyleyiciyi metindeki ses olarak belirle."
+        },
+        {
+          "title": "Söz sanatları ve anlam değişmesi",
+          "text": "Teşhis insan özelliğini insana ait olmayan varlığa yükler. Tezat karşıtlık kurar. Telmih bilinen kişi, olay veya metni hatırlatır. Mübalağa abartır. Hüsnütalil olay için hayalî ve güzel bir neden kurar. Genişleme daha çok şeyi kapsar; daralma kapsamı azaltır; kayma anlam odağını değiştirir. İyileşme olumsuzdan olumluya, kötüleşme olumludan olumsuza yönelimdir."
+        },
+        {
+          "title": "Şiir dinletisi ve yazma",
+          "text": "Bir şiiri seslendirirken anlamı taşıyan durakları belirle, söyleyicinin duygusunu yalnız ses yüksekliğiyle değil, tempo ve tonla yansıt. Şiir yazarken önce tema ve imgeleri seç, ardından ses ve tekrarların etkisini kontrol et. Şiirin bir dizesini yorumlarken bağlamı önce ve sonraki dizelerden kur."
+        }
+      ],
+      "cards": [
+        {
+          "front": "Otuz Beş Yaş’ın şairi ve şiir anlayışı?",
+          "back": "Cahit Sıtkı Tarancı, saf şiir."
+        },
+        {
+          "front": "Büyük İnsanlık’ın şairi ve çizgisi?",
+          "back": "Nâzım Hikmet, toplumcu gerçekçi şiir."
+        },
+        {
+          "front": "Fetih Marşı’nın şairi?",
+          "back": "Arif Nihat Asya."
+        },
+        {
+          "front": "Galata Köprüsü ve Balad kimlerin?",
+          "back": "Sırasıyla Orhan Veli Kanık ve İlhan Berk."
+        },
+        {
+          "front": "Garip ve İkinci Yeni’nin dil ayrımı?",
+          "back": "Garip gündelik konuşmaya, İkinci Yeni yoğun imge ve alışılmadık çağrışımlara yaklaşır."
+        },
+        {
+          "front": "Ayna kimin, hangi duyarlıkla ilişkilidir?",
+          "back": "Cahit Zarifoğlu; dinî, metafizik duyarlık ve gelenek."
+        },
+        {
+          "front": "Bebeklerin Ulusu Yok kimin ve ana teması nedir?",
+          "back": "Ataol Behramoğlu; savaş karşıtlığı ve barış."
+        },
+        {
+          "front": "İdiller Gazeli kimin?",
+          "back": "Haydar Ergülen."
+        },
+        {
+          "front": "Aldanma Cahilin Kuru Lafına kimin?",
+          "back": "Âşık Veysel."
+        },
+        {
+          "front": "Aliterasyon ile asonans farkı?",
+          "back": "Aliterasyon ünsüz, asonans ünlü tekrarına dayanır."
+        },
+        {
+          "front": "Anlam daralmasına kitapta verilen örnek?",
+          "back": "Oğul: Çocuk/evlat anlamından erkek çocuk anlamına daralma."
+        },
+        {
+          "front": "Telmih ne yapar?",
+          "back": "Bilinen bir kişi, olay, efsane veya metni anıştırır."
+        }
+      ],
+      "questions": [
+        {
+          "type": "Şiir anlayışı",
+          "prompt": "Bir şiirde yaşlanma, aynadaki yüz ve ölüm kaygısı yoğun bir ahenkle anlatılır. Kitaptaki hangi örneğe en yakındır?",
+          "options": [
+            "Otuz Beş Yaş",
+            "Galata Köprüsü",
+            "Fetih Marşı",
+            "Büyük İnsanlık"
+          ],
+          "explain": "Otuz Beş Yaş bireysel zaman ve ölüm duyarlığını ahenkle işler; saf şiir örneğidir."
+        },
+        {
+          "type": "Şiir anlayışı",
+          "prompt": "Yoğun emeklerine rağmen en azı alan insanların yaşamını serbest bir söyleyişle aktaran şiir hangi anlayışa yakındır?",
+          "options": [
+            "Toplumcu gerçekçi",
+            "Saf şiir",
+            "İkinci Yeni",
+            "Dinî-mistik şiir"
+          ],
+          "explain": "Emek ve sınıfsal eşitsizlik teması toplumcu gerçekçi çizginin ayırt edici göstergeleridir."
+        },
+        {
+          "type": "Şiir anlayışı",
+          "prompt": "Şiirde vapur iskelesinin çalışanları konuşma dili ve hafif mizahla anlatılıyor. Ölçü ve uyak zorunlu tutulmuyor. Hangi anlayış baskındır?",
+          "options": [
+            "Garip",
+            "İkinci Yeni",
+            "Millî Edebiyat çizgisi",
+            "Saf şiir"
+          ],
+          "explain": "Gündelik insan ve şairanelikten uzak konuşma dili Garip’in belirgin özellikleridir."
+        },
+        {
+          "type": "Şiir anlayışı",
+          "prompt": "Yalnızlığı “pencerenin uyuyan saati” gibi uzak çağrışımlar ve alışılmadık imgelerle kuran şiir hangisine yakındır?",
+          "options": [
+            "İkinci Yeni",
+            "Garip",
+            "Millî Edebiyat çizgisi",
+            "Koşma geleneği"
+          ],
+          "explain": "İkinci Yeni, dilin olağan ilişkilerini bozarak yoğun ve çağrışımlı bir imge dünyası kurar."
+        },
+        {
+          "type": "Eser ve yazar",
+          "prompt": "Hangi şiir–şair eşleştirmesi doğrudur?",
+          "options": [
+            "Balad – İlhan Berk",
+            "Ayna – Orhan Veli",
+            "Fetih Marşı – Cahit Sıtkı Tarancı",
+            "İdiller Gazeli – Nâzım Hikmet"
+          ],
+          "explain": "Balad, İlhan Berk’in Galile Denizi kitabıyla ilişkilidir."
+        },
+        {
+          "type": "Eser ve tema",
+          "prompt": "Bebeklerin Ulusu Yok şiirinde ağır basan tema hangisidir?",
+          "options": [
+            "Savaşa karşı barış ve çocukların ortak insanlığı",
+            "İstanbul fethinin kahramanlığı",
+            "Modern kentte güldürü",
+            "Bireyin yaşlılık korkusu"
+          ],
+          "explain": "Şiir çocukların masumiyetinden hareketle savaşın yıkımına karşı barışı savunur."
+        },
+        {
+          "type": "Şiir anlayışı",
+          "prompt": "Sade dil, hece, yurt sevgisi ve kahramanlığa çağrı hangi çizgide toplanır?",
+          "options": [
+            "Millî Edebiyat zevkini sürdüren şiir",
+            "İkinci Yeni",
+            "Garip",
+            "Saf şiir"
+          ],
+          "explain": "Tema ve biçim tercihleri halk şiiriyle bağlantılı millî bir duyarlığı işaret eder."
+        },
+        {
+          "type": "Eser ve anlayış",
+          "prompt": "Cahit Zarifoğlu’nun Ayna’sında maddeyi aşma ve iç dünyanın sorgulanması hangi şiir duyarlığını destekler?",
+          "options": [
+            "Dinî ve metafizik duyarlık",
+            "Yalnız toplumsal sınıf çatışması",
+            "Gündelik mizah önceliği",
+            "Millî tarih anlatısı"
+          ],
+          "explain": "Zarifoğlu, iç dünyayı modern imge aracılığıyla metafizik ve manevî konularla ilişkilendirir."
+        },
+        {
+          "type": "Şiir tahlili",
+          "prompt": "Şair modern serbest söyleyiş kullanırken gazel geleneğine göndermeler yapıyor. Hangi yargı en sağlamdır?",
+          "options": [
+            "Gelenek modern şiirde yeniden yorumlanabilir.",
+            "Şiirin geleneksel bütün kuralları izlediği kesinleşir.",
+            "Divan şiiriyle ilişki kurulamaz.",
+            "Serbest şiirde çağrışım kullanılamaz."
+          ],
+          "explain": "Bir yeni metin gelenekten biçim, başlık veya imge ödünç alabilir ve bunları değiştirebilir."
+        },
+        {
+          "type": "Halk şiiri",
+          "prompt": "Dörtlüklerle yazılan, hece ölçülü ve bilgili kişiye kulak vermeyi öğütleyen şiir kitaptaki hangi örneğe uyar?",
+          "options": [
+            "Aldanma Cahilin Kuru Lafına",
+            "Ayna",
+            "Balad",
+            "Bebeklerin Ulusu Yok"
+          ],
+          "explain": "Âşık Veysel’in metninde halk şiiri biçimi ve nasihat işlevi birlikte görülür."
+        },
+        {
+          "type": "Ahenk",
+          "prompt": "“Sarı sular sessiz sahile süzüldü.” cümlesinde s sesinin yinelenmesi hangi terimle adlandırılır?",
+          "options": [
+            "Aliterasyon",
+            "Asonans",
+            "Redif",
+            "Telmih"
+          ],
+          "explain": "s bir ünsüzdür. Ünsüz tekrarına aliterasyon denir."
+        },
+        {
+          "type": "Söz sanatı",
+          "prompt": "“Gece, sessiz kıyılara küstü.” dizesinde hangi sanat vardır?",
+          "options": [
+            "Teşhis",
+            "Telmih",
+            "Tezat",
+            "Hüsnütalil"
+          ],
+          "explain": "Küsmek insana özgü bir davranıştır ve geceye aktarılmıştır."
+        },
+        {
+          "type": "Söz sanatı",
+          "prompt": "“Yakınımken uzaksın; gülüşün en hüzünlü sevincim.” karşıtlıkları hangi söz sanatına örnektir?",
+          "options": [
+            "Tezat",
+            "İstifham",
+            "Telmih",
+            "Teşhis"
+          ],
+          "explain": "Yakın–uzak ve hüzün–sevinç gibi karşıtlıklar aynı söyleyiş içinde kullanılmıştır."
+        },
+        {
+          "type": "Söz sanatı",
+          "prompt": "“Bulutlar çiçekler susadı diye ağladı.” sözü yağışı hayalî bir nedene bağlar. Hangi sanat kullanılmıştır?",
+          "options": [
+            "Hüsnütalil",
+            "Telmih",
+            "İstifham",
+            "Tezat"
+          ],
+          "explain": "Gerçek doğa olayına imge üzerinden güzel bir gerekçe verilmiştir."
+        },
+        {
+          "type": "Anlam değişmesi",
+          "prompt": "Eskiden bütün çocukları karşılayan “oğul”un erkek çocuk için kullanılmaya başlaması hangisine örnektir?",
+          "options": [
+            "Anlam daralması",
+            "Anlam genişlemesi",
+            "Anlam iyileşmesi",
+            "Eş seslilik"
+          ],
+          "explain": "Genel çocuk kavramının yalnız bir alt grubunu karşılar duruma gelmiştir."
+        },
+        {
+          "type": "Anlam değişmesi",
+          "prompt": "Bir kelime olumsuz bir kişiliği bildirirken zamanla yiğit ve güçlü bir kişi için övgüyle kullanılmaya başlanıyor. Hangisi gerçekleşmiştir?",
+          "options": [
+            "Anlam iyileşmesi",
+            "Anlam kötüleşmesi",
+            "Anlam daralması",
+            "Ses düşmesi"
+          ],
+          "explain": "Kullanımın değerlendirme yönü olumsuzdan olumluya dönmüştür."
+        },
+        {
+          "type": "Anlam değişmesi",
+          "prompt": "“Yol” bir yürüyüş güzergâhına ek olarak “yöntem” ve “davranış biçimi” anlamlarını kazanmış. Hangi süreç baskındır?",
+          "options": [
+            "Anlam genişlemesi",
+            "Anlam daralması",
+            "Ses benzeşmesi",
+            "Anlam kötüleşmesi"
+          ],
+          "explain": "Temel anlamla bağlantılı yeni kullanımlar kelimenin kapsayabildiği alanı genişletir."
+        },
+        {
+          "type": "Söz sanatı",
+          "prompt": "“Sabrı Eyüp’ü hatırlattı; anımsadıkça beklemenin yükü hafifledi.” Bu söyleyiş bilinen bir kişiye gönderme yapıyor. Hangi sanattır?",
+          "options": [
+            "Telmih",
+            "Tezat",
+            "Teşhis",
+            "Asonans"
+          ],
+          "explain": "Bilinen bir kişi, onunla ilişkilendirilen özelliği çağrıştırmak için anılmıştır."
+        }
+      ]
+    }
+  ]
+}
